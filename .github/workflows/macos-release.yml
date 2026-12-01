@@ -1,0 +1,77 @@
+name: macOS release packages
+
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Existing version tag and draft release to package
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: macos-release-${{ inputs.tag }}
+  cancel-in-progress: false
+
+jobs:
+  package:
+    name: macOS ${{ matrix.arch }}
+    runs-on: macos-latest
+    timeout-minutes: 45
+    permissions:
+      contents: write
+    strategy:
+      fail-fast: false
+      matrix:
+        arch: [x64, arm64]
+    env:
+      AR3_RELEASE_TAG: ${{ inputs.tag }}
+      AR3_BUILD_ARCH: ${{ matrix.arch }}
+      CSC_IDENTITY_AUTO_DISCOVERY: 'false'
+      ELECTRON_SKIP_BINARY_DOWNLOAD: '1'
+    steps:
+      - name: Check out the frozen release source
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ inputs.tag }}
+          persist-credentials: false
+      - name: Install Node.js 24
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: '24'
+          cache: npm
+      - name: Check version metadata and existing release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import {readFile} from 'node:fs/promises';
+          const pkg=JSON.parse(await readFile('package.json','utf8'));
+          assert.equal(process.env.AR3_RELEASE_TAG,'v'+pkg.version);
+          JS
+          gh release view "$AR3_RELEASE_TAG" --repo "$GITHUB_REPOSITORY"
+      - name: Install locked dependencies
+        run: npm ci
+      - name: Prepare the game payload and original icons
+        run: npm run desktop:prepare
+      - name: Create the DMG with ad-hoc signing
+        run: |
+          npx --no-install electron-builder --mac "--$AR3_BUILD_ARCH" --publish never \
+            "-c.directories.output=release/macos-$AR3_BUILD_ARCH"
+      - name: Upload packages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release upload "$AR3_RELEASE_TAG" \
+            "release/macos-$AR3_BUILD_ARCH/"*.dmg \
+            --repo "$GITHUB_REPOSITORY"
+      - name: Upload payload integrity report
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release upload "$AR3_RELEASE_TAG" \
+            "release/macos-$AR3_BUILD_ARCH/"integrity-darwin-*.json \
+            --repo "$GITHUB_REPOSITORY"

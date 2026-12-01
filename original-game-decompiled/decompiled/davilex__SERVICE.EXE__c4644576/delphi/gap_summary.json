@@ -1,0 +1,10 @@
+{
+ "regions": 7177,
+ "bytes_by_class": {
+  "delphi-class-metadata": 200384,
+  "unknown": 71828,
+  "text-like": 33260,
+  "pointer-table": 5073,
+  "delphi-long-string-constant": 13620
+ }
+}

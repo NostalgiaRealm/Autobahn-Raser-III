@@ -1,0 +1,343 @@
+openjdk version "25.0.5" 2026-10-20
+OpenJDK Runtime Environment (Red_Hat-25.0.5.0.8-3) (build 25.0.5+8)
+OpenJDK 64-Bit Server VM (Red_Hat-25.0.5.0.8-3) (build 25.0.5+8, mixed mode)
+INFO  Using log config file: jar:file:/home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: /home/rick/.config/ghidra/ghidra_12.1.4_PUBLIC/application.log (LoggingInitialization)  
+INFO  Loading user preferences: /home/rick/.config/ghidra/ghidra_12.1.4_PUBLIC/preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (721 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: NativePRNGNonBlocking (SecureRandomFactory)  
+INFO  Trust manager disabled, cacerts have not been set (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (1476 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 59 extension points (20 false positives) (ClassSearcher)  
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::staticFieldOffset has been called by org.apache.felix.framework.util.SecureAction (file:/home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/lib/org.apache.felix.framework-7.0.5.jar)
+WARNING: Please consider reporting this to the maintainers of class org.apache.felix.framework.util.SecureAction
+WARNING: sun.misc.Unsafe::staticFieldOffset will be removed in a future release
+INFO  HEADLESS Script Paths:
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/SwiftDemangler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/VersionTracking/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/DATA/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/JVM/ghidra_scripts
+    /home/rick/Documents/Rebuilds/Autobahn Raser III/original-game-decompiled/scripts/ghidra
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/8051/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/Atmel/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/FileFormats/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/PyGhidra/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Debug/Debugger/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/PDB/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/PIC/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Decompiler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/BytePatterns/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/FunctionID/ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Creating project: /home/rick/Documents/Rebuilds/Autobahn Raser III/original-game-decompiled/analysis-projects/updater__UnWise.exe/analysis (HeadlessAnalyzer)  
+INFO  Creating project: /home/rick/Documents/Rebuilds/Autobahn Raser III/original-game-decompiled/analysis-projects/updater__UnWise.exe/analysis (DefaultProject)  
+INFO  REPORT: Processing input files:  (HeadlessAnalyzer)  
+INFO       project: /home/rick/Documents/Rebuilds/Autobahn Raser III/original-game-decompiled/analysis-projects/updater__UnWise.exe/analysis (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///home/rick/Documents/Rebuilds/Autobahn Raser III/original-game-decompiled/original/install/UnWise.exe (HeadlessAnalyzer)  
+INFO  Using Loader: New Executable (NE) (ProgramLoader)  
+INFO  Using Language/Compiler: x86:LE:16:Protected Mode:default (ProgramLoader)  
+INFO  Using Library Search Path: [., /bin, /lib, /lib64, /lib/x86_64-linux-gnu, /lib/aarch64-linux-gnu, /usr/bin, /usr/lib, /usr/X11R6/bin, /usr/X11R6/lib, /usr/java/packages/lib, /usr/lib64] (ProgramLoader)  
+INFO  Additional info:
+Loading file:///home/rick/Documents/Rebuilds/Autobahn Raser III/original-game-decompiled/original/install/UnWise.exe?MD5=1efc6358cf19dd6e94a072180d49835e...
+------------------------------------------------
+
+Searching 7 paths for library COMMDLG...
+Library not found.
+------------------------------------------------
+
+Searching 7 paths for library DDEML...
+Library not found.
+------------------------------------------------
+
+Searching 7 paths for library GDI...
+Library not found.
+------------------------------------------------
+
+Searching 7 paths for library KERNEL...
+Library not found.
+------------------------------------------------
+
+Searching 7 paths for library KEYBOARD...
+Library not found.
+------------------------------------------------
+
+Searching 7 paths for library SHELL...
+Library not found.
+------------------------------------------------
+
+Searching 7 paths for library USER...
+Library not found.
+------------------------------------------------
+
+Applying /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/symbols/win16/kernel.exports
+Applying /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/symbols/win16/gdi.exports
+Applying /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/symbols/win16/user.exports
+Applying /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/symbols/win16/commdlg.exports
+Linking the External Programs of 'UnWise.exe' to imported libraries...
+  [KERNEL] -> not found in project
+  [GDI] -> not found in project
+  [USER] -> not found in project
+  [KEYBOARD] -> not found in project
+  [COMMDLG] -> not found in project
+  [DDEML] -> not found in project
+  [SHELL] -> not found in project
+------------------------------------------------
+
+ (ProgramLoader)  
+INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: ConfigureAnalysis.java 'deep'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /home/rick/Documents/Rebuilds/Autobahn Raser III/original-game-decompiled/scripts/ghidra/ConfigureAnalysis.java (HeadlessAnalyzer)  
+INFO  ConfigureAnalysis.java> CONFIGURED analysis mode=deep (GhidraScript)  
+INFO  ANALYZING all memory and code: file:///home/rick/Documents/Rebuilds/Autobahn Raser III/original-game-decompiled/original/install/UnWise.exe (HeadlessAnalyzer)  
+INFO  Packed database cache: /var/tmp/rick-ghidra/packed-db-cache (PackedDatabaseCache)  
+INFO  Applied data type archive: generic_clib (ApplyDataArchiveAnalyzer)  
+INFO  -----------------------------------------------------
+    ASCII Strings                              0.237 secs
+    Apply Data Archives                        0.497 secs
+    Call Convention ID                         0.008 secs
+    Call-Fixup Installer                       0.004 secs
+    Create Function                            0.078 secs
+    Data Reference                             0.014 secs
+    Decompiler Parameter ID                    4.098 secs
+    Decompiler Switch Analysis                 0.681 secs
+    Demangler GNU                              0.012 secs
+    Disassemble                                0.005 secs
+    Disassemble Entry Points                   0.467 secs
+    Embedded Media                             0.012 secs
+    External Entry References                  0.001 secs
+    Function ID                                0.010 secs
+    Function Start Search                      0.003 secs
+    Non-Returning Functions - Discovered       0.052 secs
+    Reference                                  0.021 secs
+    Scalar Operand References                  0.132 secs
+    Segmented X86 Calling Conventions          0.019 secs
+    Shared Return Calls                        0.026 secs
+    Stack                                      0.421 secs
+    Subroutine References                      0.017 secs
+    Subroutine References - One Time           0.000 secs
+    X86 Function Callee Purge                  0.020 secs
+    x86 Constant Reference Analyzer            0.450 secs
+-----------------------------------------------------
+     Total Time   7 secs
+-----------------------------------------------------
+ (AutoAnalysisManager)  
+INFO  REPORT: Analysis succeeded for file: file:///home/rick/Documents/Rebuilds/Autobahn Raser III/original-game-decompiled/original/install/UnWise.exe (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: RecoverGaps.java '/home/rick/Documents/Rebuilds/Autobahn Raser III/original-game-decompiled/decompiled/updater__UnWise.exe' '1'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /home/rick/Documents/Rebuilds/Autobahn Raser III/original-game-decompiled/scripts/ghidra/RecoverGaps.java (HeadlessAnalyzer)  
+INFO  RecoverGaps.java> RECOVERGAPS prepass removed_padding=0 switch_parents_fixed=0 unreachable_regions=0 (GhidraScript)  
+INFO  RecoverGaps.java> RECOVERGAPS seeds=0 orphan=0 prologue=4 fragment=4 (GhidraScript)  
+INFO  REPORT: Execute script: ExportModule.java '/home/rick/Documents/Rebuilds/Autobahn Raser III/original-game-decompiled/decompiled/updater__UnWise.exe' '1' '2'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /home/rick/Documents/Rebuilds/Autobahn Raser III/original-game-decompiled/scripts/ghidra/ExportModule.java (HeadlessAnalyzer)  
+WARN  Decompiling 1000:bbb0, pcode error at 1000:c430: Could not follow disassembly flow into non-existing memory at 1000:c430 (DecompileCallback)  
+WARN  Decompiling 1000:bbb0, pcode error at 1000:c459: Could not follow disassembly flow into non-existing memory at 1000:c459 (DecompileCallback)  
+WARN  Decompiling 1000:bbb0, pcode error at 1000:c46b: Could not follow disassembly flow into non-existing memory at 1000:c46b (DecompileCallback)  
+WARN  Decompiling 1000:bd1a, pcode error at 1000:c430: Could not follow disassembly flow into non-existing memory at 1000:c430 (DecompileCallback)  
+WARN  Decompiling 1000:bd1a, pcode error at 1000:c459: Could not follow disassembly flow into non-existing memory at 1000:c459 (DecompileCallback)  
+WARN  Decompiling 1000:bd1a, pcode error at 1000:c46b: Could not follow disassembly flow into non-existing memory at 1000:c46b (DecompileCallback)  
+WARN  Decompiling 1000:bd1a, pcode error at 1000:c430: Could not follow disassembly flow into non-existing memory at 1000:c430 (DecompileCallback)  
+WARN  Decompiling 1000:bd1a, pcode error at 1000:c459: Could not follow disassembly flow into non-existing memory at 1000:c459 (DecompileCallback)  
+WARN  Decompiling 1000:bd1a, pcode error at 1000:c46b: Could not follow disassembly flow into non-existing memory at 1000:c46b (DecompileCallback)  
+WARN  Decompiling 11f0:0000, pcode error at 11f0:0000: Unable to disassemble EXTERNAL block location: 11f0:0000 (DecompileCallback)  
+WARN  Decompiling 11f0:0004, pcode error at 11f0:0004: Unable to disassemble EXTERNAL block location: 11f0:0004 (DecompileCallback)  
+WARN  Decompiling 11f0:0008, pcode error at 11f0:0008: Unable to disassemble EXTERNAL block location: 11f0:0008 (DecompileCallback)  
+WARN  Decompiling 11f0:000c, pcode error at 11f0:000c: Unable to disassemble EXTERNAL block location: 11f0:000c (DecompileCallback)  
+WARN  Decompiling 11f0:0010, pcode error at 11f0:0010: Unable to disassemble EXTERNAL block location: 11f0:0010 (DecompileCallback)  
+WARN  Decompiling 11f0:0014, pcode error at 11f0:0014: Unable to disassemble EXTERNAL block location: 11f0:0014 (DecompileCallback)  
+WARN  Decompiling 11f0:0018, pcode error at 11f0:0018: Unable to disassemble EXTERNAL block location: 11f0:0018 (DecompileCallback)  
+WARN  Decompiling 11f0:001c, pcode error at 11f0:001c: Unable to disassemble EXTERNAL block location: 11f0:001c (DecompileCallback)  
+WARN  Decompiling 11f0:0020, pcode error at 11f0:0020: Unable to disassemble EXTERNAL block location: 11f0:0020 (DecompileCallback)  
+WARN  Decompiling 11f0:0024, pcode error at 11f0:0024: Unable to disassemble EXTERNAL block location: 11f0:0024 (DecompileCallback)  
+WARN  Decompiling 11f0:0028, pcode error at 11f0:0028: Unable to disassemble EXTERNAL block location: 11f0:0028 (DecompileCallback)  
+WARN  Decompiling 11f0:002c, pcode error at 11f0:002c: Unable to disassemble EXTERNAL block location: 11f0:002c (DecompileCallback)  
+WARN  Decompiling 11f0:0030, pcode error at 11f0:0030: Unable to disassemble EXTERNAL block location: 11f0:0030 (DecompileCallback)  
+WARN  Decompiling 11f0:0034, pcode error at 11f0:0034: Unable to disassemble EXTERNAL block location: 11f0:0034 (DecompileCallback)  
+WARN  Decompiling 11f0:0038, pcode error at 11f0:0038: Unable to disassemble EXTERNAL block location: 11f0:0038 (DecompileCallback)  
+WARN  Decompiling 11f0:003c, pcode error at 11f0:003c: Unable to disassemble EXTERNAL block location: 11f0:003c (DecompileCallback)  
+WARN  Decompiling 11f0:0040, pcode error at 11f0:0040: Unable to disassemble EXTERNAL block location: 11f0:0040 (DecompileCallback)  
+WARN  Decompiling 11f0:0044, pcode error at 11f0:0044: Unable to disassemble EXTERNAL block location: 11f0:0044 (DecompileCallback)  
+WARN  Decompiling 11f0:0048, pcode error at 11f0:0048: Unable to disassemble EXTERNAL block location: 11f0:0048 (DecompileCallback)  
+WARN  Decompiling 11f0:004c, pcode error at 11f0:004c: Unable to disassemble EXTERNAL block location: 11f0:004c (DecompileCallback)  
+WARN  Decompiling 11f0:0050, pcode error at 11f0:0050: Unable to disassemble EXTERNAL block location: 11f0:0050 (DecompileCallback)  
+WARN  Decompiling 11f0:0054, pcode error at 11f0:0054: Unable to disassemble EXTERNAL block location: 11f0:0054 (DecompileCallback)  
+WARN  Decompiling 11f0:0058, pcode error at 11f0:0058: Unable to disassemble EXTERNAL block location: 11f0:0058 (DecompileCallback)  
+WARN  Decompiling 11f0:005c, pcode error at 11f0:005c: Unable to disassemble EXTERNAL block location: 11f0:005c (DecompileCallback)  
+WARN  Decompiling 11f0:0060, pcode error at 11f0:0060: Unable to disassemble EXTERNAL block location: 11f0:0060 (DecompileCallback)  
+WARN  Decompiling 11f0:0064, pcode error at 11f0:0064: Unable to disassemble EXTERNAL block location: 11f0:0064 (DecompileCallback)  
+WARN  Decompiling 11f0:0068, pcode error at 11f0:0068: Unable to disassemble EXTERNAL block location: 11f0:0068 (DecompileCallback)  
+WARN  Decompiling 11f0:006c, pcode error at 11f0:006c: Unable to disassemble EXTERNAL block location: 11f0:006c (DecompileCallback)  
+WARN  Decompiling 11f0:0070, pcode error at 11f0:0070: Unable to disassemble EXTERNAL block location: 11f0:0070 (DecompileCallback)  
+WARN  Decompiling 11f0:0074, pcode error at 11f0:0074: Unable to disassemble EXTERNAL block location: 11f0:0074 (DecompileCallback)  
+WARN  Decompiling 11f0:0078, pcode error at 11f0:0078: Unable to disassemble EXTERNAL block location: 11f0:0078 (DecompileCallback)  
+WARN  Decompiling 11f0:007c, pcode error at 11f0:007c: Unable to disassemble EXTERNAL block location: 11f0:007c (DecompileCallback)  
+WARN  Decompiling 11f0:0080, pcode error at 11f0:0080: Unable to disassemble EXTERNAL block location: 11f0:0080 (DecompileCallback)  
+WARN  Decompiling 11f0:0084, pcode error at 11f0:0084: Unable to disassemble EXTERNAL block location: 11f0:0084 (DecompileCallback)  
+WARN  Decompiling 11f0:0088, pcode error at 11f0:0088: Unable to disassemble EXTERNAL block location: 11f0:0088 (DecompileCallback)  
+WARN  Decompiling 11f0:008c, pcode error at 11f0:008c: Unable to disassemble EXTERNAL block location: 11f0:008c (DecompileCallback)  
+WARN  Decompiling 11f0:0090, pcode error at 11f0:0090: Unable to disassemble EXTERNAL block location: 11f0:0090 (DecompileCallback)  
+WARN  Decompiling 11f0:0094, pcode error at 11f0:0094: Unable to disassemble EXTERNAL block location: 11f0:0094 (DecompileCallback)  
+WARN  Decompiling 11f0:0098, pcode error at 11f0:0098: Unable to disassemble EXTERNAL block location: 11f0:0098 (DecompileCallback)  
+WARN  Decompiling 11f0:009c, pcode error at 11f0:009c: Unable to disassemble EXTERNAL block location: 11f0:009c (DecompileCallback)  
+WARN  Decompiling 11f0:00a0, pcode error at 11f0:00a0: Unable to disassemble EXTERNAL block location: 11f0:00a0 (DecompileCallback)  
+WARN  Decompiling 11f0:00a4, pcode error at 11f0:00a4: Unable to disassemble EXTERNAL block location: 11f0:00a4 (DecompileCallback)  
+WARN  Decompiling 11f0:00a8, pcode error at 11f0:00a8: Unable to disassemble EXTERNAL block location: 11f0:00a8 (DecompileCallback)  
+WARN  Decompiling 11f0:00ac, pcode error at 11f0:00ac: Unable to disassemble EXTERNAL block location: 11f0:00ac (DecompileCallback)  
+WARN  Decompiling 11f0:00b0, pcode error at 11f0:00b0: Unable to disassemble EXTERNAL block location: 11f0:00b0 (DecompileCallback)  
+WARN  Decompiling 11f0:00b4, pcode error at 11f0:00b4: Unable to disassemble EXTERNAL block location: 11f0:00b4 (DecompileCallback)  
+WARN  Decompiling 11f0:00b8, pcode error at 11f0:00b8: Unable to disassemble EXTERNAL block location: 11f0:00b8 (DecompileCallback)  
+WARN  Decompiling 11f0:00bc, pcode error at 11f0:00bc: Unable to disassemble EXTERNAL block location: 11f0:00bc (DecompileCallback)  
+WARN  Decompiling 11f0:00c0, pcode error at 11f0:00c0: Unable to disassemble EXTERNAL block location: 11f0:00c0 (DecompileCallback)  
+WARN  Decompiling 11f0:00c4, pcode error at 11f0:00c4: Unable to disassemble EXTERNAL block location: 11f0:00c4 (DecompileCallback)  
+WARN  Decompiling 11f0:00c8, pcode error at 11f0:00c8: Unable to disassemble EXTERNAL block location: 11f0:00c8 (DecompileCallback)  
+WARN  Decompiling 11f0:00cc, pcode error at 11f0:00cc: Unable to disassemble EXTERNAL block location: 11f0:00cc (DecompileCallback)  
+WARN  Decompiling 11f0:00d0, pcode error at 11f0:00d0: Unable to disassemble EXTERNAL block location: 11f0:00d0 (DecompileCallback)  
+WARN  Decompiling 11f0:00d4, pcode error at 11f0:00d4: Unable to disassemble EXTERNAL block location: 11f0:00d4 (DecompileCallback)  
+WARN  Decompiling 11f0:00d8, pcode error at 11f0:00d8: Unable to disassemble EXTERNAL block location: 11f0:00d8 (DecompileCallback)  
+WARN  Decompiling 11f0:00dc, pcode error at 11f0:00dc: Unable to disassemble EXTERNAL block location: 11f0:00dc (DecompileCallback)  
+WARN  Decompiling 11f0:00e0, pcode error at 11f0:00e0: Unable to disassemble EXTERNAL block location: 11f0:00e0 (DecompileCallback)  
+WARN  Decompiling 11f0:00e4, pcode error at 11f0:00e4: Unable to disassemble EXTERNAL block location: 11f0:00e4 (DecompileCallback)  
+WARN  Decompiling 11f0:00e8, pcode error at 11f0:00e8: Unable to disassemble EXTERNAL block location: 11f0:00e8 (DecompileCallback)  
+WARN  Decompiling 11f0:00ec, pcode error at 11f0:00ec: Unable to disassemble EXTERNAL block location: 11f0:00ec (DecompileCallback)  
+WARN  Decompiling 11f0:00f0, pcode error at 11f0:00f0: Unable to disassemble EXTERNAL block location: 11f0:00f0 (DecompileCallback)  
+WARN  Decompiling 11f0:00f4, pcode error at 11f0:00f4: Unable to disassemble EXTERNAL block location: 11f0:00f4 (DecompileCallback)  
+WARN  Decompiling 11f0:00f8, pcode error at 11f0:00f8: Unable to disassemble EXTERNAL block location: 11f0:00f8 (DecompileCallback)  
+WARN  Decompiling 11f0:00fc, pcode error at 11f0:00fc: Unable to disassemble EXTERNAL block location: 11f0:00fc (DecompileCallback)  
+WARN  Decompiling 11f0:0100, pcode error at 11f0:0100: Unable to disassemble EXTERNAL block location: 11f0:0100 (DecompileCallback)  
+WARN  Decompiling 11f0:0104, pcode error at 11f0:0104: Unable to disassemble EXTERNAL block location: 11f0:0104 (DecompileCallback)  
+WARN  Decompiling 11f0:0108, pcode error at 11f0:0108: Unable to disassemble EXTERNAL block location: 11f0:0108 (DecompileCallback)  
+WARN  Decompiling 11f0:010c, pcode error at 11f0:010c: Unable to disassemble EXTERNAL block location: 11f0:010c (DecompileCallback)  
+WARN  Decompiling 11f0:0110, pcode error at 11f0:0110: Unable to disassemble EXTERNAL block location: 11f0:0110 (DecompileCallback)  
+WARN  Decompiling 11f0:0114, pcode error at 11f0:0114: Unable to disassemble EXTERNAL block location: 11f0:0114 (DecompileCallback)  
+WARN  Decompiling 11f0:0118, pcode error at 11f0:0118: Unable to disassemble EXTERNAL block location: 11f0:0118 (DecompileCallback)  
+WARN  Decompiling 11f0:011c, pcode error at 11f0:011c: Unable to disassemble EXTERNAL block location: 11f0:011c (DecompileCallback)  
+WARN  Decompiling 11f0:0120, pcode error at 11f0:0120: Unable to disassemble EXTERNAL block location: 11f0:0120 (DecompileCallback)  
+WARN  Decompiling 11f0:0124, pcode error at 11f0:0124: Unable to disassemble EXTERNAL block location: 11f0:0124 (DecompileCallback)  
+WARN  Decompiling 11f0:0128, pcode error at 11f0:0128: Unable to disassemble EXTERNAL block location: 11f0:0128 (DecompileCallback)  
+WARN  Decompiling 11f0:012c, pcode error at 11f0:012c: Unable to disassemble EXTERNAL block location: 11f0:012c (DecompileCallback)  
+WARN  Decompiling 11f0:0130, pcode error at 11f0:0130: Unable to disassemble EXTERNAL block location: 11f0:0130 (DecompileCallback)  
+WARN  Decompiling 11f0:0134, pcode error at 11f0:0134: Unable to disassemble EXTERNAL block location: 11f0:0134 (DecompileCallback)  
+WARN  Decompiling 11f0:0138, pcode error at 11f0:0138: Unable to disassemble EXTERNAL block location: 11f0:0138 (DecompileCallback)  
+WARN  Decompiling 11f0:013c, pcode error at 11f0:013c: Unable to disassemble EXTERNAL block location: 11f0:013c (DecompileCallback)  
+WARN  Decompiling 11f0:0140, pcode error at 11f0:0140: Unable to disassemble EXTERNAL block location: 11f0:0140 (DecompileCallback)  
+WARN  Decompiling 11f0:0144, pcode error at 11f0:0144: Unable to disassemble EXTERNAL block location: 11f0:0144 (DecompileCallback)  
+WARN  Decompiling 11f0:0148, pcode error at 11f0:0148: Unable to disassemble EXTERNAL block location: 11f0:0148 (DecompileCallback)  
+WARN  Decompiling 11f0:014c, pcode error at 11f0:014c: Unable to disassemble EXTERNAL block location: 11f0:014c (DecompileCallback)  
+WARN  Decompiling 11f0:0150, pcode error at 11f0:0150: Unable to disassemble EXTERNAL block location: 11f0:0150 (DecompileCallback)  
+WARN  Decompiling 11f0:0154, pcode error at 11f0:0154: Unable to disassemble EXTERNAL block location: 11f0:0154 (DecompileCallback)  
+WARN  Decompiling 11f0:0158, pcode error at 11f0:0158: Unable to disassemble EXTERNAL block location: 11f0:0158 (DecompileCallback)  
+WARN  Decompiling 11f0:015c, pcode error at 11f0:015c: Unable to disassemble EXTERNAL block location: 11f0:015c (DecompileCallback)  
+WARN  Decompiling 11f0:0160, pcode error at 11f0:0160: Unable to disassemble EXTERNAL block location: 11f0:0160 (DecompileCallback)  
+WARN  Decompiling 11f0:0164, pcode error at 11f0:0164: Unable to disassemble EXTERNAL block location: 11f0:0164 (DecompileCallback)  
+WARN  Decompiling 11f0:0168, pcode error at 11f0:0168: Unable to disassemble EXTERNAL block location: 11f0:0168 (DecompileCallback)  
+WARN  Decompiling 11f0:016c, pcode error at 11f0:016c: Unable to disassemble EXTERNAL block location: 11f0:016c (DecompileCallback)  
+WARN  Decompiling 11f0:0170, pcode error at 11f0:0170: Unable to disassemble EXTERNAL block location: 11f0:0170 (DecompileCallback)  
+WARN  Decompiling 11f0:0174, pcode error at 11f0:0174: Unable to disassemble EXTERNAL block location: 11f0:0174 (DecompileCallback)  
+WARN  Decompiling 11f0:0178, pcode error at 11f0:0178: Unable to disassemble EXTERNAL block location: 11f0:0178 (DecompileCallback)  
+WARN  Decompiling 11f0:017c, pcode error at 11f0:017c: Unable to disassemble EXTERNAL block location: 11f0:017c (DecompileCallback)  
+WARN  Decompiling 11f0:0180, pcode error at 11f0:0180: Unable to disassemble EXTERNAL block location: 11f0:0180 (DecompileCallback)  
+WARN  Decompiling 11f0:0184, pcode error at 11f0:0184: Unable to disassemble EXTERNAL block location: 11f0:0184 (DecompileCallback)  
+WARN  Decompiling 11f0:0188, pcode error at 11f0:0188: Unable to disassemble EXTERNAL block location: 11f0:0188 (DecompileCallback)  
+WARN  Decompiling 11f0:018c, pcode error at 11f0:018c: Unable to disassemble EXTERNAL block location: 11f0:018c (DecompileCallback)  
+WARN  Decompiling 11f0:0190, pcode error at 11f0:0190: Unable to disassemble EXTERNAL block location: 11f0:0190 (DecompileCallback)  
+WARN  Decompiling 11f0:0194, pcode error at 11f0:0194: Unable to disassemble EXTERNAL block location: 11f0:0194 (DecompileCallback)  
+WARN  Decompiling 11f0:0198, pcode error at 11f0:0198: Unable to disassemble EXTERNAL block location: 11f0:0198 (DecompileCallback)  
+WARN  Decompiling 11f0:019c, pcode error at 11f0:019c: Unable to disassemble EXTERNAL block location: 11f0:019c (DecompileCallback)  
+WARN  Decompiling 11f0:01a0, pcode error at 11f0:01a0: Unable to disassemble EXTERNAL block location: 11f0:01a0 (DecompileCallback)  
+WARN  Decompiling 11f0:01a4, pcode error at 11f0:01a4: Unable to disassemble EXTERNAL block location: 11f0:01a4 (DecompileCallback)  
+WARN  Decompiling 11f0:01a8, pcode error at 11f0:01a8: Unable to disassemble EXTERNAL block location: 11f0:01a8 (DecompileCallback)  
+WARN  Decompiling 11f0:01ac, pcode error at 11f0:01ac: Unable to disassemble EXTERNAL block location: 11f0:01ac (DecompileCallback)  
+WARN  Decompiling 11f0:01b0, pcode error at 11f0:01b0: Unable to disassemble EXTERNAL block location: 11f0:01b0 (DecompileCallback)  
+WARN  Decompiling 11f0:01b4, pcode error at 11f0:01b4: Unable to disassemble EXTERNAL block location: 11f0:01b4 (DecompileCallback)  
+WARN  Decompiling 11f0:01b8, pcode error at 11f0:01b8: Unable to disassemble EXTERNAL block location: 11f0:01b8 (DecompileCallback)  
+WARN  Decompiling 11f0:01bc, pcode error at 11f0:01bc: Unable to disassemble EXTERNAL block location: 11f0:01bc (DecompileCallback)  
+WARN  Decompiling 11f0:01c0, pcode error at 11f0:01c0: Unable to disassemble EXTERNAL block location: 11f0:01c0 (DecompileCallback)  
+WARN  Decompiling 11f0:01c4, pcode error at 11f0:01c4: Unable to disassemble EXTERNAL block location: 11f0:01c4 (DecompileCallback)  
+WARN  Decompiling 11f0:01c8, pcode error at 11f0:01c8: Unable to disassemble EXTERNAL block location: 11f0:01c8 (DecompileCallback)  
+WARN  Decompiling 11f0:01cc, pcode error at 11f0:01cc: Unable to disassemble EXTERNAL block location: 11f0:01cc (DecompileCallback)  
+WARN  Decompiling 11f0:01d0, pcode error at 11f0:01d0: Unable to disassemble EXTERNAL block location: 11f0:01d0 (DecompileCallback)  
+WARN  Decompiling 11f0:01d4, pcode error at 11f0:01d4: Unable to disassemble EXTERNAL block location: 11f0:01d4 (DecompileCallback)  
+WARN  Decompiling 11f0:01d8, pcode error at 11f0:01d8: Unable to disassemble EXTERNAL block location: 11f0:01d8 (DecompileCallback)  
+WARN  Decompiling 11f0:01dc, pcode error at 11f0:01dc: Unable to disassemble EXTERNAL block location: 11f0:01dc (DecompileCallback)  
+WARN  Decompiling 11f0:01e0, pcode error at 11f0:01e0: Unable to disassemble EXTERNAL block location: 11f0:01e0 (DecompileCallback)  
+WARN  Decompiling 11f0:01e4, pcode error at 11f0:01e4: Unable to disassemble EXTERNAL block location: 11f0:01e4 (DecompileCallback)  
+WARN  Decompiling 11f0:01e8, pcode error at 11f0:01e8: Unable to disassemble EXTERNAL block location: 11f0:01e8 (DecompileCallback)  
+WARN  Decompiling 11f0:01ec, pcode error at 11f0:01ec: Unable to disassemble EXTERNAL block location: 11f0:01ec (DecompileCallback)  
+WARN  Decompiling 11f0:01f0, pcode error at 11f0:01f0: Unable to disassemble EXTERNAL block location: 11f0:01f0 (DecompileCallback)  
+WARN  Decompiling 11f0:01f4, pcode error at 11f0:01f4: Unable to disassemble EXTERNAL block location: 11f0:01f4 (DecompileCallback)  
+WARN  Decompiling 11f0:01f8, pcode error at 11f0:01f8: Unable to disassemble EXTERNAL block location: 11f0:01f8 (DecompileCallback)  
+WARN  Decompiling 11f0:01fc, pcode error at 11f0:01fc: Unable to disassemble EXTERNAL block location: 11f0:01fc (DecompileCallback)  
+WARN  Decompiling 11f0:0200, pcode error at 11f0:0200: Unable to disassemble EXTERNAL block location: 11f0:0200 (DecompileCallback)  
+WARN  Decompiling 11f0:0204, pcode error at 11f0:0204: Unable to disassemble EXTERNAL block location: 11f0:0204 (DecompileCallback)  
+WARN  Decompiling 11f0:0208, pcode error at 11f0:0208: Unable to disassemble EXTERNAL block location: 11f0:0208 (DecompileCallback)  
+WARN  Decompiling 11f0:020c, pcode error at 11f0:020c: Unable to disassemble EXTERNAL block location: 11f0:020c (DecompileCallback)  
+WARN  Decompiling 11f0:0210, pcode error at 11f0:0210: Unable to disassemble EXTERNAL block location: 11f0:0210 (DecompileCallback)  
+WARN  Decompiling 11f0:0214, pcode error at 11f0:0214: Unable to disassemble EXTERNAL block location: 11f0:0214 (DecompileCallback)  
+WARN  Decompiling 11f0:0218, pcode error at 11f0:0218: Unable to disassemble EXTERNAL block location: 11f0:0218 (DecompileCallback)  
+WARN  Decompiling 11f0:021c, pcode error at 11f0:021c: Unable to disassemble EXTERNAL block location: 11f0:021c (DecompileCallback)  
+WARN  Decompiling 11f0:0220, pcode error at 11f0:0220: Unable to disassemble EXTERNAL block location: 11f0:0220 (DecompileCallback)  
+WARN  Decompiling 11f0:0224, pcode error at 11f0:0224: Unable to disassemble EXTERNAL block location: 11f0:0224 (DecompileCallback)  
+WARN  Decompiling 11f0:0228, pcode error at 11f0:0228: Unable to disassemble EXTERNAL block location: 11f0:0228 (DecompileCallback)  
+WARN  Decompiling 11f0:022c, pcode error at 11f0:022c: Unable to disassemble EXTERNAL block location: 11f0:022c (DecompileCallback)  
+WARN  Decompiling 11f0:0230, pcode error at 11f0:0230: Unable to disassemble EXTERNAL block location: 11f0:0230 (DecompileCallback)  
+WARN  Decompiling 11f0:0234, pcode error at 11f0:0234: Unable to disassemble EXTERNAL block location: 11f0:0234 (DecompileCallback)  
+WARN  Decompiling 11f0:0238, pcode error at 11f0:0238: Unable to disassemble EXTERNAL block location: 11f0:0238 (DecompileCallback)  
+WARN  Decompiling 1000:bbb0, pcode error at 1000:c430: Could not follow disassembly flow into non-existing memory at 1000:c430 (DecompileCallback)  
+WARN  Decompiling 1000:bbb0, pcode error at 1000:c459: Could not follow disassembly flow into non-existing memory at 1000:c459 (DecompileCallback)  
+WARN  Decompiling 1000:bbb0, pcode error at 1000:c46b: Could not follow disassembly flow into non-existing memory at 1000:c46b (DecompileCallback)  
+WARN  Decompiling 1000:bbb0, pcode error at 1000:c430: Could not follow disassembly flow into non-existing memory at 1000:c430 (DecompileCallback)  
+WARN  Decompiling 1000:bbb0, pcode error at 1000:c459: Could not follow disassembly flow into non-existing memory at 1000:c459 (DecompileCallback)  
+WARN  Decompiling 1000:bbb0, pcode error at 1000:c46b: Could not follow disassembly flow into non-existing memory at 1000:c46b (DecompileCallback)  
+WARN  Decompiling 1000:bbb0, pcode error at 1000:c430: Could not follow disassembly flow into non-existing memory at 1000:c430 (DecompileCallback)  
+WARN  Decompiling 1000:bbb0, pcode error at 1000:c459: Could not follow disassembly flow into non-existing memory at 1000:c459 (DecompileCallback)  
+WARN  Decompiling 1000:bbb0, pcode error at 1000:c46b: Could not follow disassembly flow into non-existing memory at 1000:c46b (DecompileCallback)  
+WARN  Decompiling 1000:bbb0, pcode error at 1000:c430: Could not follow disassembly flow into non-existing memory at 1000:c430 (DecompileCallback)  
+WARN  Decompiling 1000:bbb0, pcode error at 1000:c459: Could not follow disassembly flow into non-existing memory at 1000:c459 (DecompileCallback)  
+WARN  Decompiling 1000:bbb0, pcode error at 1000:c46b: Could not follow disassembly flow into non-existing memory at 1000:c46b (DecompileCallback)  
+WARN  Decompiling 1000:bd1a, pcode error at 1000:c430: Could not follow disassembly flow into non-existing memory at 1000:c430 (DecompileCallback)  
+WARN  Decompiling 1000:bd1a, pcode error at 1000:c459: Could not follow disassembly flow into non-existing memory at 1000:c459 (DecompileCallback)  
+WARN  Decompiling 1000:bd1a, pcode error at 1000:c46b: Could not follow disassembly flow into non-existing memory at 1000:c46b (DecompileCallback)  
+WARN  Decompiling 1000:bd1a, pcode error at 1000:c430: Could not follow disassembly flow into non-existing memory at 1000:c430 (DecompileCallback)  
+WARN  Decompiling 1000:bd1a, pcode error at 1000:c459: Could not follow disassembly flow into non-existing memory at 1000:c459 (DecompileCallback)  
+WARN  Decompiling 1000:bd1a, pcode error at 1000:c46b: Could not follow disassembly flow into non-existing memory at 1000:c46b (DecompileCallback)  
+INFO  ExportModule.java> EXPORT COMPLETE functions=273 decompiled=271 assembly_only=2 out=/home/rick/Documents/Rebuilds/Autobahn Raser III/original-game-decompiled/decompiled/updater__UnWise.exe (GhidraScript)  
+INFO  ANALYZING changes made by post scripts: file:///home/rick/Documents/Rebuilds/Autobahn Raser III/original-game-decompiled/original/install/UnWise.exe (HeadlessAnalyzer)  
+WARN  Decompiling 1000:bd1a, pcode error at 1000:c430: Could not follow disassembly flow into non-existing memory at 1000:c430 (DecompileCallback)  
+WARN  Decompiling 1000:bd1a, pcode error at 1000:c459: Could not follow disassembly flow into non-existing memory at 1000:c459 (DecompileCallback)  
+WARN  Decompiling 1000:bd1a, pcode error at 1000:c46b: Could not follow disassembly flow into non-existing memory at 1000:c46b (DecompileCallback)  
+WARN  Decompiling 1000:bbb0, pcode error at 1000:c430: Could not follow disassembly flow into non-existing memory at 1000:c430 (DecompileCallback)  
+WARN  Decompiling 1000:bbb0, pcode error at 1000:c459: Could not follow disassembly flow into non-existing memory at 1000:c459 (DecompileCallback)  
+WARN  Decompiling 1000:bbb0, pcode error at 1000:c46b: Could not follow disassembly flow into non-existing memory at 1000:c46b (DecompileCallback)  
+INFO  -----------------------------------------------------
+    Call Convention ID                         0.000 secs
+    Call-Fixup Installer                       0.000 secs
+    Data Reference                             0.000 secs
+    Decompiler Parameter ID                   61.052 secs
+    Decompiler Switch Analysis                 0.001 secs
+    Non-Returning Functions - Discovered       0.001 secs
+    Reference                                  0.000 secs
+    Scalar Operand References                  0.000 secs
+    Segmented X86 Calling Conventions          0.000 secs
+    Shared Return Calls                        0.000 secs
+    Stack                                      0.004 secs
+    Subroutine References                      0.001 secs
+    X86 Function Callee Purge                  0.001 secs
+    x86 Constant Reference Analyzer            0.004 secs
+-----------------------------------------------------
+     Total Time   61 secs
+-----------------------------------------------------
+ (AutoAnalysisManager)  
+INFO  REPORT: Post-analysis succeeded for file: file:///home/rick/Documents/Rebuilds/Autobahn Raser III/original-game-decompiled/original/install/UnWise.exe (HeadlessAnalyzer)  
+INFO  /UnWise.exe: file created (rick) (LocalFileSystem)  
+INFO  REPORT: Save succeeded for: /UnWise.exe (analysis:/UnWise.exe) (HeadlessAnalyzer)  
+INFO  REPORT: Import succeeded (HeadlessAnalyzer)  

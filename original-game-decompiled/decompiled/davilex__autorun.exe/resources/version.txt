@@ -1,0 +1,10 @@
+CompanyName: Davilex Software B.V.
+FileDescription: Davilex CD-ROM AutoRun program
+FileVersion: 1.1.0.0
+InternalName: AutoRun
+LegalCopyright: Copyright Â© 1999 Davilex Software B.V.
+LegalTrademarks: 
+OriginalFilename: AutoRun.exe
+ProductName: AutoRun
+ProductVersion: 1.1.0.0
+Comments: 

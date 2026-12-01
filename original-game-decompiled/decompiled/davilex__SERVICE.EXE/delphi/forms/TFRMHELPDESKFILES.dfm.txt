@@ -1,0 +1,143 @@
+object frmHelpdeskFiles: TfrmHelpdeskFiles
+  Left = 200
+  Top = 124
+  BorderIcons = [biHelp]
+  BorderStyle = bsDialog
+  Caption = 'Bijlagen'
+  ClientHeight = 304
+  ClientWidth = 423
+  Font.Charset = DEFAULT_CHARSET
+  Font.Color = clWindowText
+  Font.Height = -14
+  Font.Name = 'MS Sans Serif'
+  Font.Style = []
+  OnCreate = FormCreate
+  OnShow = FormShow
+  PixelsPerInch = 120
+  TextHeight = 16
+  object Bevel1: TBevel
+    Left = 0
+    Top = 251
+    Width = 423
+    Height = 3
+    Align = alBottom
+  end
+  object lblAppendix: TLabel
+    Left = 20
+    Top = 15
+    Width = 197
+    Height = 16
+    Caption = '&Bijlagen van het helpdeskrapport'
+    FocusControl = lstFiles
+  end
+  object Panel1: TPanel
+    Left = 0
+    Top = 254
+    Width = 423
+    Height = 50
+    Align = alBottom
+    BevelOuter = bvNone
+    TabOrder = 0
+    object btnOK: TDaviButton
+      Left = 20
+      Top = 15
+      Width = 128
+      Height = 29
+      Font.Charset = DEFAULT_CHARSET
+      Font.Color = clBtnText
+      Font.Height = -17
+      Font.Name = 'MS Sans Serif'
+      Font.Style = []
+      ParentFont = False
+      TabOrder = 0
+      Kind = bkOK
+      Margin = 4
+    end
+    object btnCancel: TDaviButton
+      Left = 148
+      Top = 15
+      Width = 128
+      Height = 29
+      Font.Charset = DEFAULT_CHARSET
+      Font.Color = clBtnText
+      Font.Height = -17
+      Font.Name = 'MS Sans Serif'
+      Font.Style = []
+      ParentFont = False
+      TabOrder = 1
+      Kind = bkCancel
+      Margin = 4
+    end
+    object btnHelp: TDaviButton
+      Left = 276
+      Top = 15
+      Width = 128
+      Height = 29
+      Font.Charset = DEFAULT_CHARSET
+      Font.Color = clBtnText
+      Font.Height = -17
+      Font.Name = 'MS Sans Serif'
+      Font.Style = []
+      ParentFont = False
+      TabOrder = 2
+      Kind = bkHelp
+      Margin = 4
+    end
+  end
+  object lstFiles: TListView
+    Left = 20
+    Top = 39
+    Width = 380
+    Height = 154
+    OnClick = lstFilesClick
+    Columns = <
+      item
+        Caption = 'Naam'
+        Width = 225
+      end
+      item
+        Alignment = taRightJustify
+        Caption = 'Grootte'
+        Width = 80
+      end
+    >
+    TabOrder = 1
+    ViewStyle = vsReport
+  end
+  object btnListAdd: TDaviButton
+    Left = 20
+    Top = 207
+    Width = 128
+    Height = 29
+    Font.Charset = DEFAULT_CHARSET
+    Font.Color = clBtnText
+    Font.Height = -17
+    Font.Name = 'MS Sans Serif'
+    Font.Style = []
+    ParentFont = False
+    TabOrder = 2
+    OnClick = btnListAddClick
+    Kind = bkListAdd
+    Margin = 4
+  end
+  object btnListDelete: TDaviButton
+    Left = 148
+    Top = 207
+    Width = 128
+    Height = 29
+    Font.Charset = DEFAULT_CHARSET
+    Font.Color = clBtnText
+    Font.Height = -17
+    Font.Name = 'MS Sans Serif'
+    Font.Style = []
+    ParentFont = False
+    TabOrder = 3
+    OnClick = btnListDeleteClick
+    Kind = bkListDelete
+    Margin = 4
+  end
+  object dlgOpenAppendix: TOpenDialog
+    Left = 272
+    Top = 168
+  end
+end

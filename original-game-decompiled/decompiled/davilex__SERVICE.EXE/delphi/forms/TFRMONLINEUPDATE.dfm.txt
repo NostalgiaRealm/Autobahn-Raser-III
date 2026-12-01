@@ -1,0 +1,534 @@
+object frmOnlineUpdate: TfrmOnlineUpdate
+  Left = 248
+  Top = 167
+  BorderStyle = bsDialog
+  Caption = 'Online Update'
+  ClientHeight = 285
+  ClientWidth = 439
+  Color = clBtnFace
+  Font.Charset = DEFAULT_CHARSET
+  Font.Color = clWindowText
+  Font.Height = -11
+  Font.Name = 'MS Sans Serif'
+  Font.Style = []
+  KeyPreview = True
+  OldCreateOrder = True
+  Position = poScreenCenter
+  OnCreate = FormCreate
+  OnShow = FormShow
+  OnCancelClick = FormCancelClick
+  OnEnterPage = FormEnterPage
+  OnExitPage = FormExitPage
+  Pages = pageOnlineUpdate
+  PixelsPerInch = 96
+  TextHeight = 13
+  object pageOnlineUpdate: TPageControl
+    Left = 0
+    Top = 0
+    Width = 439
+    Height = 285
+    ActivePage = tabInstall
+    Align = alClient
+    TabOrder = 0
+    object tabConnection: TTabSheet
+      Caption = 'Verbinding maken'
+      object lblIntro1: TLabel
+        Left = 16
+        Top = 8
+        Width = 395
+        Height = 13
+        Caption = 'Online Update maakt verbinding met het Internet om te controleren of'
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clWindowText
+        Font.Height = -12
+        Font.Name = 'MS Sans Serif'
+        Font.Style = [fsBold]
+        ParentFont = False
+      end
+      object lblIntro2: TLabel
+        Left = 16
+        Top = 24
+        Width = 375
+        Height = 13
+        Caption = 'er nieuwere versies beschikbaar zijn van de door u geregistreerde'
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clWindowText
+        Font.Height = -12
+        Font.Name = 'MS Sans Serif'
+        Font.Style = [fsBold]
+        ParentFont = False
+      end
+      object lblIntro3: TLabel
+        Left = 16
+        Top = 40
+        Width = 75
+        Height = 13
+        Caption = "programma's."
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clWindowText
+        Font.Height = -12
+        Font.Name = 'MS Sans Serif'
+        Font.Style = [fsBold]
+        ParentFont = False
+      end
+      object lblIntro4: TLabel
+        Left = 16
+        Top = 64
+        Width = 389
+        Height = 13
+        Caption = 'Online Update geeft u daarna de mogelijkheid een of meer updates te downloaden'
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clWindowText
+        Font.Height = -12
+        Font.Name = 'MS Sans Serif'
+        Font.Style = []
+        ParentFont = False
+      end
+      object lblIntro5: TLabel
+        Left = 16
+        Top = 80
+        Width = 77
+        Height = 13
+        Caption = 'en te installeren.'
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clWindowText
+        Font.Height = -12
+        Font.Name = 'MS Sans Serif'
+        Font.Style = []
+        ParentFont = False
+      end
+      object lblIntro6: TLabel
+        Left = 16
+        Top = 112
+        Width = 353
+        Height = 13
+        Caption = 'Meer informatie over de programma-updates is te vinden op Davilex Online:'
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clWindowText
+        Font.Height = -12
+        Font.Name = 'MS Sans Serif'
+        Font.Style = []
+        ParentFont = False
+      end
+      object lblURL: TLabel
+        Left = 16
+        Top = 128
+        Width = 102
+        Height = 13
+        Cursor = crHandPoint
+        Caption = 'http://www.davilex.nl'
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clGreen
+        Font.Height = -12
+        Font.Name = 'MS Sans Serif'
+        Font.Style = [fsUnderline]
+        ParentFont = False
+      end
+      object lblIntro7: TLabel
+        Left = 16
+        Top = 160
+        Width = 378
+        Height = 13
+        Caption = "Klik op 'Volgende' om te controleren of er een update beschikbaar is op Internet."
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clWindowText
+        Font.Height = -12
+        Font.Name = 'MS Sans Serif'
+        Font.Style = []
+        ParentFont = False
+      end
+    end
+    object tabNoUpdates: TTabSheet
+      Caption = 'Geen nieuwe updates'
+      object Label1: TLabel
+        Left = 16
+        Top = 120
+        Width = 353
+        Height = 13
+        Caption = 'Meer informatie over de programma-updates is te vinden op Davilex Online:'
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clWindowText
+        Font.Height = -12
+        Font.Name = 'MS Sans Serif'
+        Font.Style = []
+        ParentFont = False
+      end
+      object lblUrl2: TLabel
+        Left = 16
+        Top = 136
+        Width = 102
+        Height = 13
+        Cursor = crHandPoint
+        Caption = 'http://www.davilex.nl'
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clGreen
+        Font.Height = -12
+        Font.Name = 'MS Sans Serif'
+        Font.Style = [fsUnderline]
+        ParentFont = False
+      end
+      object Label3: TLabel
+        Left = 16
+        Top = 8
+        Width = 381
+        Height = 13
+        Caption = 'U werkt op dit moment met de meest recente versies van de door u'
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clWindowText
+        Font.Height = -12
+        Font.Name = 'MS Sans Serif'
+        Font.Style = [fsBold]
+        ParentFont = False
+      end
+      object Label4: TLabel
+        Left = 16
+        Top = 24
+        Width = 206
+        Height = 13
+        Caption = "geregistreerde Davilex programma's."
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clWindowText
+        Font.Height = -12
+        Font.Name = 'MS Sans Serif'
+        Font.Style = [fsBold]
+        ParentFont = False
+      end
+      object Label5: TLabel
+        Left = 16
+        Top = 56
+        Width = 187
+        Height = 13
+        Caption = 'Probeert u het over enige tijd nogmaals.'
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clWindowText
+        Font.Height = -12
+        Font.Name = 'MS Sans Serif'
+        Font.Style = []
+        ParentFont = False
+      end
+      object Label6: TLabel
+        Left = 16
+        Top = 208
+        Width = 241
+        Height = 13
+        Caption = "Klik op 'Voltooien' om Online Update te beëindigen."
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clWindowText
+        Font.Height = -12
+        Font.Name = 'MS Sans Serif'
+        Font.Style = []
+        ParentFont = False
+      end
+      object Label7: TLabel
+        Left = 16
+        Top = 176
+        Width = 279
+        Height = 13
+        Caption = 'U kunt de verbinding met het Internet verbreken.'
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clWindowText
+        Font.Height = -12
+        Font.Name = 'MS Sans Serif'
+        Font.Style = [fsBold]
+        ParentFont = False
+      end
+      object Label21: TLabel
+        Left = 16
+        Top = 72
+        Width = 401
+        Height = 13
+        Caption = 'Als u zich abonneert op Davilex E-nieuws, wordt u per e-mail op de hoogte gehouden'
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clWindowText
+        Font.Height = -12
+        Font.Name = 'MS Sans Serif'
+        Font.Style = []
+        ParentFont = False
+      end
+      object Label22: TLabel
+        Left = 16
+        Top = 88
+        Width = 99
+        Height = 13
+        Caption = 'van nieuwe updates.'
+      end
+    end
+    object tabUpdates: TTabSheet
+      Caption = 'Nieuwe updates'
+      object Label8: TLabel
+        Left = 16
+        Top = 8
+        Width = 354
+        Height = 13
+        Caption = 'Er zijn updates beschikbaar van door u geregistreerde Davilex'
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clWindowText
+        Font.Height = -12
+        Font.Name = 'MS Sans Serif'
+        Font.Style = [fsBold]
+        ParentFont = False
+      end
+      object Label9: TLabel
+        Left = 16
+        Top = 24
+        Width = 75
+        Height = 13
+        Caption = "programma's."
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clWindowText
+        Font.Height = -12
+        Font.Name = 'MS Sans Serif'
+        Font.Style = [fsBold]
+        ParentFont = False
+      end
+      object Label10: TLabel
+        Left = 16
+        Top = 56
+        Width = 203
+        Height = 13
+        Caption = 'Markeer de updates die u wilt downloaden.'
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clWindowText
+        Font.Height = -12
+        Font.Name = 'MS Sans Serif'
+        Font.Style = []
+        ParentFont = False
+      end
+      object Label11: TLabel
+        Left = 16
+        Top = 72
+        Width = 349
+        Height = 13
+        Caption = "Klik op 'Info' als u meer informatie wilt over de veranderingen in de update."
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clWindowText
+        Font.Height = -12
+        Font.Name = 'MS Sans Serif'
+        Font.Style = []
+        ParentFont = False
+      end
+      object Label12: TLabel
+        Left = 16
+        Top = 236
+        Width = 298
+        Height = 13
+        Caption = "Klik op 'Volgende' om de gemarkeerde updates te downloaden."
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clWindowText
+        Font.Height = -12
+        Font.Name = 'MS Sans Serif'
+        Font.Style = []
+        ParentFont = False
+      end
+      object lstUpdates: TListView
+        Left = 16
+        Top = 96
+        Width = 393
+        Height = 97
+        Checkboxes = True
+        Columns = <
+          item
+            Caption = '     Programma'
+            Width = 189
+          end
+          item
+            Caption = 'Versie'
+            Width = 70
+          end
+          item
+            Caption = 'Datum'
+            Width = 70
+          end
+          item
+            Caption = 'Grootte'
+            Width = 60
+          end
+        >
+        ColumnClick = False
+        HideSelection = False
+        HotTrackStyles = []
+        SmallImages = imgUpdates
+        SortType = stText
+        TabOrder = 0
+        ViewStyle = vsReport
+        OnChange = lstUpdatesChange
+      end
+      object btnInfo: TDaviButton
+        Left = 16
+        Top = 200
+        Width = 104
+        Height = 24
+        Caption = 'Info'
+        Enabled = False
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clBtnText
+        Font.Height = -11
+        Font.Name = 'MS Sans Serif'
+        Font.Style = []
+        ParentFont = False
+        TabOrder = 1
+        OnClick = btnInfoClick
+        Glyph.Data = {binary 482 bytes de010000424dde01000000000000760000002800000024000000120000000100}
+        Margin = 4
+        NumGlyphs = 2
+      end
+      object pnlInfo: TPanel
+        Left = 120
+        Top = 200
+        Width = 289
+        Height = 25
+        Caption = '2 updates gemarkeerd. Totale download-grootte: 1080 kB.'
+        Color = clBtnShadow
+        TabOrder = 2
+      end
+    end
+    object tabInstall: TTabSheet
+      Caption = 'Updates installeren'
+      object Label13: TLabel
+        Left = 16
+        Top = 8
+        Width = 122
+        Height = 13
+        Caption = 'Update nu installeren'
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clWindowText
+        Font.Height = -12
+        Font.Name = 'MS Sans Serif'
+        Font.Style = [fsBold]
+        ParentFont = False
+      end
+      object Label14: TLabel
+        Left = 16
+        Top = 24
+        Width = 373
+        Height = 13
+        Caption = 'Controleer of het programma waarvan u de update wilt installeren, afgesloten is.'
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clWindowText
+        Font.Height = -12
+        Font.Name = 'MS Sans Serif'
+        Font.Style = []
+        ParentFont = False
+      end
+      object Label15: TLabel
+        Left = 16
+        Top = 40
+        Width = 297
+        Height = 13
+        Caption = 'Dubbelklik op het pictogram om de Installatie Wizard te starten.'
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clWindowText
+        Font.Height = -12
+        Font.Name = 'MS Sans Serif'
+        Font.Style = []
+        ParentFont = False
+      end
+      object Label16: TLabel
+        Left = 16
+        Top = 168
+        Width = 133
+        Height = 13
+        Caption = 'Update later installeren'
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clWindowText
+        Font.Height = -12
+        Font.Name = 'MS Sans Serif'
+        Font.Style = [fsBold]
+        ParentFont = False
+      end
+      object Label17: TLabel
+        Left = 16
+        Top = 184
+        Width = 343
+        Height = 13
+        Caption = 'De pictogrammen van de updates staan ook in het hoofdvenster van het'
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clWindowText
+        Font.Height = -12
+        Font.Name = 'MS Sans Serif'
+        Font.Style = []
+        ParentFont = False
+      end
+      object Label18: TLabel
+        Left = 16
+        Top = 200
+        Width = 367
+        Height = 13
+        Caption = 'Serviceprogramma. U kunt de updates op een later moment installeren door te'
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clWindowText
+        Font.Height = -12
+        Font.Name = 'MS Sans Serif'
+        Font.Style = []
+        ParentFont = False
+      end
+      object Label19: TLabel
+        Left = 16
+        Top = 216
+        Width = 245
+        Height = 13
+        Caption = 'dubbelklikken op het pictogram in het hoofdvenster.'
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clWindowText
+        Font.Height = -12
+        Font.Name = 'MS Sans Serif'
+        Font.Style = []
+        ParentFont = False
+      end
+      object Label20: TLabel
+        Left = 16
+        Top = 240
+        Width = 241
+        Height = 13
+        Caption = "Klik op 'Voltooien' om Online Update te beëindigen."
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clWindowText
+        Font.Height = -12
+        Font.Name = 'MS Sans Serif'
+        Font.Style = []
+        ParentFont = False
+      end
+      object btnInstall: TDaviButton
+        Left = 16
+        Top = 136
+        Width = 104
+        Height = 24
+        Caption = 'Installeren'
+        Enabled = False
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clBtnText
+        Font.Height = -11
+        Font.Name = 'MS Sans Serif'
+        Font.Style = []
+        ParentFont = False
+        TabOrder = 0
+        OnClick = btnInstallClick
+        Glyph.Data = {binary 482 bytes de010000424dde01000000000000760000002800000024000000120000000100}
+        Margin = 4
+        NumGlyphs = 2
+      end
+      object lstSetups: TServiceItemListView
+        Left = 16
+        Top = 56
+        Width = 377
+        Height = 73
+        Columns = <
+
+        >
+        HotTrackStyles = []
+        LargeImages = imgUpdates
+        ReadOnly = True
+        SmallImages = imgUpdates
+        SortType = stText
+        TabOrder = 1
+        OnChange = lstSetupsChange
+        RebuildOnProvided = False
+      end
+    end
+  end
+  object imgUpdates: TImageList
+    Left = 396
+    Top = 32
+    Bitmap = {binary 6652 bytes 361800000a000000424d36180000000000003600000028000000400000003000}
+  end
+end

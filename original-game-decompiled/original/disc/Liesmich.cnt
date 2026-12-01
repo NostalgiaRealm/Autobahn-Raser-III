@@ -1,0 +1,51 @@
+:Base Liesmich.hlp
+:Title Liesmich Autobahn Raser 3
+1 Allgemeines
+2 Allgemeines=Allgemeines
+2 Willkommen=Willkommen
+2 Credits=Credits
+1 Probleme und FAQ
+2 Häufig vorkommende Probleme
+3 Die Steuerung mit Hilfe eines Lenkrads funktioniert nicht oder nicht gut=Die_Steuerung_mit_Hilfe_eines_Lenkrads_funktioniert_nicht_oder_nicht_gut
+3 Die Steuerung mit Hilfe eines Gamepad funktioniert nicht oder nicht gut=Die_Steuerung_mit_Hilfe_eines_Gamepad_funktioniert_nicht_oder_nicht_gut
+3 Nach der Installation startet das Programm nicht richtig=Nach_der_Installation_startet_das_Programm_nicht_richtig
+3 Während des Spiels treffe ich nur auf wenige andere Verkehrsteilnehmer=Während_des_Spiels_treffe_ich_nur_auf_wenige_andere_Verkehrsteilnehmer
+2 Fehlermeldungen
+3 CD nicht gefunden. Bitte CD ROM einlegen.=Kann_die_Urlaubs_Raser_CD-ROM_nicht_finden
+3 Error - ...Blt_surf_2_surf blitting error ( operation not supported)=Error_-_...Blt_surf_2_surf_blitting_error_(_operation_not_supported)
+3 Error-...could not create surface (application out of free memory)=Error_could_not_create_surface_application_out_of_free_memory_
+3 "Die Bildschirmeinstellungen konnten nicht angepasst werden"=Fehlermeldung_Die_Bildschirmeinstellungen_konnten_nicht_angepasst_werden
+2 Anzeige
+3 Mögliche Schwierigkeiten
+4 Das Bild flimmert=Das_Bild_flimmert
+4 Ein ruckhaftes oder schwarzes Bild während des Spiels=Warum_sehe_ich_ein_ruckelndes_oder_schwarzes_Bild_während_des_Spiels?
+4 Die Anzeige während des Spiels ist zu dunkel=Die_Anzeige_w_hrend_des_Spiels_ist_zu_dunkel
+4 Die Raster sind nicht transparent=Die_Raster_sind_nicht_transparent
+4 Probleme mit 3D-Karten=3D-Karten
+3 Mögliche Ursachen und lösungen
+4 Dein System erfüllt die minimalen Systemvoraussetzungen nicht=Dein_System_erf_llt_die_minimalen_Systemvoraussetzungen_nicht
+4 Es sind andere programme unter Windows aktiv=Es_sind_andere_programme_unter_Windows_aktiv
+4 Bildschirmauflösung ist nicht korrekt=Bildschirmauflösung_ist_nicht_korrekt
+4 Der Einstellung Hardware-Beschleunigung ist nicht korrekt=Ändern_der_Einstellung_Hardware-Beschleunigung_des_Bildschirms
+4 Bildschirmschoner ist nicht ausgeschaltet=Bildschirmschoner_ist_nicht_ausgeschaltet
+4 Bildschirmeinstellungen sind nicht korrekt=Bildschirmeinstellungen_sind_nicht_korrekt
+4 Video-einstellungen sind nicht korrekt=Videoeinstellungen_sind_nicht_korrekt
+4 Änderung der Bildwiederholung=Änderung_der_Bildwiederholung
+4 Version der Treiberprogramme für die Videokarte aufspüren=Welche_Version_der_Treiberprogramme_für_die_Videokarte_ist_installiert?
+2 Ton
+3 Während des Spielens des Programms gibt es Probleme mit der Tonwiedergabe=Während_des_Spielens_des_Programms_gibt_es_Probleme_mit_der_Tonwiedergabe
+3 Warum funktioniert nach der Installation von DirectX der Ton unter Windows 95/98 nicht mehr=Warum_funktioniert_nach_der_Installation_von_DirectX_der_Ton_unter_Windows_95/98_nicht_mehr?
+2 DirectX
+3 Warum habe ich nach der Einstellung von DirectX in Windows kein Bild mehr?=Warum_habe_ich_nach_der_Einstellung_von_DirectX_in_Windows_kein_Bild_mehr?
+3 Warum funktioniert nach der Installation von DirectX der Ton unter Windows 95/98 nicht mehr=Warum_funktioniert_nach_der_Installation_von_DirectX_der_Ton_unter_Windows_95/98_nicht_mehr?
+3 Neue DirectX-Treiber=Neue_DirectX_treiber
+2 Systemtipps
+3 Systemtipps: Einleitung=Systemtipps_1
+3 Alle temporären Dateien aus dem Computer entfernen=Alle_temporären_Dateien_aus_dem_Computer_entfernen
+3 Spezielle PowerVR-Einstellungen=Spezielle_PowerVR-Einstellungen
+3 Die Festplatte mit Hilfe des Programms Scandisk auf Fehler hin scannen=Die_Festplatte_mit_Hilfe_des_Programms_Scandisk_auf_Fehler_hin_scannen
+3 Die Festplatte defragmentieren=Die_Festplatte_defragmentieren
+2 Service
+3 Was soll ich tun, wenn ein Problem auftaucht?=Was_soll_ich_tun__wenn_ein_Problem_auftaucht?
+2 Letzte neuigkeiten
+3 Updates und Extras=Updates_und_Extras

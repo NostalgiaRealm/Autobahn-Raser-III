@@ -1,0 +1,3643 @@
+; Text extracted from SERVICE.HLP by winhelp_to_text.py. Formatting, hotspots and pictures omitted.
+; WinHelp version 1.33, flags 0, internal files: |CF1, |CONTEXT, |CTXOMAP, |FONT, |KWBTREE, |KWDATA, |KWMAP, |SYSTEM, |TOPIC, |TTLBTREE, |bm0, |bm1, |bm10, |bm11, |bm12, |bm13, |bm14, |bm15, |bm16, |bm17, |bm18, |bm19, |bm2, |bm20, |bm21, |bm22, |bm23, |bm24, |bm25, |bm26, |bm27, |bm28, |bm29, |bm3, |bm30, |bm31, |bm4, |bm5, |bm6, |bm7, |bm8, |bm9
+
+
+===== TOPIC 1: Wilkommen =====
+
+
+Wilkommen
+
+
+
+
+Wahrscheinlich kennen Sie den Leitspruch von Davilex: Genial in der Praxis! Für Davilex ist es sehr wichtig, Produkte zu liefern, die für ein großes Publikum zugänglich sind. Deswegen wird der Benutzerfreundlichkeit der Programme viel Aufmerksamkeit gewidmet und zu jedem Programm ein Handbuch und eine ausführliche Hilfe-Datei geliefert.
+Um den Benutzern noch mehr behilflich zu sein, 
+wird fast zu jedem Davilex Programm Davi-Service mitgeliefert. Wenn Sie über den normalen Weg keine Lösung zu Ihrem Problem finden, kann dieses Programm Ihnen vielleicht eine Antwort geben! Sie können in Davi-Service den praktischen 
+
+Problemlöser
+
+ zu Rate ziehen. Er zeigt Ihnen alle Möglichkeiten, die dieses Service-Programm Ihnen bietet. Sie können es auch selbst direkt in einem 
+
+Thema aus dem Programm
+
+ nachschlagen. Benutzerfreundlichkeit kommt bei Davilex an erster Stelle!
+
+
+
+
+===== TOPIC 2: Welche Dokumentation kann ich zu Rate ziehen? =====
+
+
+Welche Dokumentation kann ich zu Rate ziehen?
+
+
+
+
+Wenn Sie nicht mehr genau wissen, wie Sie eine bestimmte Handlung ausführen müssen, dann können Sie erst versuchen, eine Antwort in der nachstehenden Dokumentation zu finden.
+
+
+
+
+Handbuch 
+
+ 
+
+
+Hilfe-Datei 
+
+ 
+
+
+LiesMich-Datei 
+
+ 
+
+
+Häufig gestellte Fragen im Internet 
+
+ 
+
+
+
+Haben die oben aufgeführten Dokumentationen Ihnen keine Antwort gegeben? Dann können Sie über den 
+
+Problemlöser
+
+ Ihre Frage oder Ihr Problem bezüglich des Programms dem Helpdesk vorlegen. Sie bekommen dann so schnell wie möglich eine Antwort. 
+
+
+
+
+===== TOPIC 3: Hilfe-Datei =====
+
+
+Hilfe-Datei
+
+
+
+
+Die Hilfe-Datei Ihres Davilex Produktes enthält ausführliche Informationen über alle Funktionen und Bestandteile des Programms. Wie Sie diese Hilfe-Funktion am besten benutzen, lesen Sie in dem Abschnitt 
+
+Hilfe benutzen
+
+  
+
+
+
+Siehe auch:
+
+
+
+
+Handbuch 
+
+ 
+
+
+LiesMich-Datei 
+
+ 
+
+
+Häufig gestellte Fragen im Internet 
+
+ 
+
+
+
+
+===== TOPIC 4: Handbuch =====
+
+
+Handbuch
+
+
+
+
+In dem mitgelieferten Handbuch Ihres Davilex Programms werden die wichtigsten Merkmale und Möglichkeiten des Programms erläutert. Anhand von Beispielen aus der Praxis können Sie lesen, wie Sie eine bestimmte Handlung am bequemsten ausführen können.
+
+
+
+Siehe auch:
+
+
+
+
+Hilfe-Datei 
+
+ 
+
+
+LiesMich-Datei 
+
+ 
+
+
+Häufig gestellte Fragen im Internet 
+
+ 
+
+
+
+
+===== TOPIC 5: LiesMich-Datei =====
+
+
+LiesMich-Datei
+
+
+
+
+In der Datei LIESMICH.HLP finden Sie Informationen, die im letzten Moment zur Verfügung standen, sowie z.B. die Lösungen für eventuelle Probleme. Auch werden Anpassungen des Programms, die nicht mehr in dem Handbuch verarbeitet werden konnten, darin aufgenommen. 
+
+Sie finden die LiesMich-Datei zu Davi-Service im Hauptfenster von Davi-Service, nachdem Sie im Listenfeld ein Programm gewählt haben, z.B. Davi-Musik. 
+
+
+
+
+Sie öffnen die Datei, indem Sie auf das Symbol 
+LiesMich 
+in dem Fenster doppelklicken. 
+
+
+
+
+Sie können sich die LiesMich-Datei auch ansehen, ohne Davi-Service zu starten. Dazu gehen Sie im 
+Start
+-Menü zur Programmgruppe Ihres Davilex Programms und wählen dort die Option 
+LiesMich
+.
+
+
+
+Siehe auch:
+
+
+
+
+Handbuch 
+
+ 
+
+
+Hilfe-Datei 
+
+ 
+
+
+Häufig gestellte Fragen im Internet 
+
+ 
+
+
+
+
+===== TOPIC 6: Häufig gestellte Fragen im Internet =====
+
+
+Häufig gestellte Fragen im Internet
+
+
+
+
+Davilex Online ist der Internet-Informationsdienst von Davilex Software. Davilex Online enthält immer die neuesten Informationen über Davilex Software-Produkte. Außerdem finden Sie dort die Antworten zu häufig gestellten Fragen von Benutzern über die verschiedenen Programme.
+
+Wenn Sie auf der Homepage von Davilex Online den Abschnitt 
+Helpdesk 
+selektieren, finden Sie dort eine Übersicht der Fragen, die häufig an unseren Helpdesk gestellt werden. Wenn Sie über einen Internet-Anschluß verfügen, ist es deswegen ratsam diese häufig gestellten Fragen durchzulesen. Möglicherweise ist Ihre Frage ja auch dabei! 
+
+
+
+Start:
+
+
+
+
+
+
+Davilex Online
+
+ 
+
+
+
+
+Siehe auch:
+
+
+
+
+Handbuch 
+
+ 
+
+
+Hilfe-Datei 
+
+ 
+
+
+LiesMich-Datei 
+
+ 
+
+
+
+
+===== TOPIC 7: Konfigurationsregister =====
+
+
+Konfigurationsregister
+
+
+
+Das Register ist ein Sammelplatz, in dem alle Konfigurationseinstellungen aufgeführt werden, die auf der Festplatte Ihres Pcs verteilt sind. 
+
+
+
+
+
+===== TOPIC 8: Symbol =====
+
+
+Symbol
+
+
+
+Ein Symbol ist ein Bild, daß über einem Namen eines Teilbereiches steht. So gibt im Serviceprogramm ein Globus mit Computer den Teilbereich 'Update' wieder.
+
+
+
+
+
+===== TOPIC 9: Hilfe benutzen =====
+
+
+Hilfe benutzen
+
+
+
+Davi-Service bietet Ihnen verschiedene Möglichkeiten, herauszufinden wie das Programm funktioniert: über diese Hilfe-Datei, über die Funktionstaste 
+F1
+ und über Davilex Online. Jede dieser Quellen hat seine eigene Funktion: so können Sie über Davilex Online gezielte Fragen an den Helpdesk stellen und die Hilfe-Datei fungiert als online Nachschlagedokumentation.
+
+
+
+
+Siehe auch:
+
+
+
+
+Funktionstaste F1
+
+ 
+
+
+Davilex Online
+
+ 
+
+
+Online Hilfe-Datei
+
+ 
+
+
+
+
+===== TOPIC 10: Funktionstaste F1 =====
+
+
+Funktionstaste F1
+
+
+
+Wenn Sie mit der Maus auf die Hilfe-Schaltfläche klicken oder die Funktionstaste 
+F1
+ auf Ihrer Tastatur wählen, erscheint ein Hilfe-Text über den Teilbereich (Fenster oder Registerblatt), der in dem Moment aktiviert ist.
+
+
+
+
+Sie finden einen Hilfe-Text zu einer Menü-Option von Davi-Service, indem Sie mit dem Cursor die Menü-Option selektieren und anschließend die 
+F1
+-Taste drücken.
+
+
+
+
+Sie können natürlich auch einfach über die Menü-Option 
+Hilfe
+ð
+Hilfe-Index
+ die Inhaltsangabe der Hilfe-Datei abrufen. Dann suchen Sie von dort weiter nach dem Thema, über das Sie mehr wissen möchten.
+
+
+
+Siehe auch:
+
+
+
+
+Online Hilfe-Datei
+
+ 
+
+
+
+Siehe weiter:
+
+
+
+
+Kopfzeilen in der Hilfe-Datei
+
+ 
+
+
+Suchen in der Hilfe-Datei
+
+ 
+
+
+
+
+
+===== TOPIC 11: Online Hilfe-Datei =====
+
+
+Online Hilfe-Datei
+
+
+
+
+Die Hilfe-Texte einer Hilfe-Datei sind mit den Teilbereichen von Davi-Service und mit einem Davilex Programm verknüpft. Die Texte enthalten einzelne Beschreibungen.
+
+Wenn Sie über einen bestimmten Teil etwas wissen möchten, raten wir Ihnen, diesen Teilbereich im Programm zu selektieren und 
+
+F1
+
+ oder die Hilfe-Schaltfläche zu drücken. Dies ist bei weitem die einfachste Art und Weise. Brauchen Sie mehr Informationen über ein bestimmtes Thema, aber wissen Sie nicht, wo Sie es im Programm finden können? Wählen Sie dann das Menü 
+Hilfe
+ð
+Hilfe-Index
+ 
+und blättern Sie durch das Inhaltsverzeichnis der Hilfe-Datei.
+
+
+
+
+
+Die Hilfe-Texte dieser Hilfe-Datei verdeutlichen detailliert, die Rolle der verschiedenen Bereiche des Programms. Sie sind ein Nachschlagewerk zum Programm und Sie können sie bei Fragen einzeln zu Rate ziehen.
+
+
+
+
+Siehe auch:
+
+
+
+
+Funktionstaste F1
+
+
+
+
+Hilfe benutzen
+
+ 
+
+
+
+
+===== TOPIC 12: Davilex Online =====
+
+
+Davilex Online
+
+
+
+Davilex Online ist der Internet-Informationsdienst von Davilex Software. Wenn Sie über einen Zugang zum Internet verfügen, können Sie diesen Informationsservice kostenlos zu Rate ziehen. Mit der Option 
+Hilfe
+ð
+Davilex im Internet
+ 
+laden Sie direkt die Homepage oder die Helpdesk-Seite der Davilex Online-Site in Ihren Web-Browser.
+
+Wenn Sie die Option 
+Hilfe
+ð
+Davilex im Internet
+ð
+Davilex Online
+ 
+wählen, starten Sie die Homepage von Davilex Online, von der Sie die verschiedensten Informationen über Davilex und über Davilex Produkte abrufen können. Möchten Sie eine Übersicht der häufig gestellten Fragen an den Helpdesk bekommen, wählen Sie dann die Option 
+Hilfe
+ð
+Davilex im Internet
+ð
+Davilex Helpdesk
+ 
+oder selektieren Sie die Option 
+Helpdesk 
+aus dem linken Rahmen der Homepage.
+
+
+
+Start: 
+
+
+
+
+Davilex Online - Homepage
+
+ 
+
+
+
+
+===== TOPIC 13: Violett Kopfzeilen in der Hilfe-Datei =====
+
+
+Violett Kopfzeilen in der Hilfe-Datei
+
+
+
+
+In den Hilfe-Texten von Davi-Service sehen Sie manchmal eine oder mehrere violette Kopfzeilen. Diese Kopfzeilen erscheinen nur dann, wenn es Texte oder Passagen in der Hilfe-Datei gibt, die weitere Informationen enthalten. Sie erscheinen zum Beispiel auch, wenn eine Homepage im Internet gestartet werden kann. 
+
+
+
+Siehe auch/Siehe weiter:
+
+
+
+Unter dieser Kopfzeile stehen Verweise auf andere Hilfe-Texte mit weiteren Informationen. Wenn Sie mit der Maus auf solch einen Verweis klicken, öffnen Sie einen neuen Hilfe-Text im Davi-Service Hilfe-Fenster.
+
+
+
+Start:
+
+
+
+Indem Sie mit der Maus unter der Kopfzeile 
+Start:
+ klicken, können Sie aus dem Hilfe-Text direkt online Informationen über Internet, Programme oder Dateien abrufen.
+
+
+
+Wählen Sie:
+
+
+
+Mit Hilfe der Verweise unter dieser Kopfzeile, können Sie 
+innerhalb
+ eines Hilfe-Textes schnell zu einem Abschnitt springen, über den Sie mehr lesen möchten.
+
+
+
+
+===== TOPIC 14: Suchen in einer Hilfe-Datei =====
+
+
+Suchen in einer Hilfe-Datei
+
+
+
+
+In Davi-Service gibt es verschiedene Möglichkeiten, in der Hilfe-Datei zu suchen, nämlich suchen über das Inhaltsverzeichnis, suchen über den Index, und ausführlich suchen. Diese Möglichkeiten finden Sie auf den Registerblättern, die erscheinen, nachdem Sie die Hilfe-Datei über die Menü-Option 
+Hilfe
+ð
+Index
+ abgerufen haben.
+
+Sind Sie auf der Suche nach Informationen über einen bestimmten Terminus oder Programmbestandteil, dann sind dies die Methoden, um schnell Informationen zu bekommen.
+
+
+
+
+Globales Suchen
+
+
+
+Suchen über Inhalt
+
+ 
+
+Hier suchen Sie an Hand der Titel, die die Texte der Hilfe-Datei tragen.
+
+
+
+
+Normales Suchen
+
+
+
+Suchen über Index
+
+ 
+
+Hier suchen Sie an Hand der Texttitel und Stichwörter.
+
+
+
+
+Ausführ-liches Suchen
+
+
+
+Ausführlich suchen
+
+ 
+
+Hier können Sie nach allen Wörtern, die in den Texten der Hilfe-Datei vorkommen, suchen.
+
+
+
+Benutzen Sie eine englisch sprachige Version von Windows, dann heißen die Registerblätter in der Hilfe-Datei anders. Das Registerblatt 
+Inhalt 
+heißt 
+Contents 
+und 
+Suchen 
+heißt 
+Find
+.
+
+
+
+
+===== TOPIC 15: Suchen über das Index-Registerblatt =====
+
+
+Suchen über das Index-Registerblatt
+
+
+
+Um die Suchfunktion der Hilfe-Datei zu aktivieren, klicken Sie auf das Menü 
+Hilfe
+ð
+Hilfe-Index
+ . Das Hilfe-Fenster mit dem 
+Index
+-Registerblatt der Hilfe-Datei erscheint.
+
+
+Sie haben hier zwei Möglichkeiten zu suchen:
+
+
+
+
+§
+
+Geben Sie das Thema, über das Sie mehr Informationen wünschen, im leeren Feld ein. Sobald Sie anfangen zu tippen, sehen Sie das sich das Listenfeld unter dem Feld ändert: das Stichwort, das am meisten mit dem, was Sie tippen übereinstimmt, wird markiert. Klicken Sie anschließend auf die Schaltfläche 
+Wiedergabe,
+ um den Text abzurufen.
+
+
+
+§
+
+Klicken Sie in das Listenfeld, so daß ein Thema markiert wird. Anschließend benutzen Sie die Pfeiltasten auf Ihrer Tastatur, um durch die Liste zu blättern. 
+
+
+
+Siehe auch:
+
+
+
+
+Suchen über Inhalt
+
+ 
+
+
+Ausführlich Suchen
+
+ 
+
+
+
+
+===== TOPIC 16: Suchen über Inhalt-Registerblatt =====
+
+
+Suchen über Inhalt-Registerblatt
+
+
+
+
+Außer dem Suchen über den Index und über das 
+Suchen
+-Registerblatt (um ausführlich zu suchen) können Sie das Inhaltsverzeichnis benutzen. Das Registerblatt mit diesem Inhaltsverzeichnis rufen Sie über die Menü-Option 
+Hilfe
+ð
+Hilfe-Index
+ 
+ab.
+
+
+Sie suchen folgendermaßen:
+
+
+
+1.
+Öffnen Sie das 
+Inhalt
+-Registerblatt.
+
+
+
+2.
+Blättern Sie mit der Maus oder den Pfeiltasten durch die Themen.
+
+
+
+3.
+Doppelklicken Sie auf das Thema, das Sie sich ansehen möchten oder drucken Sie 
+<Enter>
+.
+
+
+
+Der Hilfe-Text erscheint jetzt.
+
+
+
+Siehe auch:
+
+
+
+
+Suchen über Index
+
+ 
+
+
+Ausführlich suchen
+
+ 
+
+
+
+
+===== TOPIC 17: Ausführlich suchen =====
+
+
+Ausführlich suchen
+
+
+
+Außer dem normalen Suchen über den Index und über das Inhaltsverzeichnis können Sie auch die ausführliche Suchfunktion, die Sie auf dem 
+Suchen
+-Registerblatt finden, benutzen. Der große Unterschied zum Index liegt darin, daß im Index nur die Titel der Themen und die Synonyme aufgenommen sind. In der Liste auf dem 
+Suchen
+-Registerblatt stehen alle Wörter, die in den Texten der Hilfe-Datei vorkommen. Diese Liste mit Wörtern erstellen Sie, sobald Sie das 
+Suchen
+-Registerblatt zum ersten Mal abrufen.
+
+
+
+Arbeitsweise
+
+
+
+1.
+Folgen Sie den Anweisungen des Such-Installations-Assistenten, um die Wörterliste zu erstellen.
+
+
+
+2.
+Geben Sie über die Schaltfläche 
+Optionen
+ an, auf welche Art und Weise gesucht werden soll.
+
+
+
+3.
+Geben Sie das Thema, über das Sie mehr Informationen wünschen, ein. Das von Ihnen getippte Wort wird überall im Text gesucht. Alle Fundorte dieses Wortes werden anschließend angezeigt. Wenn es mehrere gibt, selektieren Sie den Text, in dem Sie die gesuchte Information vermuten.
+
+
+
+4.
+Klicken Sie dann auf 
+Wiedergabe
+, um den Hilfe-Text auf dem Bildschirm zu sehen.
+
+
+
+Siehe auch:
+
+
+
+
+Suchen über Inhalt
+
+
+
+
+Suchen über  Index
+
+ 
+
+
+
+
+===== TOPIC 18: Tastenkombinationen =====
+
+
+Tastenkombinationen
+
+
+
+
+Sie können außer dem Anklicken mit der Maus, in Davi-Service auch einige praktische Tastenkombinationen verwenden.
+
+
+
+Nachstehende Tastenkombinationen können Sie benutzen in:
+
+
+
+
+Fenstern
+
+
+
+Esc
+
+
+Fenster schließen
+
+
+
+¿
+
+
+
+
+OK
+
+
+
+
+F1
+
+
+Hilfe
+
+
+
+Alt-F4
+
+
+
+Programm schließen
+
+
+
+
+Del
+
+
+Löschen
+
+
+
+Strg-P
+
+
+Drucken
+
+
+
+Eingabe-Felder
+
+
+
+Alt-Pfeil 
+¯
+
+
+
+Liste herunterklappen
+
+
+
+Tab
+
+
+
+Nächstes Eingabe-Feld
+
+
+
+
+Shift-Tab
+
+
+Voriges Eingabe-Feld
+
+
+
+F5
+
+
+
+Ersetzen
+
+
+
+
+Strg-C
+
+
+
+Kopieren in die Zwischenablage
+
+
+
+
+Strg-X
+
+
+Ausschneiden
+
+
+
+Strg-V
+
+
+
+Einfügen
+
+
+
+Assistenten
+
+
+
+Bild 
+¯
+
+
+
+Vorige
+
+
+
+
+Bild 
+­
+ 
+
+
+
+Weiter
+
+
+
+Außerdem können Sie auch auf Ihre rechter Maustaste klicken, wenn Sie auf einem Teilbereich stehen. Sie sehen dann ein Menü mit Aktionen, mit denen Sie einige Handlungen schnell ausführen können. 
+
+
+
+
+===== TOPIC 19: Häufig vorkommende Probleme =====
+
+
+Häufig vorkommende Probleme
+
+
+
+
+Dem Davilex Helpdesk werden regelmäßig Fragen gestellt, die mit der Wartung des Computers zu tun haben. 
+
+Diese Fragen sind bezüglich folgender Themen: 
+
+
+
+
+Computer in gutem Zustand halten
+
+ 
+
+
+Ländereinstellungen ändern
+
+ 
+
+
+Grafikkarte einstellen
+
+ 
+
+
+
+
+===== TOPIC 20: Computer in gutem Zustand halten =====
+
+
+Computer in gutem Zustand halten
+
+
+
+
+Manchmal ist es notwendig einige Handlungen auszuführen, um dafür zu sorgen daß der Zustand Ihres Computer verbessert wird. Es kann vorkommen, daß Dateien auf Ihrer Festplatte vorhanden sind, die nicht mehr verwendet werden. 
+
+Es ist notwendig, den Zustand zu verbessern, wenn:
+
+
+
+§
+
+Ein Programm beim Drucken hängenbleibt.
+
+
+
+§
+
+Regelmäßig allgemeine Schutzfehler gemeldet werden.
+
+
+
+§
+
+Ein Programm langsamer arbeitet, als Sie es normalerweise gewohnt sind.
+
+
+
+§
+
+Regelmäßig Fehlermeldungen beim Lesen der Festplatte (I/O error during read) erscheinen.
+
+
+
+§
+
+Meldungen über beschädigte Dateien erscheinen.
+
+
+
+§
+
+Eine Meldung erscheint, daß eine Datei nicht geöffnet werden kann.
+
+
+
+Wenn Sie eine der oben aufgeführten Meldungen bekommen, können Sie folgendermaßen vorgehen: 
+
+
+
+
+Temporäre Dateien löschen
+
+ 
+
+
+Festplatte mit Scandisk kontrollieren
+
+ 
+
+
+Festplatte defragmentieren
+
+ 
+
+
+Die Anzahl der Dateien in CONFIG.SYS ändern
+
+ 
+
+
+
+
+Tip: 
+Wir raten Ihnen die Hilfe-Texte der oben aufgeführten Themen zu drucken, bevor Sie diese Handlungen auf Ihrem Computer ausführen. 
+
+
+
+
+===== TOPIC 21: Temporäre Dateien löschen =====
+
+
+Temporäre Dateien löschen
+
+
+
+Während der Arbeit mit Ihrem Computer können sich auf der Festplatte ungewollt überflüssige Dateien ansammeln. Deswegen ist es ratsam die temporären Dateien regelmäßig von Ihrem Computer zu löschen. Sie können das folgendermaßen machen: 
+
+
+
+
+1.
+Gehen Sie zu 
+Start
+ð
+Beenden
+ 
+und wählen Sie die Option 
+‘
+Im MS-DOS-Modus neu starten
+’
+.
+
+
+
+
+2.
+Tippen Sie: SET 
+¿
+.
+
+
+
+
+3.
+Eine Liste mit Einstellungen Ihres PCs wird erscheinen. In diesen Einstellungen lesen Sie, in welchem Ordner die temporären Dateien aufbewahrt werden, zum Beispiel C:\WINDOWS\TEMP.
+
+
+
+
+4.
+Gehen Sie zum richtigen Ordner. Dazu geben Sie den Befehl CD und dahinter den richtigen Namen des Ordners ein. Zum Beispiel: CD \WINDOWS\TEMP 
+¿
+.
+
+
+
+
+5.
+Löschen Sie alle überflüssigen Dateien mit dem Befehl: DEL *.tmp 
+¿
+.
+
+
+
+
+Wiederholen Sie Schritt 4 und 5, wenn mehrere Ordner mit temporären Dateien existieren. 
+Kehren Sie zu Windows 95 zurück, indem Sie folgenden Befehl eingeben: EXIT 
+¿
+.
+
+
+
+
+Die temporären Dateien sind jetzt gelöscht. 
+
+
+
+
+===== TOPIC 22: Festplatte mit Scandisk kontrollieren =====
+
+
+Festplatte mit Scandisk kontrollieren
+
+
+
+
+Die Festplatte kann beschädigt werden, wenn Ihr Computer regelmäßig abstürzt oder nicht richtig heruntergefahren wird. Sie können auf Ihrer Festplatte nach Fehlern suchen, indem Sie das Programm Scandisk benutzen. Das geht folgendermaßen:
+
+
+
+
+1.
+Wählen Sie die Option 
+Start
+ð
+Ausführen
+.
+ 
+
+
+
+
+2.
+Geben Sie in die Befehlszeile SCANDISK ein und klicken Sie auf 
+OK
+.
+
+
+
+3.
+Selektieren Sie die Optionen 
+‘
+Intensiv
+’
+ und 
+‘
+Fehler automatisch korrigieren
+’
+.
+
+
+
+4.
+Klicken Sie auf die Schaltfläche 
+Starten
+ und folgen Sie den Anweisungen des Programms. 
+
+
+
+Alle überflüssigen Dateien werden auf diese Art und Weise gelöscht. 
+
+
+
+
+===== TOPIC 23: Festplatte defragmentieren =====
+
+
+Festplatte defragmentieren
+
+
+
+
+Das Defragmentieren Ihrer Festplatte sorgt dafür, daß das zersplitterte Dateien wieder zusammengefügt werden. Dadurch wird Speicherplatz auf Ihrer Festplatte frei und Sie können schneller Zugang zu Ihren Dateien bekommen. 
+
+Sie defragmentieren Ihre Festplatte folgendermaßen:
+
+
+
+
+1.
+Wählen Sie die Option 
+Start
+ð
+Ausführen
+.
+
+
+
+
+2.
+Geben Sie die Befehlszeile DEFRAG ein und klicken Sie auf 
+OK
+. Das Programm könnte angeben, daß das Defragmentieren nicht unbedingt notwendig ist, weil nur ein kleiner Teil der Festplatte fragmentiert ist. Wir raten Ihnen das Defragmentieren trotzdem durchzuführen, vor allem wenn Sie Ihre Festplatte nicht regelmäßig defragmentieren. 
+
+
+
+Achtung
+: Wenn Ihr Computer über mehrere Festplatten verfügt, müssen Sie DEFRAG für jede Festplatte einzeln ausführen. Dies kann einige Zeit in Anspruch nehmen und ist abhängig von der Größe Ihrer Festplatte.
+
+
+
+
+===== TOPIC 24: Die Anzahl Dateien CONFIG.SYS ändern =====
+
+
+Die Anzahl Dateien CONFIG.SYS ändern
+
+
+
+
+Sie können Probleme mit Davilex Produkten haben, weil die Anzahl der Dateien, die Sie in Ihrer CONFIG.SYS deklariert haben, nicht ausreichen. 
+
+Sie können die Anzahl der Dateien CONFIG.SYS folgendermaßen anpassen:
+
+
+Für Windows 3.x:
+
+
+
+1.
+Schließen Sie Windows.
+
+
+
+2.
+Geben Sie folgenden Befehl hinter dem 
+‘
+C:\-Prompt
+‘
+ ein: EDIT C:\CONFIG.SYS 
+¿
+.
+
+
+
+
+3.
+Ändern Sie die Zeile FILES=XX in FILES=80.
+
+
+
+4.
+Wählen Sie die Option 
+Datei
+ð
+Speichern 
+und schließen Sie anschließend das Programm. 
+
+
+
+
+5.
+Starten Sie Ihren Computer neu.
+
+
+
+
+Für Windows 95:
+
+
+
+1.
+Gehen Sie zu 
+Start
+ð
+Ausführen
+.
+
+
+
+
+2.
+Geben Sie SYSEDIT in der Ausführzeile ein und klicken Sie auf 
+OK
+.
+
+
+
+
+3.
+Es werden jetzt einige Fenster geöffnet. Das erste Fenster, 
+‘
+AUTOEXEC.BAT
+’
+, können Sie schließen.
+
+
+
+
+4.
+Im Fenster 
+‘
+CONFIG.SYS
+’
+ ändern Sie die Zeile FILES=XX in FILES=80.
+
+
+
+
+5.
+Wählen Sie die Option 
+Datei
+ð
+Speichern
+ und schließen Sie das Fenster.
+
+
+
+
+6.
+Starten Sie Ihren Computer erneut.
+
+
+
+
+
+===== TOPIC 25: Ländereinstellungen ändern =====
+
+
+Ländereinstellungen ändern
+
+
+
+
+Bei manchen Programmen können Probleme entstehen, weil die Ländereinstellungen nicht richtig sind.
+
+Sie sollten die Ländereinstellungen ändern, wenn:
+
+
+
+§
+
+Eine Jahreszahl nur mit zwei Ziffern wiedergegeben wird.
+
+
+
+§
+
+Das Datum oder die Zeit nicht richtig wiedergegeben werden.
+
+
+
+§
+
+Punkte oder Kommata in Beträgen oder Zahlen nicht richtig wiedergegeben werden.
+
+
+
+Für Davilex Produkte gelten standard Ländereinstellungen. Sie können die richtigen Ländereinstellungen folgendermaßen einstellen:
+
+
+
+1.
+Gehen Sie über 
+Start 
+ð
+Einstellungen
+ zur Systemsteuerung und doppelklicken Sie auf das Symbol 
+Ländereinstellungen
+.
+2.
+Selektieren Sie das Registerblatt 
+Gebietsschema 
+und stellen Sie das Land ein auf "Deutsch (Deutschland)".
+
+3.
+Wählen Sie anschließend das Registerblatt 
+Datum
+ und wählen Sie 
+“
+Kurzes Datumsformat
+“
+ und als Format "DD.MM.JJ".
+4.
+Als Datumstrennzeichen geben Sie "." (Punkt) ein.
+
+5.
+Auf dem Registerblatt 
+Zahlen
+ geben Sie als Dezimaltrennzeichen ein Komma ein und als Symbol für Zifferngruppierung einen Punkt.
+
+
+
+6.
+Selektieren Sie das Registerblatt 
+Währung
+ und geben Sie hier die gleichen Werte für Dezimaltrennzeichen und Zifferngruppierung ein wie auf dem Registerblatt 
+Zahlen
+.
+7.
+Klicken Sie jetzt auf die Schaltfläche 
+Übernehmen
+ und anschließend auf 
+OK
+.
+
+
+
+Tip: 
+Es ist ratsam Hilfetexte der oben aufgeführten Themen zu drucken, bevor Sie die Handlungen auf Ihrem Computer ausführen.
+
+
+
+
+===== TOPIC 26: Grafikkarte einstellen =====
+
+
+Grafikkarte einstellen
+
+
+
+
+Bei manchen Davilex Produkten können Probleme auftreten, wenn Sie die Grafikkarte Ihres Computer nicht richtig eingestellt haben. 
+
+Sie sollten die Grafikkarte neu einstellen, wenn:
+
+
+
+§
+
+Die Schaltflächen im Programm nicht deutlich sichtbar sind.
+
+
+
+§
+
+Das Betriebsprogramm der Grafikkarte Fehlermeldungen gibt.
+
+
+
+§
+
+Die Wiedergabe der Programme nach der Installation eines Davilex Programms nicht mehr richtig funktioniert.
+
+
+
+Um dieses Problem zu lösen, können Sie die 
+
+Grafikkarte auf Standard SVGA einstellen
+
+ .
+
+
+
+Tip: 
+Es ist ratsam Hilfetexte der oben aufgeführten Themen zu drucken, bevor Sie die Handlungen auf Ihrem Computer ausführen.
+
+
+
+
+===== TOPIC 27: Grafikkarte auf Standard SVGA einstellen =====
+
+
+Grafikkarte auf Standard SVGA einstellen
+
+
+
+
+Sorgen Sie bitte dafür, daß Sie die Installationsdisketten oder CD-ROM von Windows 95 zur Hand haben, bevor Sie die Einstellungen Ihrer Grafikkarte ändern. 
+
+Sie ändern die Einstellungen folgendermaßen:
+
+
+
+
+1.
+Gehen Sie zu 
+Start
+ð
+Einstellungen
+ð
+Systemsteuerung
+ð
+Anzeige
+ . 
+
+
+
+2.
+Das Fenster "Eigenschaften von Anzeige" erscheint. 
+
+
+
+3.
+Klicken Sie auf das Registerblatt Einstellungen und doppelklicken Sie auf Erweitert. Das Fenster Erweiterte Grafikkarten erscheint. 
+
+
+
+4.
+Klicken Sie auf Ändern in dem Registerblatt Grafikkarte. Das Fenster Geräte auswählen wird jetzt geöffnet.
+
+
+
+5.
+Klicken Sie erst auf das Optionsfeld 
+“
+Alle Geräte anzeigen
+”
+, so daß die vollständige Liste mit allen Geräten im linken Teil des Fensters erscheint.
+
+
+
+§
+
+Geben Sie unter  
+“
+Hersteller
+”
+ ein: 
+“
+Standardgrafikkartentypen
+”
+.
+
+
+
+§
+
+Geben Sie unter 
+“
+Modelle
+”
+ ein: 
+“
+Super VGA
+”
+.
+
+
+
+6.
+Klicken Sie auf 
+OK
+, wählen Sie das Registerblatt Bildschirm und klicken Sie dann auf 
+Ändern
+. Wählen Sie dort auch wieder 
+“
+Alle Geräte anzeigen
+”
+ und geben Sie im Fenster folgende Daten ein: 
+
+
+
+§
+
+
+
+“
+Hersteller
+”
+: 
+“
+Standardbildschirmtypen
+”
+ 
+
+
+
+§
+
+
+
+“
+Modelle
+”
+: 
+“
+Super VGA 800x600
+”
+ (oder falls Ihr Monitor dies unterstützt: 
+“
+1024x768
+”
+) 
+
+
+
+7.
+Geben Sie auf dem Registerblatt Einstellungen (Schritt 3) die 
+“
+Color Palette
+”
+ auf 256 Farben ein und 
+“
+Font size
+”
+ auf small (kleine) Fonts.
+
+
+
+8.
+Klicken Sie auf 
+OK
+. Windows 95 wird Sie jetzt fragen, ob der Computer neu gestartet werden soll, um die Änderungen zu übernehmen. Beantworten Sie diese Frage mit 
+Ja
+.
+
+
+
+
+===== TOPIC 28: Wie gehe ich vor? =====
+
+
+Wie gehe ich vor?
+
+
+
+
+In Davi-Service wurden einige Bestandteile aufgenommen, die den Gebrauch eines Davilex Produktes vereinfachen können. Sie können Erläuterungen über nachstehende Handlungen bekommen:
+
+
+
+
+
+Problemlöser benutzen
+
+
+
+
+Neuestes Update herunterladen
+
+                    
+
+
+Kontakt mit dem Helpdesk
+
+ 
+
+
+Technische Informationen
+
+ 
+
+
+Helpdesk-Bericht erstellen
+
+ 
+
+
+Helpdesk-Bericht senden
+
+ 
+
+
+Adreßänderung senden
+
+         
+
+
+Davilex E-News abonnieren 
+
+
+
+
+E-News abbestellen
+
+ 
+
+
+Online Shop
+
+
+
+
+Programm löschen
+
+
+
+
+Helpdesk-Bericht einsehen
+
+
+
+
+
+
+Heruntergeladenes Update installieren
+
+ 
+
+
+
+
+===== TOPIC 29: Online Shop =====
+
+
+Online Shop
+
+
+
+
+Wenn Sie über einen Internet-Anschluß verfügen, können Sie ganz bequem von zu hause aus Ihr Davilex Produkt bestellen. Sie klicken dann einfach auf das Symbol 
+Online Shop
+. Davi-Service stellt anschließend eine Verbindung mit dem Internet her. Sie gelangen dann direkt auf die Seite des Online Shop.  
+
+Hier finden Sie eine Übersicht der Produkte, die Sie über Internet bestellen können. Die Bestellung eines Produktes geht folgendermaßen:
+
+
+
+1.
+Erst wählen Sie das Produkt oder die Produkte, die Sie bestellen möchten. Klicken Sie auf 
+;
+
+
+
+2.
+Geben Sie Ihren Namen und Ihre Adreßdaten ein. 
+
+
+
+Achtung
+: Vergessen Sie bitte nicht Ihre E-Mail-Adresse einzugeben. Eine Kopie Ihres Bestellformulars wird Ihnen über E-Mail zugeschickt. Falls Sie Ihre Bestellung in die Firma geliefert bekommen möchten, geben Sie bitte die Adresse Ihrer Firma ein. 
+
+
+
+3.
+Anschließend klicken Sie wieder auf 
+.
+
+
+
+4.
+Geben Sie im nachstehenden Fenster ein, wie Sie bezahlen möchten. Sie können hier wählen, ob Sie per einmalige Abbuchung, oder wenn die Bestellung über Ihre Firma läuft, per Rechnung bezahlen möchten. Wenn Sie eine Wahl getroffen haben, klicken Sie auf 
+.
+
+
+
+5.
+Kontrollieren Sie anschließend Ihr Bestellformular und klicken Sie dann auf 
+. Ihre Bestellung wird Ihnen so schnell wie möglich geliefert.
+
+
+
+
+===== TOPIC 30: Problemlöser benutzen =====
+
+
+Problemlöser benutzen
+
+
+
+
+Um Ihr Problem zu lösen, können Sie alle Bestandteile von Davi-Service einzeln öffnen und schließen, aber Sie können auch den problemlösenden Assistenten um Hilfe bitten. Dieser Assistent begleitet Sie Schritt für Schritt durch die Quellen, in denen Sie die Lösung zu Ihrem Problem möglicherweise finden können. Im Fenster rechts oben können Sie sehen, wo Sie sich im Assistenten befinden. Das wird im Balken, dessen Farbe sich ändert, angezeigt. 
+
+
+
+Der Assistent wird einige Schritte durchgehen, um Ihr Problem zu lösen. Im Nachstehenden Abschnitt werden die Schritte kurz erläutert. Klicken Sie immer auf 
+Weiter
+, um mit dem nächsten Schritt weiterzumachen. Wenn Sie das Problem in der Zwischenzeit gelöst haben, können Sie mit 
+Abbrechen
+ den Assistenten verlassen.
+
+
+
+
+Die Schritte im Problemlöser: 
+
+
+
+§
+
+Schritt 1: Einführung
+: Hier geben Sie ein, mit welchem Programm Sie ein Problem haben. Wenn Sie im Hauptfenster schon ein Programm gewählt haben, erscheint dieses Programm automatisch auf dem Bildschirm. Außerdem geben Sie bei diesem Schritt ein, ob Sie über einen Internet-Anschluß verfügen. 
+
+
+
+§
+
+Schritt 2: 
+
+Dokumentation zu Rate ziehen
+
+  : In diesem Schritt wird Ihnen geraten, erst die Hilfe-Datei, das Handbuch, die LiesMich-Datei und die Helpdesk-Seite im Internet des gewählten Programms zu Rate zu ziehen. 
+
+
+
+§
+
+Schritt 3: 
+
+Online Update
+
+ : In diesem Schritt können Sie das neueste Update des gewählten Programms herunterladen. 
+
+
+
+§
+
+Schritt 4: 
+
+Kontakt mit dem Helpdesk
+
+ : Hier geben Sie ein, wie Sie sich an den Helpdesk wenden möchten, zum Beispiel per E-Mail und per Fax. 
+
+
+
+§
+
+Schritt 5: 
+
+Problembeschreibung
+
+ 
+: Hier haben Sie die Möglichkeit, Ihr Problem so kurz und deutlich wie möglich zu beschreiben.
+
+
+
+§
+
+Schritt 6: 
+
+Technische Informationen
+
+ : In diesem Schritt wird angeben über welche Bestandteile Ihres Computers technische Informationen gesammelt werden. Ändern Sie diese Einstellungen jedoch nur, wenn ein Helpdesk-Mitarbeiter Sie darum bittet.
+
+
+
+§
+
+Schritt 7: 
+
+Persönliche Daten
+
+ 
+: In diesem Schritt müssen Sie Ihre persönliche Daten so ausführlich wie möglich ausfüllen. Dann können die Helpdesk-Mitarbeiter Ihr Problem so schnell wie möglich behandeln.
+
+
+
+§
+
+Schritt 8: 
+
+Helpdesk-Bericht 
+
+ 
+: Im letzten Schritt des Assistenten sehen Sie den vollständigen Helpdesk-Bericht. Über die Schaltflächen können Sie wählen, wie Sie den Bericht an Davilex senden möchten.
+
+
+
+
+===== TOPIC 31: Neuestes Update herunterladen =====
+
+
+Neuestes Update herunterladen
+
+
+
+
+Es kann vorkommen, daß ein Problem in einem Programm schon früher von uns bemerkt wurde. Häufig wird dann ein Update, in dem dieses Problem gelöst ist, herausgegeben. 
+
+Wenn Sie über einen Internet-Anschluß verfügen, können Sie solch ein Update ganz bequem aus dem Internet auf Ihre Festplatte kopieren (herunterladen) und installieren. Sie können dann mit der neuesten Version des Programms weiterarbeiten. Es gibt zwei Möglichkeiten das Update zu finden:
+
+
+
+
+1.
+Über den Problemlöser
+
+
+
+Wenn Sie nicht direkt herausgefunden haben, was das Problem ist, dann können Sie den 
+
+Problemlöser
+
+ beauftragen im Internet nach einem neuen Update des Programms zu suchen. Dieser problemlösende Assistent wird Ihnen Schritt für Schritt versuchen beim Lösen des Problems behilflich zu sein. In Schritt 3 des Problemlösers wird der Online Update Assistent geöffnet. Dieser Assistent kontrolliert, ob Sie über eine alte Version des Programms verfügen und bietet Ihnen die Möglichkeit das Update herunterzuladen. 
+
+
+
+2.
+Direkt über den Teilbereich Online Update
+
+
+
+Sie können auch direkt kontrollieren, ob es ein neues Update Ihres Davilex Programmes gibt. Dafür wählen Sie den Teilbereich 
+Online Update
+ aus dem Hauptfenster, indem Sie darauf doppelklicken.
+
+
+
+Siehe weiter:
+
+
+
+
+Online Update Assistent - Verbindung herstellen
+
+ 
+
+
+
+
+===== TOPIC 32: Kontakt mit dem Helpdesk =====
+
+
+Kontakt mit dem Helpdesk
+
+
+
+
+Wenn Sie über die 
+
+Hilfequellen
+
+, die Ihnen zur Verfügung stehen keine Antwort auf Ihre Fragen bekommen, können Sie sich an den Helpdesk wenden. Jedoch, versuchen Sie immer erst eine Lösung über die angebotene Dokumentation oder über den 
+
+Problemlöser
+
+ zu finden.
+
+Wenn Ihr Problem nicht 
+–
+ oder nicht ausführlich genug 
+–
+, im Handbuch, in den mitgelieferten Hilfe-Dateien oder bei Davilex Online behandelt wird, dann können Sie sich schriftlich an den Davilex-Helpdesk wenden.
+
+
+
+
+Wenn Sie sich mit einem Helpdesk in Verbindung setzen müssen, sorgen Sie bitte dafür, daß Sie einen Ausdruck des 
+
+Helpdesk-Berichtes
+
+ zur Hand haben. Außerdem wird der Helpdesk Sie um Ihre Kundennummer bitten. Diese Nummer wird aus Ihrer Postleitzahl, Ihrer Hausnummer und den ersten drei Buchstaben Ihres Nachnamens oder Ihres Firmennamens zusammengestellt (zum Beispiel 12345-11B-MÜL). Der Helpdesk kann Ihnen am schnellsten behilflich sein, wenn Sie diese Daten zur Hand haben!
+
+
+
+ Schriftlich
+
+
+
+
+Wenn Sie sich schriftlich an den Helpdesk wenden, dann sollten Sie außer den oben genannten Daten, auch nachstehende Aspekte beachten:
+
+
+
+
+§
+
+Der Helpdesk bevorzugt einen getippten und gedruckten Brief. Faxe, die handgeschrieben sind, kommen oft unleserlich an und führen zu unnötigen Verspätungen beim Lösen Ihres Problems. 
+
+
+
+§
+
+Schicken Sie bitte nie Ihre CD-ROM zu, ohne darüber mit einem unserer Helpdesk-Mitarbeiter gesprochen zu haben.
+
+
+
+Die Adresse des Helpdesk ist:
+
+
+
+Helpdesk Davilex Software bv
+
+
+
+
+Postfach 174 
+3990 DD Houten 
+
+
+
+
+Die Niederlande
+
+
+
+
+Fax: 0031/30/6350357
+
+
+
+
+
+===== TOPIC 33: Technische Informationen =====
+
+
+Technische Informationen
+
+
+
+
+Wenn Sie allen Schritten des 
+
+Problemlösers
+
+ folgen, erreichen Sie automatisch Schritt 6, und zwar die technischen Informationen. Im Fenster 
+Technische Informationen 
+können Sie einige Bestandteile markieren. Diese Bestandteile werden im Helpdesk-Bericht Technische Informationen gesammelt. Das macht Davi-Service automatisch. Sie brauchen also selber keine Änderungen einzugeben. 
+
+Einige Bestandteile, über die Informationen gesammelt werden, sind bereits markiert. Wenn diese Informationen dem Helpdesk-Mitarbeiter nicht genügen, wird er sich mit Ihnen in Verbindung setzen und Sie bitten ein oder mehrere Bestandteile zu markieren. Ändern Sie bitte die Einstellungen nur wenn der Helpdesk-Mitarbeiter Sie darum bittet.
+
+
+
+
+===== TOPIC 34: Helpdesk-Bericht erstellen =====
+
+
+Helpdesk-Bericht erstellen
+
+
+
+
+Sollten Sie nicht imstande sein Ihr Problem über die mitgelieferten Quellen, Davilex Online oder über ein mitgeliefertes Update zu lösen, wäre es sinnvoll einen Helpdesk-Bericht zu erstellen. Diesen Bericht brauchen Sie, wenn Sie sich an den Davilex Helpdesk wenden möchten. 
+
+Über Davi-Service können Sie sehr bequem einen Helpdesk-Bericht erstellen. Sie starten den Problemlöser im Hauptfenster und gehen die ersten drei Schritte mit 
+ durch, bis Sie Schritt 4 erreicht haben. Hier erstellen Sie Ihren Helpdesk-Bericht.
+
+
+
+1.
+Zuerst geben Sie ein, wie Sie sich an den Helpdesk wenden möchten. Sie können wählen, ob Sie per E-Mail, Post oder Fax Kontakt aufnehmen möchten. Wenn Sie über einen Internet-Anschluß verfügen, raten wir Ihnen sich per E-Mail an uns zu wenden. Wenn Sie keinen Internet-Anschluß haben, dann gilt die Option 
+‘
+per E-Mail
+’
+ nicht.
+
+
+
+2.
+Klicken Sie mit der linken Maustaste auf eines der Optionsfelder. Ein schwarzer Punkt erscheint in dem gewählten Optionsfeld. Klicken Sie auf 
+, um weiterzumachen.
+
+
+
+3.
+Geben Sie jetzt ein, was Sie machen wollten, als das Problem auftrat. Geben Sie anschließend an welche Handlungen Sie ausgeführt haben. Geben Sie dann eine Beschreibung des Problems ein und erwähnen Sie eventuell die Fehlermeldung, die Sie bekommen haben. Versuchen Sie dieses so kurz und deutlich wie möglich zu formulieren. Klicken Sie auf 
+, um mit dem nächsten Schritt weiterzumachen.
+
+
+
+4.
+In diesem Schritt sehen Sie eine Übersicht der Einstellungen, die im Helpdesk-Bericht genannt werden. 
+
+
+
+Ändern Sie diese Einstellungen bitte nur, wenn ein Helpdesk-Mitarbeiter Sie darum gebeten hat! 
+
+
+
+Klicken Sie wieder auf 
+, um mit dem nächsten Bestandteil weiterzumachen. 
+
+
+
+
+5.
+In diesem Schritt des Assistenten kontrollieren Sie Ihre Daten, die bei Davilex registriert sind und Sie können Sie eventuell erweitern. Einige Daten müssen obligatorisch ausgefüllt werden, und zwar Ihren Nachnamen, Ihre Hausnummer, Postleitzahl und das Land, in dem Sie wohnen. Auf diese Art und Weise wird Ihre Kundennummer erstellt. Wenn Sie sich über E-Mail an den Helpdesk wenden möchten, müssen Sie auch Ihre E-Mail-Adresse eingeben. Wenn Sie eine Antwort über Fax bekommen möchten, füllen Sie auch das Feld Faxnummer aus. Wenn Sie jetzt auf 
+ klicken, wird Ihr Helpdesk-Bericht erstellt und Sie können ihn über Ihren Bildschirm einsehen.
+
+
+
+Siehe auch:
+
+
+
+
+Problemlöser benutzen
+
+ 
+
+
+Kontakt mit dem Helpdesk
+
+ 
+
+
+
+Siehe weiter:
+
+
+
+
+Helpdesk-Bericht senden
+
+ 
+
+
+
+
+===== TOPIC 35: Helpdesk-Bericht senden =====
+
+
+Helpdesk-Bericht senden
+
+
+
+
+Wenn Sie einen 
+
+Helpdesk-Bericht
+
+ mit dem Problemlöser erstellt haben, können Sie ihn anschließend an den Helpdesk schicken. Dazu folgen Sie Schritt für Schritt dem Problemlöser, bis Sie bei dem Schritt angekommen sind, der 
+Kommunikation
+ heißt (Schritt 8).
+
+Im Fenster von Schritt 8 sehen Sie, wie der Helpdesk-Bericht aussehen wird. Wenn Sie noch einen Fehler entdecken, klicken Sie so lange auf die Schaltfläche 
+
+
+, bis Sie den Schritt des Assistenten, wo Sie den Fehler beheben können, erreicht haben. Ändern Sie die Daten und kehren Sie mit 
+
+ 
+wieder zu Schritt 8 zurück. Der Helpdesk-Bericht ist jetzt fertig und kann abgeschickt werden.
+
+
+
+
+Abhängig davon, wie Sie sich mit dem Davilex Helpdesk in Verbindung setzen möchten, können Sie wählen, ob Sie den Bericht über E-Mail zusenden, auf Diskette speichern oder ausdrucken. 
+
+Im Fenster sehen Sie nachstehende Schaltflächen:
+
+
+
+
+
+
+
+
+
+Mit dieser Schaltfläche senden Sie den Helpdesk-Bericht per E-Mail an den Helpdesk. Sie können eine 
+
+Anlage hinzufügen
+
+ , indem Sie auf 
+ klicken und die richtige Anlage selektieren. Wenn Sie auf die Schaltfläche 
+Senden 
+klicken, erstellt Davi-Service automatisch eine Zip-Datei, so daß die Datei einen kleineren Umfang bekommt. 
+
+
+
+
+
+
+
+
+
+Hiermit speichern Sie den Helpdesk-Bericht auf Diskette. Auch hier können Sie eventuell eine Anlage hinzufügen. 
+
+
+
+
+
+
+
+
+
+Klicken Sie auf diese Schaltfläche, um den Bericht auf Papier zu drucken. Anschließend können Sie ihn an den Helpdesk senden oder als Notiz beim telefonischen Kontakt benutzen.
+
+
+
+Siehe auch:
+
+
+
+
+Helpdesk-Bericht erstellen
+
+ 
+
+
+Kontakt mit dem Helpdesk
+
+ 
+
+
+
+
+===== TOPIC 36: Adreßänderungen senden =====
+
+
+Adreßänderungen senden
+
+
+
+
+Wenn Sie sich als Benutzer eines Davilex-Produktes bei uns registrieren, leiten Sie Ihre Adreßdaten an uns weiter. Sollten Sie z.B. umziehen oder eine neue Telefonnummer bekommen, ist es äußerst wichtig diese (Adreß-) Änderungen weiterzuleiten. Wenn Sie das nicht machen, ist es für uns schwierig Ihnen weiterhin guten Service zu bieten.
+
+Wenn Sie über einen Internet-Anschluß verfügen, können Sie Ihre Adreßänderung bequem per E-Mail weitergeben. Wählen Sie dafür den Bestandteil 
+Adreßänderung 
+im Hauptfenster von Davi-Service. 
+
+
+
+Wenn Sie keinen Internet-Anschluß haben, können Sie über 
+Adreßänderung 
+Ihre Adreßänderung drucken und an Davilex schicken.
+
+Um Ihre Daten zu ändern, folgen Sie bitte nachstehenden Anweisungen:
+
+
+
+1.
+Geben Sie Ihren vollständigen Namen und eventuell Ihren Firmennamen ein.
+
+
+
+2.
+Geben Sie Ihre alten Adreßdaten ein.
+
+
+
+3.
+Und jetzt Ihre neuen Adreßdaten. 
+
+
+
+4.
+Kontrollieren Sie alle Daten und klicken Sie auf 
+ , um die Adreßänderung an uns per E-Mail zu schicken, oder auf 
+ , um die Adreßänderung zu drucken. 
+
+
+
+Einige Felder sollten Sie unbedingt ausfüllen, und zwar folgende: 
+
+
+
+§
+
+Anfangsbuchstaben des/der Vornamen 
+
+
+
+§
+
+Familienname
+
+
+
+§
+
+Straßenname (alt)
+
+
+
+§
+
+Straßenname (neu)
+
+
+
+§
+
+Hausnummer (neu)
+
+
+
+§
+
+Postleitzahl (neu)
+
+
+
+§
+
+Ort (neu)
+
+
+
+§
+
+Land (neu)
+
+
+
+
+Wenn Sie die Adreßänderung per E-Mail schicken, sollten Sie auch Ihre E-Mail-Adresse gesondert erwähnen. 
+
+
+
+
+===== TOPIC 37: Davilex E-News abonnieren =====
+
+
+Davilex E-News abonnieren
+
+
+
+
+Davilex E-News ist ein elektronisches Rundschreiben. E-News hält Sie über Ihre E-mail-Adresse automatisch über neue Davilex Produkte und besondere Angebote auf dem Laufenden. Diesen Service können Sie jedoch nur bekommen, wenn Sie über einen Internet-Anschluß verfügen.
+
+Sie können ganz einfach Davilex E-News abonnieren. Das funktioniert folgendermaßen: 
+
+
+
+
+1.
+Starten Sie den Teilbereich 
+Davilex E-News 
+im Hauptfenster von Davi-Service, indem Sie darauf doppelklicken.
+
+
+
+2.
+Es erscheint dann ein Fenster, in dem Sie über die erste Option das Abonnement beantragen können. 
+
+
+
+3.
+Klicken Sie mit der Maus auf das erste Optionsfeld, um anzugeben, daß Sie E-News abonnieren möchten.
+
+
+
+4.
+Geben Sie Ihre persönlichen Daten ein und achten Sie bitte vor allem darauf, ob Sie Ihre E-Mail-Adresse richtig ausgefüllt haben.
+
+
+
+5.
+Sie können auch angeben, welche Informationen Sie besonders interessieren. Dazu markieren Sie einfach die Kontrollkästchen der entsprechenden Themen.
+
+
+
+6.
+Klicken Sie auf 
+ , um Ihre Nachricht an Davilex weiterzuleiten. Wenn Sie diesen Vorgang unterbrechen möchten, klicken Sie auf 
+.
+
+
+
+Ihnen wird die aktuellste Ausgabe von Davilex E-News so schnell wie möglich zugeschickt. 
+
+
+
+Siehe auch:
+
+
+
+
+E-News Abonnement abbestellen
+
+ 
+
+
+
+
+===== TOPIC 38: E-News Abonnement abbestellen =====
+
+
+E-News Abonnement abbestellen
+
+
+
+
+Wenn Sie Ihr 
+kostenloses  
+Davilex E-News Abonnement abbestellen möchten, können Sie dieses ganz bequem über Davi-Service machen. Sie öffnen dafür den Teilbereich 
+Davilex E-News 
+im Hauptfenster von Davi-Service. Anschließend gehen Sie folgendermaßen vor: 
+
+
+
+
+1.
+Öffnen Sie 
+Davilex E-News 
+im Hauptfenster.
+
+
+
+2.
+Es erscheint ein Fenster, in dem Sie über die zweite Option Ihr Abonnement abbestellen können. 
+
+
+
+3.
+Klicken Sie mit der Maus auf das zweite Optionsfeld, um zu markieren, daß Sie Ihr Abonnement abbestellen möchten.
+
+
+
+4.
+Kontrollieren Sie Ihre persönlichen Daten und ergänzen Sie sie, wenn nötig.
+
+
+
+5.
+Klicken Sie auf 
+ , um Ihr Davilex E-News Abonnement abzubestellen und auf 
+ , wenn Sie den Vorgang abbrechen möchten.
+
+
+
+Ihr Name wird von der E-News Mailingliste gelöscht. Sie werden dann keine Ausgaben von Davilex E-News mehr empfangen. Wenn Sie sich zu einem späteren Zeitpunkt doch wieder anmelden möchten, können Sie das ganz bequem wieder über Internet machen. 
+
+
+
+Siehe auch:
+
+
+
+
+Davilex E-News abonnieren
+
+
+
+
+
+
+===== TOPIC 39: Programm löschen =====
+
+
+Programm löschen
+
+
+
+
+Während der Installation eines Davilex Programms werden außer dem eigentlichen Programm, auch Dateien, die von Windows 95 verwendet werden um das Programm anzusteuern, auf der Festplatte gespeichert. Diese Dateien werden dann meistens in den Ordnern 
+c:\Programme
+ und 
+c:\windows\system
+ plaziert.
+
+Sie können die Dateien selbst im Windows Explorer löschen, aber es kommt häufig vor, daß man eine
+Datei vergißt oder löscht, die auch von einem anderen Programm verwendet wird. Dies kann auch bedeuten, daß viel Platz auf Ihrer Festplatte unnötig von Dateien eingenommen wird, die nicht mehr genutzt werden. Wir raten Ihnen deswegen, den besonderen Assistenten, der alle Dateien automatisch für Sie löscht, zu benutzen. Sie können sowohl 
+
+automatisches Löschen des Programms
+
+, als auch 
+
+manuelles Löschen des Programms
+
+ wählen.
+
+
+
+Achtung: 
+Die Dateien, die Sie im Programm selbst erstellt haben, werden nicht gelöscht. Wenn Sie eine neuere Version des Programms installieren, können Sie diese Dateien einfach wieder im Programm abrufen. 
+
+
+
+Achtung
+: Wenn Sie noch nicht soviel Erfahrung mit Windows haben, entscheiden Sie sich am besten für die Option 
+
+Automatisches Löschen
+
+. Dann können Sie sicher sein, daß alle Dateien gelöscht werden.
+
+
+
+
+===== TOPIC 40: Automatisches Löschen eines Programms =====
+
+
+Automatisches Löschen eines Programms
+
+
+
+
+Mit dem Lösch-Assistenten können Sie ein Davilex Produkt ganz einfach löschen. Bevor Sie das Programm löschen können, müssen Sie es erst beenden. Anschließend gehen Sie dann folgendermaßen vor:
+ 
+
+
+
+1.
+Sie aktivieren den Lösch-Assistenten, indem Sie auf das Symbol doppelklicken. Der Assistent wird dann automatisch gestartet.
+
+
+
+2.
+Geben Sie an, daß Sie das Programm automatisch löschen möchten, indem Sie auf das Optionsfeld vor dieser Option klicken. Diese Option ist übrigens standardgemäß schon markiert. 
+
+
+
+3.
+Klicken Sie auf 
+. Alle Dateien, die nur von dem Programm benutzt werden, werden auf einmal markiert. Sie werden nun direkt zum letzten Schritt des Assistenten geführt. 
+
+
+
+4.
+Klicken Sie jetzt auf 
+. Das Programm wird nun gelöscht.
+
+
+
+Siehe auch: 
+
+
+
+
+Manuelles Löschen des Programms
+
+ 
+
+
+
+
+===== TOPIC 41: Manuelles Löschen eines Programms =====
+
+
+Manuelles Löschen eines Programms 
+
+
+
+
+Wenn Sie das Davilex Programm manuell löschen möchten, können Sie das über den Lösch-Assistenten machen. Sie geben dann selbst an, welche Dateien gelöscht werden sollen. Sie können das Programm folgendermaßen manuell löschen: 
+
+
+
+
+1.
+Starten Sie den Lösch-Assistenten in Davi-Service.
+
+
+
+2.
+Wählen Sie die Option 
+Manuell,
+ indem Sie auf das Optionsfeld klicken und dann auf 
+. Es erscheint eine Liste mit Dateien, die im Ordner 
+Programmdateien 
+stehen.
+
+
+
+3.
+Klicken Sie auf 
+ , um die ganze Liste auf einmal zu markieren. Wenn Sie nur einige Dateien löschen möchten, klicken Sie mit der linken Maustaste nur auf die entsprechenden Dateien.
+
+
+
+4.
+Klicken Sie auf  
+.
+
+
+
+5.
+Wiederholen Sie Schritt 3 und 4 um:
+
+
+
+§
+
+die Systemdateien aus c:\windows\system zu löschen;
+
+
+
+§
+
+die Ordner aus 
+Programmdateien 
+und aus dem 
+Start
+-Menü von Windows zu löschen;
+
+
+
+§
+
+die Programmteile aus dem 
+
+Konfigurationsregister
+
+ zu löschen.
+
+
+
+6.
+Klicken Sie anschließend auf 
+ , um alle selektierten Dateien von der Festplatte zu löschen. Das Programm existiert jetzt nicht mehr auf Ihrem Computer.
+
+
+
+Achtung
+: Wenn Sie noch nicht soviel Erfahrung mit Windows haben, können Sie sich auch für die Option 
+
+Automatisches Löschen
+
+ entscheiden. Dann können Sie sicher sein, daß alle Dateien und Einstellungen gelöscht werden.
+
+
+
+Siehe auch:
+
+
+
+
+Automatisches Löschen eines Programms
+
+ 
+
+
+
+
+===== TOPIC 42: Sich den Helpdesk-Bericht ansehen =====
+
+
+Sich den Helpdesk-Bericht ansehen
+
+
+
+
+Wenn Sie einen Helpdesk-Bericht mit dem 
+
+Problemlöser
+
+ erstellt haben, dann erscheint im Fenster mit 
+
+Programm-spezifischen Symbolen
+
+ ein Symbol mit dem Namen 
+‘
+Helpdesk-Bericht
+’
+. Wenn Sie auf dieses Symbol doppelklicken, werden Sie automatisch zum letzten Schritt des Problemlösers geführt.  
+
+Sie sehen jetzt ein Fenster, in dem Sie sich den erstellten Bericht ansehen können und an den Helpdesk senden können. Wie Sie das tun können, lesen Sie in: 
+
+Helpdesk-Bericht senden
+
+ . Wenn Sie noch etwas am Helpdesk-Bericht ändern möchten, können Sie mit der Schaltfläche 
+ durch die Schritte zurück blättern.
+
+
+
+
+Wenn Sie den Helpdesk-Bericht nicht mehr benötigen, können Sie das Symbol auch löschen. Wählen Sie dafür die Option 
+Datei
+ð
+Löschen
+. 
+Sorgen Sie dafür, daß Sie das Symbol dann selektiert haben. 
+
+
+
+
+
+
+===== TOPIC 43: Heruntergeladenes Update installieren =====
+
+
+Heruntergeladenes Update installieren
+
+
+
+
+Wenn Sie nach dem Herunterladen des Programm-Updates nicht gleich installieren möchten, plaziert Davi-Service ein Symbol ins Fenster mit Programm-spezifischen Symbolen.
+
+Möchten Sie das Update später doch installieren, dann selektieren Sie das Symbol 
+Update 
+(zum Beispiel Update Davi-Musik). Doppelklicken Sie auf das Symbol, um das Update zu installieren. Für die Installation folgen Sie bitte den Anweisungen auf dem Bildschirm. Wenn das Update installiert ist, können Sie das Symbol löschen, indem Sie auf 
+<entf> 
+drücken oder indem Sie die Option 
+Datei 
+ð
+ Löschen 
+wählen. Sorgen Sie dafür, daß Sie das Symbol selektiert haben. 
+
+
+
+
+===== TOPIC 44: Problembeschreibung =====
+
+
+Problembeschreibung
+
+
+
+
+In diesem Schritt des Assistenten sollten Sie das Problem so kurz und deutlich wie möglich beschreiben. 
+
+
+Beispiel: 
+Sie möchten in Davi-Musik eine Musiksammlung öffnen, aber das Programm stürzt ab. 
+
+
+ 
+‘
+Beschreiben Sie, was Sie machen wollten
+’
+:
+
+Hier geben Sie eine Beschreibung dessen, womit Sie beschäftigt waren, als das Problem auftrat. In diesem Fall geben Sie also ein, daß Sie gerade eine Musiksammlung öffnen wollten.
+
+
+‘
+Beschreiben Sie, wenn möglich, die Handlungen, die Sie ausgeführt haben, als dieses Problem auftrat
+’
+:
+
+
+
+Hier beschreiben Sie, welche Handlungen Sie ausgeführt haben, bevor das Problem auftrat. In diesem Fall geben Sie ein, daß Sie auf 
+Datei 
+ð
+ Öffnen 
+klickten, als das Programm hängen blieb.
+
+
+
+‘
+Geben Sie eine Beschreibung des Problems
+’
+:
+
+Hier beschreiben Sie, welches Problem genau aufgetreten ist. In diesem Fall melden Sie, daß das Programm hängen blieb. 
+
+
+‘
+Notieren Sie eine eventuelle Fehlermeldung, die vom Programm gemeldet wurde
+’
+:
+
+
+
+Wenn das Programm eine Fehlermeldung gibt, nachdem das Problem aufgetreten ist, geben Sie das hier wörtlich ein. In diesem Fall schreiben Sie zum Beispiel: I/O Error…
+
+Je deutlicher Sie das Problem beschreiben, desto schneller kann der Helpdesk Ihnen eine Antwort geben kann.
+
+
+
+
+
+===== TOPIC 45: Persönliche Daten =====
+
+
+Persönliche Daten 
+
+
+
+
+In diesem Schritt des Problemlösers geben Sie Ihre persönlichen Daten so genau wie möglich ein. Es ist wichtig, daß Sie das machen, damit der Helpdesk Ihnen so schnell wie möglich behilflich sein kann. 
+
+Einige Felder sind obligatorisch, und zwar folgende:
+
+
+
+§
+
+Anfangsbuchstaben des Vornamen
+
+
+
+§
+
+Familienname
+
+
+
+§
+
+Straßenname
+
+
+
+§
+
+Hausnummer
+
+
+
+§
+
+Postleitzahl
+
+
+
+§
+
+Ort
+
+
+
+§
+
+Land
+
+
+
+Abhängig davon, wie Sie sich mit dem Helpdesk in Verbindung setzen möchten, sind folgende Felder auch obligatorisch:
+
+
+
+§
+
+Per E-Mail: 
+
+
+E-Mail-Adresse
+
+
+
+§
+
+Per Post  :
+ 
+
+Straßenname, Ort
+
+
+
+§
+
+Per Fax:
+
+
+Faxnummer
+
+
+
+
+===== TOPIC 46: Anlagen hinzufügen =====
+
+
+Anlagen hinzufügen
+
+
+
+
+Sie können dem Helpdesk-Bericht Anlagen hinzufügen. Indem Sie auf 
+ klicken, gelangen Sie in ein Fenster, in dem die selektierten Anlagen aufgenommen werden. Indem Sie auf die Schaltfläche 
+Hinzufügen
+ klicken, können Sie die richtige Anlage aus dem Listenfeld selektieren. 
+
+
+
+
+Sie können Anlagen auch selektieren, indem Sie 
+<strg>
++
+<b>
+ drücken.
+
+
+
+
+Im Fenster 
+ können Sie lesen, wieviele Anlagen Sie hinzugefügt. Wenn Sie den Helpdesk-Bericht an den Helpdesk schicken, werden die Anlagen automatisch mitgeschickt. 
+
+
+
+
+
+===== TOPIC 47: Online Update Assistent - Verbindung herstellen =====
+
+
+Online Update Assistent - Verbindung herstellen
+
+
+
+
+In Schritt 1 stellt Davi-Service den Kontakt mit Davilex Online her. Wenn es zu einer Verbindung kommt, drücken Sie auf 
+Weiter
+. Davi-Service kontrolliert jetzt, ob neue Updates der Programme zur Verfügung stehen, bei denen Sie als Benutzer bei Davilex registriert sind.
+
+
+
+Siehe auch:
+
+
+
+
+Online Update Assistent 
+–
+ Keine neuen Updates
+
+ 
+
+
+Online Update Assistent - Neue Updates
+
+ 
+
+
+
+
+===== TOPIC 48: Online Update Assistent - Keine neuen Updates =====
+
+
+Online Update Assistent - Keine neuen Updates
+
+
+
+
+Kein neues Update
+
+Wenn kein neues Update vorhanden ist, bekommen Sie eine Meldung, daß es keine neue Updates gibt und Sie können den Assistenten schließen. Die Internet-Verbindung wird dann abgebrochen.
+
+
+
+
+
+===== TOPIC 49: Online Update Assistent - Updates installieren =====
+
+
+Online Update Assistent - Updates installieren
+
+
+
+
+Im letzten Schritt des Assistenten haben Sie die Möglichkeit, die heruntergeladenen Updates direkt zu installieren oder die Installation auf einen späteren Zeitpunkt zu verschieben.
+
+Wenn Sie ein Update direkt installieren möchten, doppelklicken Sie auf das Symbol des entsprechenden Updates. Der Installations-Assistent des Updates wird gestartet. Folgen Sie den Anweisungen des Assistenten, um die Installation fertigzustellen. 
+
+Sie können sich auch dafür entscheiden, das Update zu einem späteren Zeitpunkt zu installieren. Klicken Sie auf 
+ , um die Installation aufzuschieben.
+
+
+
+
+Wenn Sie nach dem Herunterladen des Programm-Updates nicht gleich installieren möchten, plaziert Davi-Service ein Symbol im Fenster mit Programm-spezifischen Symbolen.
+
+Wenn Sie das Update dennoch installieren möchten, selektieren Sie das Symbol 
+Update 
+(zum Beispiel Update Davi-Musik) aus dem Hauptfenster für spezifische Programme. Doppelklicken Sie auf das Symbol, um das Update zu installieren. Folgen Sie für die Installation den Anweisungen auf dem Bildschirm. 
+
+
+
+
+Wenn das Update installiert ist, können Sie das Symbol löschen, indem Sie auf 
+<entf> 
+drücken oder indem Sie die Option 
+Datei 
+ð
+ Löschen 
+wählen. Sorgen Sie dafür, daß Sie das Symbol selektiert haben.
+
+
+
+
+
+
+===== TOPIC 50: Online Update Assistent - Neue Updates =====
+
+
+Online Update Assistent - Neue Updates
+
+
+
+
+Sind ein oder mehrere Updates vorhanden, erscheint eine Übersicht der zur Verfügung stehenden Updates. Geben Sie nun an, welche Updates Sie herunterladen möchten, indem Sie die richtigen Kontrollkästchen mit der Maus markieren. Wenn Sie auf 
+Weiter
+ klicken, werden die Dateien abgerufen und auf Ihrer Festplatte plaziert.
+
+Anschließend machen Sie weiter mit 
+
+Online Update - Schritt 3
+
+ 
+
+
+
+
+Achtung: 
+Wenn Sie Informationen über die Änderungen haben, die im Update aufgenommen sind, klicken Sie auf die Schaltfläche 
+Info
+. Selektieren Sie erst das Update, über das Sie Informationen haben möchten, indem Sie mit der Maus darauf klicken.
+
+
+
+
+===== TOPIC 51: Was sehe ich? =====
+
+
+Was sehe ich? 
+
+
+
+
+Wenn Sie Davi-Service starten, erscheint ein Fenster in dem Sie einige (Menü-) Optionen sehen. In dieser Hilfe-Datei wurden die wichtigsten Optionen aufgenommen und in nachstehende Kategorien unterteilt. 
+
+
+
+
+Hauptmenüleiste
+
+ 
+
+
+Statusleiste und Symbolleiste
+
+ 
+
+Symbole
+hw_Icons
+
+
+
+
+===== TOPIC 52: Hauptmenüleiste =====
+
+
+Hauptmenüleiste
+
+
+
+
+Auf der Menüleiste können Sie aus den nachstehenden Menüs wählen. 
+
+
+
+
+Menü-Datei
+
+ 
+
+
+Menü-Anzeige
+
+ 
+
+
+Menü-Hilfe
+
+ 
+
+
+
+
+===== TOPIC 53: Menü-Datei =====
+
+
+Menü-Datei
+
+
+
+
+
+Öffnen
+
+
+Wenn Sie die Menü-Option 
+Datei
+ð
+Öffnen 
+wählen, können Sie ein markiertes Item öffnen.
+
+Sie können dieses Item nur öffnen, wenn Sie ein bestimmtes Thema mit der Maus oder mit dem Kursor markiert haben. Sie gehen zum Beispiel mit der Maus zum Problemlöser und klicken einmal auf den Titel. Wenn Sie jetzt die Option 
+Öffnen 
+wählen, öffnen Sie den Problemlöser.
+
+
+
+
+Tip
+: Sie können ein Item auch öffnen, indem Sie auf einen Titel oder auf das Symbol doppelklicken.
+
+
+
+
+
+Löschen
+
+
+Wenn Sie die Option 
+Datei
+ð
+Löschen 
+wählen, können Sie ein markiertes Item löschen.
+
+Sie können nicht ohne weiteres alle Items löschen, nur 
+
+Helpdesk-Berichte
+
+ und 
+
+Updates
+
+ können gelöscht werden. Alle anderen Items sind im Lieferumfang von Davi-Service enthalten und können deswegen nicht gelöscht werden.
+
+
+
+
+Tip
+: Sie können die Option 
+Löschen 
+nur nutzen, wenn diese aktiv ist. Wenn Sie ein Item selektiert haben, das nicht gelöscht werden darf, dann ist die Option 
+Löschen 
+hellgrau, also nicht aktiv.
+
+
+
+
+
+
+Druckereinstellungen
+
+
+Wenn Sie die Menü-Option 
+Datei
+ð
+Druckereinstellungen 
+gewählt haben, können Sie die Druckereinstellungen von Windows ändern. Das Dialogfeld 
+
+Druckereinstellungen
+
+ erscheint. Hier können Sie den Drucker, das Papierformat und die Druckrichtung einstellen. 
+
+
+Drucken
+
+
+Wenn Sie einen 
+
+Helpdesk-Bericht
+
+ drucken möchten, wählen Sie die Option 
+Datei
+ð
+Drucken
+. Sie sehen jetzt ein Dialogfeld, in dem Sie unter anderem die Anzahl der Seiten, den Drucker und die gewünschte(n) Seite(n) selektieren können.
+
+
+
+Tip
+: Nicht alle Items können gedruckt werden. Wenn Sie ein Item selektiert haben, das nicht gedruckt werden kann, ist die Option 
+Drucken 
+hellgrau dargestellt. Das bedeutet, daß das Item nicht aktiv ist.
+
+
+
+
+Beenden
+
+
+Wenn Sie Davi-Service beenden möchten, wählen Sie die Option 
+Datei
+ð
+Beenden
+. Wenn Sie eventuell neue Items hinzugefügt, oder gelöscht haben, speichert Davi-Service diese Änderungen beim Abschließen des Programms.
+
+
+
+
+
+
+===== TOPIC 54: Menü-Anzeige =====
+
+
+Menü-Anzeige
+
+
+
+
+
+Statusleiste
+
+
+Wenn Sie Davi-Service starten, wird die 
+
+Statusleiste
+
+ unten im Fenster erscheinen. Möchten Sie diese Leiste nicht sehen, wählen Sie die Option 
+Anzeige
+ð
+Statusleiste
+. 
+Die Markierung 
+ vor 
+‘
+Statusleiste
+’
+ verschwindet dann und die Statusleiste ist nicht mehr sichtbar. Wenn Sie die Statusleiste doch wieder im Fenster haben wollen, dann wiederholen Sie diese Handlung einfach. Die Markierung erscheint jetzt wieder vor 
+‘
+Statusleiste
+’
+ und die Statusleiste steht wieder unten im Fenster. 
+
+
+
+
+
+Große Symbole/Liste/Details
+
+
+Über diese Optionen können Sie die Wiedergabe der Items bestimmen. Wählen Sie die Option 
+Anzeige
+ð
+Große Symbole
+,
+ 
+dann erscheinen die Items als 
+
+Symbol
+
+ im Fenster. Ziehen Sie eine Liste, in der die Liste aufgezeichnet sind vor, wählen Sie die Option 
+Anzeige
+ð
+Liste
+. Wenn Sie außerdem die Details der Items aus dem Programm auf dem Bildschirm sehen möchten, wählen Sie die Option 
+Anzeige
+ð
+Details
+.
+
+
+
+
+
+Erneuern
+
+
+Wenn Sie ein Item hinzugefügt oder gelöscht haben, kann es vorkommen, daß die Änderungen nicht direkt sichtbar sind. Wenn Sie die Änderungen in der Liste mit Items verarbeiten, dann wählen Sie die Option 
+Anzeige
+ð
+Erneuern
+. Die Liste wird dann  aktualisiert und die Änderungen sind sichtbar.
+
+
+
+Siehe auch:
+
+
+
+
+Symbole
+
+
+
+
+
+
+Statusleiste und Symbolleitste
+
+ 
+
+
+
+
+===== TOPIC 55: Menü-Hilfe =====
+
+
+Menü-Hilfe
+
+
+
+
+
+Hilfe-Index
+
+
+Wenn Sie allgemeine Informationen über den Gebrauch oder über die Teilbereiche von Davi-Service haben möchten, können Sie über die Option 
+Hilfe
+ð
+Hilfe-Index 
+die Inhaltsangabe der Hilfe-Datei abrufen. Aus dieser Liste können Sie das erwünschte Hilfe-Item selektieren und sich ansehen.
+
+
+Davilex im Internet
+
+
+Wenn Sie, während Sie mit Davi-Service arbeiten, einen Ausflug zur Homepage von Davilex machen möchten, klicken Sie einfach auf die Option 
+Hilfe
+ð
+Davilex im Internet
+ð
+Davilex Online
+. Das Programm startet die Internet-Verbindung und führt Sie direkt zur Homepage von Davilex Software.
+
+
+
+
+
+Die Homepage enthält allgemeine Informationen über Davilex. Ausgehend von dieser Seite können Sie verschiedene andere Informationen abrufen; zum Beispiel über die Produktpalette von Davilex Software, Nachrichten über Davilex Software im allgemeinen, Updates und Bestellinformationen.
+
+
+Wenn Sie, während Sie mit Davi-Service arbeiten, den Online Helpdesk von Davilex zu Rate ziehen möchten, wählen Sie die Option 
+Hilfe
+ð
+Davilex im Internet
+ð
+Davilex Helpdesk
+. Das Programm überprüft welche Davilex-Programme Sie in der Symbolleiste gewählt haben und startet mit der Helpdesk-Seite des betreffenden Programms. Haben Sie zum Beispiel als spezifisches Programm Davi-Adress eingegeben, startet das Programm auf der Online Helpdesk-Seite von Davi-Adress.
+
+
+
+
+Der Helpdesk-Bereich von Davilex Online enthält eine Übersicht von Antworten auf Fragen, die Benutzer von Davilex-Produkten häufiger stellen. Ziehen Sie erst diese Übersicht zu Rate, wenn Sie eine Frage über ein Programm haben, bevor Sie 
+
+Kontakt mit dem Davilex Helpdesk
+
+ aufnehmen.
+
+
+
+
+Info
+
+
+
+
+
+Wenn Sie die Menü-Option 
+Hilfe
+ð
+Info 
+wählen, bekommen Sie Informationen über:
+
+
+
+
+§
+
+Die Versionsnummer und das Versionsdatum des Programms.
+
+
+
+§
+
+Den verfügbaren Speicherplatz und den Prozentsatz der verfügbaren Systemhilfsquellen.
+
+
+
+Siehe auch:
+
+
+
+
+
+
+Davilex Online
+
+ 
+
+
+
+
+
+
+===== TOPIC 56: Statusleiste und Symbolleiste =====
+
+
+Statusleiste und Symbolleiste
+
+
+
+
+Im Hauptfenster von Davi-Service sehen Sie eine 
+
+Symbolleiste
+
+ und eine 
+
+Statusleiste
+
+. Diese Leisten können das Arbeiten mit Davi-Service vereinfachen.
+
+
+Die Symbolleiste
+ 
+
+
+
+
+Mit dem Listenfeld in der Symbolleiste können Sie angeben, ob Sie Items benutzen möchten, die für jedes Programm gelten (Option 
+Allgemein
+) oder ob Sie programmspezifische Items benutzen möchten (zum Beispiel Davi-Adress). Wenn Sie die Option 
+Allgemein
+ wählen, sehen Sie im Hauptfenster eine Wiedergabe der allgemein geltenden Funktionen, sowie 
+
+Adreßänderung
+
+ und 
+
+Davilex E-News
+
+.
+
+
+
+
+Wenn Sie ein Problem mit einem spezifischen Programm haben, ist es praktischer das betreffende Programm im Listenfeld zu selektieren. Ihnen steht dann direkt die Hilfe-Dokumentation, die über das Programm vorhanden ist, zur Verfügung. Außerdem können Sie gleich mit dem Problemlöser weitermachen.
+
+
+
+
+Achtung
+: Davi-Service sucht automatisch nach allen installierten Davilex-Programmen. Im Listenfeld erscheinen auch alle Davi-Programme, die sich auf der Festplatte Ihres Computers befinden.
+
+
+
+
+Außer dem Listenfeld gibt es noch zwei andere Schaltflächen auf der Symbolleiste. Mit 
+ erscheinen die Items des Hauptfensters als große Symbole, 
+ gebrauchen Sie, wenn Sie die Items als Liste sehen möchten und 
+ zeigt Ihnen eine kurze Beschreibung der Items.
+
+
+Die Statusleiste
+
+
+
+
+
+Die Statusleiste sehen Sie unten im Fenster. Wenn Sie noch kein Item aus dem Fenster selektiert haben, ist diese Leiste leer. Haben Sie jedoch ein Item selektier, erscheint eine Erläuterung zu diesem Thema in der Statusleiste. Oberhalb der Abbildung sehen Sie zum Beispiel den Namen der Datei, die in Davi-Musik geöffnet ist. 
+
+
+
+Achtung
+: Wenn Sie die Option 
+Statusleiste 
+aus dem Menü 
+Anzeige
+ð
+Statusleiste 
+nicht aktiviert haben (es ist dann nicht markiert), wird diese Erläuterung nicht wiedergegeben.
+
+
+
+Siehe auch:
+
+
+
+
+
+
+Menü-Anzeige
+
+ 
+
+
+
+
+
+
+===== TOPIC 57: Symbole =====
+
+
+Symbole
+
+
+
+
+Im Hauptfenster von Davi-Service finden Sie eine Übersicht der Funktionen, die im Programm aufgenommen sind. Diese Funktionen werden standardgemäß in großen Symbolen wiedergegeben. Wenn Sie eine andere Wiedergabe bevorzugen, können Sie zwischen einer Wiedergabe als Liste oder einer Wiedergabe in Details wählen.
+
+Davi-Service hat zwei verschiedene Fenster, und zwar ein Fenster mit 
+
+allgemeinen Symbolen
+
+ und ein Fenster mit 
+
+Symbolen für ein spezifisches Davilex-Programm
+
+.
+
+
+
+
+
+
+
+Mit dem Listenfeld in der 
+
+Symbolleiste
+
+ können Sie angeben, ob Items benutzen möchten, die für jedes Programm gelten (Option Allgemein) oder ob Sie programmspezifische Items benutzen möchten (zum Beispiel Internet Kurs). 
+
+
+
+Siehe auch: 
+
+
+
+
+
+
+Menü-Anzeige
+
+ 
+
+
+
+Statusleiste und Symbolleiste
+
+ 
+
+
+
+
+===== TOPIC 58: Allgemeine Symbole =====
+
+
+Allgemeine Symbole
+
+
+
+
+Wenn Sie in der Symbolleiste die Option 
+Allgemein 
+aus dem Listenfeld selektieren, erscheint das Hauptfenster mit Symbolen für allgemeine Funktionen. 
+
+Im Hauptfenster 
+‘
+Allgemein
+’
+ stehen folgende Items:
+
+
+
+
+
+
+
+
+Über diesen praktischen problemlösenden Assistenten können Sie ein Problem Schritt für Schritt lösen.
+
+
+
+
+
+
+
+Mit dieser Option werden Sie direkt zur Davilex-Seite im Internet geführt. 
+
+
+
+
+
+
+
+Über dieses Symbol kommen Sie direkt zur allgemeinen Helpdesk-Seite auf der Davilex Homepage.
+
+
+
+
+
+
+
+Mit dieser Option öffnen Sie den Update-Assistenten. Mit diesem Assistenten können Sie nachsehen, ob es neuere Versionen des Programms gibt.
+
+
+
+
+
+
+
+Über diese Option können Sie ganz leicht Davilex Ihre Adreßänderung mitteilen.
+
+
+
+
+
+
+
+Indem Sie diese Option wählen, können Sie E-News abonnieren oder Ihr Abonnement abbestellen.
+
+
+
+
+
+
+
+Mit dieser Option können Sie Davilex-Produkte über Internet bestellen.
+
+
+
+
+===== TOPIC 59: Symbole für ein spezifisches Programm =====
+
+
+Symbole für ein spezifisches Programm
+
+
+
+
+
+
+
+Wenn Sie aus dem Listenfeld der Symbolleiste ein spezifisches Programm wählen, erscheinen im Hauptfenster Symbole mit programmspezifischen Items. 
+
+Folgende Items sind vorhanden:
+
+
+
+
+
+
+
+
+Hiermit öffnen Sie den praktischen Assistenten, mit dem Sie ein Problem innerhalb des Programms lösen können.
+
+
+
+
+
+
+
+Wenn Sie auf dieses Item klicken, öffnen Sie die Hilfe-Datei Ihres Davilex-Programms.
+
+
+
+
+
+
+
+Mit diesem Item öffnen Sie die LiesMich-Datei des Programms.
+
+
+
+
+
+
+
+Über diese Option werden Sie direkt zur Internet-Seite von Davilex mit den häufig gestellten Fragen über das Programm geführt.
+
+
+
+
+
+
+
+Mit dieser Option öffnen Sie den Update-Assistenten des entsprechenden Programms, mit dem Sie das neueste Update herunterladen können.
+
+
+
+
+
+
+
+Mit dieser Option aktivieren Sie den Lösch-Assistenten und können das Programm von der Festplatte Ihres Computers löschen.
+
+
+
+
+===== TOPIC 60: Druckereinstellungen =====
+
+
+Druckereinstellungen
+
+
+
+Drucker
+
+
+
+
+Oben sehen Sie welcher Drucker momentan Ihr Standard-Drucker ist. Wenn Sie einen anderen Drucker benutzen möchten, können Sie das hier eingeben. Wählen Sie aus der Liste mit verfügbaren Druckerdefinitionen den Drucker, den Sie verwenden möchten.
+
+
+
+
+Ausrichtung
+
+
+
+
+Unten links können Sie die Druckrichtung (Ausrichtung) eingeben. Sie können wählen, ob Sie Hochformat oder Querformat auf dem Papier drucken möchten. 
+
+
+
+Papierformat
+
+
+
+
+Unten rechts können Sie eingeben, welches Papierformat Sie verwenden möchten. Wenn Ihr Drucker über mehr Einfuhrmagazine verfügt, vergessen Sie nicht das richtige Papiermagazin einzugeben. Sie bestätigen die Druckereinstellungen mit der Schaltfläche 
+OK
+.
+
+
+
+
+Abhängig von Ihrem Drucker sind extra Druckereinstellungen möglich. Dafür klicken Sie bitte auf die Schaltfläche 
+Optionen
+. Die Möglichkeiten, die Sie haben, sind abhängig davon, welchen Drucker Sie selektiert haben.
+
+
+
+
+===== TOPIC 61:  =====

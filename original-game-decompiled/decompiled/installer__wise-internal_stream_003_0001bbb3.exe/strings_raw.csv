@@ -1,0 +1,39 @@
+file_offset,encoding,value
+0x45,cp1252-or-ascii,´	Í!¸
+0x4b,cp1252-or-ascii,LÍ!This program cannot be run in DOS mode.
+0x80,cp1252-or-ascii,ÊXjS
+0xa0,cp1252-or-ascii,Rich
+0x1a8,cp1252-or-ascii,.text
+0x1cf,cp1252-or-ascii,`.rdata
+0x1f7,cp1252-or-ascii,@.data
+0x409,cp1252-or-ascii,SVWÿ
+0x415,cp1252-or-ascii,øýÿÿPÿ
+0x421,cp1252-or-ascii,"½øýÿÿ"""
+0x428,cp1252-or-ascii,µøýÿÿu'
+0x430,cp1252-or-ascii,½ùýÿÿ
+0x437,cp1252-or-ascii,µùýÿÿt
+0x440,cp1252-or-ascii,"ùýÿÿ<""t"
+0x45c,cp1252-or-ascii,< uõ
+0x499,cp1252-or-ascii,h40@
+0x4aa,cp1252-or-ascii,EøtZ
+0x4b4,cp1252-or-ascii,h$0@
+0x4bd,cp1252-or-ascii,Àt?j
+0x4c5,cp1252-or-ascii,Àu'PPVÿÓ
+0x4dc,cp1252-or-ascii,Àt	ÿÐ
+0x4e5,cp1252-or-ascii,!EüVÿ
+0x4f4,cp1252-or-ascii,ÿuøÿ×
+0x4fd,cp1252-or-ascii,ÿÐÿuøÿ
+0x51a,cp1252-or-ascii,_^3À[ÉÂ
+0x66a,cp1252-or-ascii,ExitProcess
+0x678,cp1252-or-ascii,FreeLibrary
+0x686,cp1252-or-ascii,GetProcAddress
+0x698,cp1252-or-ascii,LoadLibraryExA
+0x6aa,cp1252-or-ascii,SetCurrentDirectoryA
+0x6c2,cp1252-or-ascii,lstrcpyA
+0x6ce,cp1252-or-ascii,GetCommandLineA
+0x6de,cp1252-or-ascii,KERNEL32.dll
+0x718,cp1252-or-ascii,OCXREG32.EXE
+0x800,cp1252-or-ascii,OleUninitialize
+0x810,cp1252-or-ascii,DllRegisterServer
+0x824,cp1252-or-ascii,OleInitialize
+0x834,cp1252-or-ascii,OLE32.DLL

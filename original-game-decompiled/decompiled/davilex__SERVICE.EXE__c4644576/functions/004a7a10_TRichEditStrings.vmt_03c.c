@@ -1,0 +1,40 @@
+
+/* ==== TRichEditStrings.vmt_03c @ 004a7a10 ==== 
+ * signature: undefined TRichEditStrings.vmt_03c(void)
+ * body: 004a7a10-004a7a7a
+ * note: Name source: Delphi VMT slot
+ */
+
+/* Name source: Delphi VMT slot */
+
+void TRichEditStrings_vmt_03c(int *param_1,int *param_2)
+
+{
+  int iVar1;
+  undefined4 *in_FS_OFFSET;
+  undefined4 uStack_20;
+  code *pcStack_1c;
+  undefined1 *puStack_18;
+  undefined4 uStack_14;
+  undefined4 uStack_10;
+  int *piStack_8;
+  
+  puStack_18 = &stack0xfffffffc;
+  iVar1 = param_1[3];
+  uStack_14 = *(undefined4 *)(iVar1 + 0x238);
+  uStack_10 = *(undefined4 *)(iVar1 + 0x23c);
+  *(undefined4 *)(iVar1 + 0x238) = 0;
+  *(undefined4 *)(iVar1 + 0x23c) = 0;
+  pcStack_1c = thunk_FUN_0040391c;
+  uStack_20 = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_20;
+  piStack_8 = param_1;
+  TStrings_vmt_03c(param_1,param_2);
+  *in_FS_OFFSET = uStack_20;
+  iVar1 = piStack_8[3];
+  *(undefined4 *)(iVar1 + 0x238) = uStack_14;
+  *(undefined4 *)(iVar1 + 0x23c) = uStack_10;
+  return;
+}
+
+

@@ -1,0 +1,25 @@
+23:26:08 batch start: 21 modules, ceiling 10.0 GB, at most 2 jobs
+23:26:08 davilex__SERVICE.CPL                                              0s skip
+23:26:09 davilex__autorun.exe                                              0s skip
+23:26:09 delphi_scan davilex__SERVICE.EXE: SERVICE.EXE classes 486 seeds 3345 units 215 forms 16
+23:27:11 davilex__SERVICE.EXE                                             62s ok 11862 functions, 3 assembly-only
+23:27:13 delphi_scan davilex__SERVICE.EXE__c4644576: SERVICE.EXE classes 520 seeds 3657 units 232 forms 18
+23:28:20 davilex__SERVICE.EXE__c4644576                                   67s ok 12733 functions, 2 assembly-only
+23:28:22 installer__wise-internal_stream_003_0001804c.exe                  0s skip
+23:28:23 installer__wise-internal_stream_005_000191d2.exe                  0s skip
+23:28:23 installer__wise-internal_stream_003_0001bbb3.exe                  0s skip
+23:28:24 installer__W32INST_PATH                                           0s skip
+23:28:24 installer__wise-internal_stream_002_0001514d.exe                  0s skip
+23:28:25 installer__wise-internal_stream_001_0000458a.exe                  0s skip
+23:28:25 installer__UNINST32.EXE                                           0s skip
+23:28:34 installer__Setup.exe                                              8s ok 124 functions, 0 assembly-only
+23:28:41 updater__wise-internal_stream_006_000200d0.exe                    5s ok 1 functions, 0 assembly-only
+23:28:42 installer__setup.EXE                                              7s ok 26 functions, 0 assembly-only
+23:28:49 updater__wise-internal_stream_005_0001f219.exe                    7s ok 49 functions, 0 assembly-only
+23:29:30 updater__wise-internal_stream_002_00018889.exe                   47s ok 151 functions, 0 assembly-only
+23:29:40 updater__wise-internal_stream_004_0001be7d.exe                   48s ok 152 functions, 0 assembly-only
+23:30:30 updater__wise-internal_stream_001_00004c4a.exe                   49s ok 432 functions, 0 assembly-only
+23:30:40 updater__car_update.exe                                           7s ok 26 functions, 0 assembly-only
+23:30:49 updater__track_update.exe                                         7s ok 26 functions, 0 assembly-only
+23:33:49 updater__UnWise.exe                                             257s ok 273 functions, 2 assembly-only
+23:33:52 batch finished: 21 modules, 0 failed []

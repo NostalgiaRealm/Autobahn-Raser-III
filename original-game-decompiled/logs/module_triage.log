@@ -1,0 +1,34 @@
+0 installer__wise-internal_stream_001_0000458a.exe
+50 directx__dmloader.dll
+100 installer__wise-internal_stream_016_001889e8.exe
+150 helpdesk__LMOUSE.DRV
+200 helpdesk__DISERVER.DLL
+250 helpdesk__RECORDER.OCX
+300 helpdesk__CFGMGR32.DLL
+350 helpdesk__quartz.vxd__9bfe9f55
+400 helpdesk__quartz.dll__098e6ff2
+450 helpdesk__F4931_Color.dll
+500 helpdesk__3dfx32v2.dll
+550 helpdesk__Global_Vba_VBStockProp_f0.7EBEDD3E_AA66_11D2_B980_006097C4DE24
+600 helpdesk__ATIICDXX.VXd
+650 helpdesk__ATIDIDEF.RSc
+700 helpdesk__WUTL95i.DLL__5d3e9503
+750 helpdesk__ATITVO32.DLl__1c8a88a5
+800 helpdesk__dmgamma.dll
+850 helpdesk__dmtvout.ENU
+900 helpdesk__NVMODE.DLL
+950 helpdesk__FileKill.exe
+1000 helpdesk__vidio_zh.dll
+1050 helpdesk__EM_VXD.VXD
+1100 helpdesk__wsuit_pt.dll__982a09ce
+1150 helpdesk__gamma_zt.dll
+1200 helpdesk__Dxctrl.DLL
+1250 helpdesk__wsuit_nl.dll__d82f9a8b
+1300 helpdesk__st3dset.dll__ea3bdd3d
+1350 helpdesk__S3SWTCH2.VXD__c5f50d5c
+1400 helpdesk__Nv3QTwk.dll
+1450 helpdesk__viperII_w9x_90109.exe
+groups {'installer': 30, 'davilex': 4, 'updater': 8, 'ms-redist': 11, 'helpdesk': 1349, 'directx': 61, 'other': 12, 'dxmedia': 1, 'msagent': 1, 'game': 6, 'netmanage': 4}
+packers {'ms-redist__COMCTRL_EXE': 'Installer: SQX Archive Installer 2002; SFX: Microsoft Cabinet(4.72.3110.0)', 'helpdesk__Setup.dll': 'Installer: InstallShield(5.50.134.0)', 'helpdesk__isres.dll': 'Installer: InstallShield(5.50.131.0)', 'helpdesk__IsUninst.Exe': 'Installer: InstallShield(5.51.138.0)', 'helpdesk__HTML.DEU': 'Installer: SQX Archive Installer 2002; SFX: Microsoft Cabinet(4.71.1015.0)', 'helpdesk__PROFILE2.DEU': 'Installer: SQX Archive Installer 2002; SFX: Microsoft Cabinet(4.71.1015.0)', 'helpdesk__PROFILES.DEU': 'Installer: SQX Archive Installer 2002; SFX: Microsoft Cabinet(4.71.1015.0)', 'helpdesk__p_9904.exe': 'Installer: SQX Archive Installer 2002; SFX: Microsoft Cabinet(5.0.2516.1900)', 'helpdesk__choose.exe': 'Installer: SQX Archive Installer 2002; SFX: Microsoft Cabinet(4.72.3110.0)', 'helpdesk__dxmini.exe': 'Installer: SQX Archive Installer 2002; SFX: Microsoft Cabinet(4.71.1015.0)', 'helpdesk__RUNDLL32.EXE': 'Installer: SQX Archive Installer 2002', 'helpdesk__F6797_50comupd.exe': 'Installer: SQX Archive Installer 2002; SFX: Microsoft Cabinet(5.0.2516.1900)', 'helpdesk__instmsia.exe': 'Installer: SQX Archive Installer 2002; SFX: Microsoft Cabinet(5.0.810.500)', 'helpdesk__instmsiw.exe': 'Installer: SQX Archive Installer 2002; SFX: Microsoft Cabinet(5.0.810.500)', 'helpdesk__setup.exe__de13730e': 'Installer: InstallShield(1.10.0872)', 'helpdesk__INSTALL.EXE': 'Installer: InstallShield(5.14.157.0)', 'helpdesk__INSTALL.EXE__ec5bca52': 'Installer: InstallShield(5.10.156.0)', 'helpdesk__WUTL95i.DLL': 'Installer: InstallShield(5.10.124.0)', 'helpdesk__zdata.dll': 'Installer: InstallShield(5.10.145.0)', 'helpdesk__AMD-SIS.exe': 'Installer: InstallShield(2.00.201)', 'helpdesk__INSTALL.EXE__9ff22ae7': 'Installer: InstallShield(3.00.107.0)', 'helpdesk__WUTL95i.DLL__5d3e9503': 'Installer: InstallShield(1.13.000.0)', 'helpdesk__AMD-VIA.exe': 'Installer: InstallShield(2.00.201)', 'helpdesk__INSTALL.EXE__95e1908a': 'Installer: InstallShield(5.00.207.0)', 'helpdesk__WUTL95i.DLL__1e1d3c89': 'Installer: InstallShield(5.00.116.0)', 'helpdesk__zdata.dll__46124bba': 'Installer: InstallShield(5.0.207.0)', 'helpdesk__CYRX-ALI.exe': 'Installer: InstallShield(2.00.201)', 'helpdesk__INSTALL.EXE__3f0cd8a3': 'Installer: InstallShield(5.10.146.0)', 'helpdesk__INSTALL.EXE__a8657371': 'Installer: InstallShield(5.53.168.0)', 'helpdesk__WUTL95i.DLL__67d309a8': 'Installer: InstallShield(5.50.132.0)', 'helpdesk__zdata.dll__1d9321dd': 'Installer: InstallShield(5.50.131.0)', 'helpdesk__ISDel.exe': 'Installer: InstallShield(5.51.138.0)', 'helpdesk__Setup.dll__1ad637e8': 'Installer: InstallShield(5.50.134.0)', 'helpdesk__isres.dll__f8fa0c33': 'Installer: InstallShield(5.50.131.0)', 'helpdesk__IsUninst.Exe__6d631e94': 'Installer: InstallShield(5.51.138.0)', 'helpdesk__Setup.exe__5656e87d': 'Installer: InstallShield(5.52.164.0)', 'helpdesk__SETUP_DE.EXE': 'Installer: Wise Installer', 'helpdesk__DX7Ager.exe': 'Installer: SQX Archive Installer 2002; SFX: Microsoft Cabinet(4.71.1708.0)', 'helpdesk__900b99ge.exe': 'Installer: PackageForTheWeb[InstallShield]', 'helpdesk__swgamede.exe': 'Installer: SQX Archive Installer 2002; SFX: Microsoft Cabinet(4.71.1015.0)', 'helpdesk__dxm6ptch.exe': 'Installer: SQX Archive Installer 2002; SFX: Microsoft Cabinet(5.0.2516.1900)', 'helpdesk__enduser.exe': 'Installer: SQX Archive Installer 2002; SFX: Microsoft Cabinet(4.71.819.0)', 'helpdesk__mpfull.exe': 'Installer: SQX Archive Installer 2002; SFX: Microsoft Cabinet(4.72.3110.0)', 'helpdesk__mpie4ful.exe': 'Installer: SQX Archive Installer 2002; SFX: Microsoft Cabinet(4.72.2106.1)', 'helpdesk__v5-w9x-all-1.00.01.exe': 'SFX: WinZip(3.1)', 'helpdesk__vb-w9x-figs-1.04.00.exe': 'SFX: WinZip(3.1)', 'helpdesk__vg-w9x-q3.exe': 'SFX: WinZip(3.1)', 'helpdesk__v2-w9x-3.02.02.exe': 'SFX: WinZip(3.1)', 'helpdesk__v3-w9x-1.05.00.exe': 'SFX: WinZip(3.1)', 'helpdesk__v33500tv-w9x-us-1.04.02.exe': 'SFX: WinZip(3.1)', 'helpdesk__w98_r128_4_12_6269_EN.exe': 'Installer: PackageForTheWeb[InstallShield]', 'helpdesk__WzrdUpd.exe': 'SFX: Webest SFX(1.0)', 'helpdesk__ss95208.exe': 'SFX: Webest SFX(1.0)', 'helpdesk__a90_w9x_104.exe': 'SFX: Webest SFX(1.0)', 'helpdesk__viperII_w9x_90109.exe': 'SFX: Webest SFX(1.0)', 'helpdesk__vpr0130.exe': 'SFX: Webest SFX(1.0)', 'helpdesk__v550_w9x_353.exe': 'SFX: Webest SFX(1.0)', 'helpdesk__ERA2_W9X.EXE': 'SFX: WinZip(3.1)', 'helpdesk__VELT_W9X.EXE': 'SFX: WinZip(3.1)', 'helpdesk__VERAW9X.EXE': 'SFX: WinZip(3.1)', 'helpdesk__VIC2_W9X.EXE': 'SFX: WinZip(3.1)', 'helpdesk__WIN2_W9X.EXE': 'SFX: WinZip(3.1)', 'helpdesk__368W9X.exe': 'Installer: InstallShield(2.02.001)', 'helpdesk__368Win9xagp.exe': 'SFX: WinZip(6.X)', 'helpdesk__368Win9xPCI.exe': 'SFX: WinZip(6.X)', 'helpdesk__RIVA128-3.37W9xAGP.exe': 'SFX: WinZip(6.X)', 'helpdesk__RIVA128-3.37W9xPCI.exe': 'SFX: WinZip(6.X)', 'helpdesk__NT4E.exe': 'Installer: InstallShield(2.02.001)', 'msagent__MSagent.exe': 'Installer: SQX Archive Installer 2002; SFX: Microsoft Cabinet(4.71.1015.0)', 'installer__setup.EXE': 'Installer: Wise Installer', 'updater__car_update.exe': 'Installer: Wise Installer', 'updater__track_update.exe': 'Installer: Wise Installer'}
+high entropy {}
+resource-only 305

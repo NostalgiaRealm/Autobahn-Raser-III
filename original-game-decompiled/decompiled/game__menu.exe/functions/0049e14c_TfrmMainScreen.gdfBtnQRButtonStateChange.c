@@ -1,0 +1,20 @@
+
+/* ==== TfrmMainScreen.gdfBtnQRButtonStateChange @ 0049e14c ==== 
+ * signature: undefined TfrmMainScreen.gdfBtnQRButtonStateChange(void)
+ * body: 0049e14c-0049e166
+ * note: Name source: Delphi published method table
+ */
+
+/* Name source: Delphi published method table */
+
+void TfrmMainScreen_gdfBtnQRButtonStateChange
+               (undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined1 param_4,
+               undefined1 param_5)
+
+{
+  TData_gdfRadioBtnButtonStateChange
+            (*(undefined4 *)PTR_DAT_004ab694,param_2,param_3,param_4,param_5);
+  return;
+}
+
+

@@ -1,0 +1,64 @@
+22:49:24 batch start: 5 modules, ceiling 12.0 GB, at most 3 jobs
+22:49:25 delphi_scan game__setdebug.exe: setdebug.exe classes 139 seeds 1058 units 38 forms 0
+22:49:42 game__ARaser3.exe                                                19s ok 149 functions, 0 assembly-only
+22:50:06 game__setdebug.exe                                               42s ok 3532 functions, 0 assembly-only
+22:50:30 game__rsc.dll                                                    66s ok 480 functions, 0 assembly-only
+22:50:32 delphi_scan game__menu.exe: menu.exe classes 327 seeds 2450 units 196 forms 45
+22:51:56 game__menu.exe                                                   85s ok 7252 functions, 1 assembly-only
+22:52:34 batch start: 42 modules, ceiling 12.0 GB, at most 2 jobs
+22:52:34 delphi_scan davilex__SERVICE.CPL: SERVICE.CPL classes 46 seeds 101 units 15 forms 0
+22:52:35 delphi_scan davilex__autorun.exe: autorun.exe classes 49 seeds 118 units 14 forms 0
+22:52:50 davilex__SERVICE.CPL                                             15s ok 682 functions, 0 assembly-only
+22:52:51 davilex__autorun.exe                                             16s ok 899 functions, 0 assembly-only
+22:52:57 installer__wise-internal_stream_003_0001804c.exe                  7s ok 1 functions, 0 assembly-only
+22:53:01 installer__wise-internal_stream_005_000191d2.exe                  7s ok 1 functions, 0 assembly-only
+22:53:04 installer__wise-internal_stream_003_0001bbb3.exe                  7s ok 1 functions, 0 assembly-only
+22:53:08 installer__W32INST_PATH                                           8s ok 13 functions, 0 assembly-only
+22:53:12 installer__wise-internal_stream_005_0001a226.exe                  8s ok 15 functions, 0 assembly-only
+22:53:16 installer__wise-internal_stream_008_000689f5.exe                  5s ok 0 functions, 0 assembly-only
+22:53:23 installer__wise-internal_stream_016_001889e8.exe                  9s ok 55 functions, 0 assembly-only
+22:53:28 installer__wise-internal_stream_002_0001514d.exe                 11s ok 224 functions, 0 assembly-only
+22:53:36 installer__wise-internal_stream_026_00283c25.exe                  5s ok 0 functions, 0 assembly-only
+22:53:52 installer__wise-internal_stream_012_000acc80.exe                 15s ok 580 functions, 0 assembly-only
+22:53:53 installer__wise-internal_stream_019_001b21ba.exe                 29s ok 135 functions, 0 assembly-only
+22:54:02 installer__wise-internal_stream_017_0018b66e.exe                  8s ok 34 functions, 0 assembly-only
+22:54:29 installer__wise-internal_stream_001_0000458a.exe                 36s ok 502 functions, 2 assembly-only
+22:54:53 installer__wise-internal_stream_002_00005917.exe                 51s ok 397 functions, 0 assembly-only
+22:54:58 installer__wise-internal_stream_010_0007b9f3.exe                 28s ok 560 functions, 0 assembly-only
+22:55:44 installer__UNINST32.EXE                                          49s ok 198 functions, 0 assembly-only
+22:55:51 installer__wise-internal_stream_009_0006a224.exe                 53s ok 787 functions, 0 assembly-only
+22:56:21 installer__wise-internal_stream_018_00191a8d.exe                 27s ok 847 functions, 0 assembly-only
+22:56:55 installer__wise-internal_stream_014_000d6f8c.exe                 34s ok 1516 functions, 0 assembly-only
+22:57:40 installer__wise-internal_stream_011_0008ca47.exe                 43s ok 1363 functions, 0 assembly-only
+22:59:14 installer__wise-internal_stream_013_000b26c6.exe                 91s ok 2633 functions, 0 assembly-only
+22:59:35 installer__wise-internal_stream_023_0021bd9d.exe                228s ok 1800 functions, 0 assembly-only
+23:03:04 game__spel.dat                                                  665s FAILED rc=137
+23:03:05 batch finished: 5 modules, 1 failed ['game__spel.dat']
+23:14:32 batch start: 1 modules, ceiling 16.0 GB, at most 1 jobs
+23:25:58 game__spel.dat                                                  687s ok 17656 functions, 2 assembly-only
+23:25:59 batch finished: 1 modules, 0 failed []
+23:26:08 batch start: 21 modules, ceiling 10.0 GB, at most 2 jobs
+23:26:08 davilex__SERVICE.CPL                                              0s skip
+23:26:09 davilex__autorun.exe                                              0s skip
+23:26:09 delphi_scan davilex__SERVICE.EXE: SERVICE.EXE classes 486 seeds 3345 units 215 forms 16
+23:27:11 davilex__SERVICE.EXE                                             62s ok 11862 functions, 3 assembly-only
+23:27:13 delphi_scan davilex__SERVICE.EXE__c4644576: SERVICE.EXE classes 520 seeds 3657 units 232 forms 18
+23:28:20 davilex__SERVICE.EXE__c4644576                                   67s ok 12733 functions, 2 assembly-only
+23:28:22 installer__wise-internal_stream_003_0001804c.exe                  0s skip
+23:28:23 installer__wise-internal_stream_005_000191d2.exe                  0s skip
+23:28:23 installer__wise-internal_stream_003_0001bbb3.exe                  0s skip
+23:28:24 installer__W32INST_PATH                                           0s skip
+23:28:24 installer__wise-internal_stream_002_0001514d.exe                  0s skip
+23:28:25 installer__wise-internal_stream_001_0000458a.exe                  0s skip
+23:28:25 installer__UNINST32.EXE                                           0s skip
+23:28:34 installer__Setup.exe                                              8s ok 124 functions, 0 assembly-only
+23:28:41 updater__wise-internal_stream_006_000200d0.exe                    5s ok 1 functions, 0 assembly-only
+23:28:42 installer__setup.EXE                                              7s ok 26 functions, 0 assembly-only
+23:28:49 updater__wise-internal_stream_005_0001f219.exe                    7s ok 49 functions, 0 assembly-only
+23:29:30 updater__wise-internal_stream_002_00018889.exe                   47s ok 151 functions, 0 assembly-only
+23:29:40 updater__wise-internal_stream_004_0001be7d.exe                   48s ok 152 functions, 0 assembly-only
+23:30:30 updater__wise-internal_stream_001_00004c4a.exe                   49s ok 432 functions, 0 assembly-only
+23:30:40 updater__car_update.exe                                           7s ok 26 functions, 0 assembly-only
+23:30:49 updater__track_update.exe                                         7s ok 26 functions, 0 assembly-only
+23:33:49 updater__UnWise.exe                                             257s ok 273 functions, 2 assembly-only
+23:33:52 batch finished: 21 modules, 0 failed []

@@ -1,0 +1,2 @@
+address,category,comment
+1000:053e,Bad Instruction,Failed to disassemble at 1000:053e due to conflicting instruction (flow from 1000:053e)

@@ -1,0 +1,55 @@
+
+/* ==== TCustomDockForm.dyn_00a1 @ 0044b5b0 ==== 
+ * signature: undefined TCustomDockForm.dyn_00a1(void)
+ * body: 0044b5b0-0044b63b
+ * note: Name source: Delphi dynamic method table
+ */
+
+/* Name source: Delphi dynamic method table */
+
+void TCustomDockForm_dyn_00a1(int *param_1,int param_2)
+
+{
+  HWND pHVar1;
+  BOOL BVar2;
+  int iVar3;
+  int *piVar4;
+  HWND hWndInsertAfter;
+  int Y;
+  int cx;
+  int cy;
+  WPARAM wParam;
+  UINT UVar5;
+  LPARAM lParam;
+  
+  if (((*(int *)(param_2 + 4) == 2) && (*(char *)((int)param_1 + 0x87) != '\x01')) &&
+     ((*(byte *)(param_1 + 8) & 0x10) == 0)) {
+    pHVar1 = (HWND)FUN_0043726c(param_1);
+    BVar2 = IsIconic(pHVar1);
+    if (BVar2 == 0) {
+      iVar3 = FUN_00435b78((int)param_1);
+      if (0 < iVar3) {
+        UVar5 = 7;
+        cy = 0;
+        cx = 0;
+        Y = 0;
+        iVar3 = 0;
+        hWndInsertAfter = (HWND)0x0;
+        pHVar1 = (HWND)FUN_0043726c(param_1);
+        SetWindowPos(pHVar1,hWndInsertAfter,iVar3,Y,cx,cy,UVar5);
+        lParam = *(LPARAM *)(param_2 + 8);
+        wParam = *(WPARAM *)(param_2 + 4);
+        UVar5 = 0xa2;
+        pHVar1 = (HWND)FUN_0043726c(param_1);
+        PostMessageA(pHVar1,UVar5,wParam,lParam);
+        piVar4 = (int *)FUN_00435b8c((int)param_1,0);
+        FUN_00431b64(piVar4,'\x01',-1);
+        return;
+      }
+    }
+  }
+  TCustomForm_dyn_00a1(param_1,param_2);
+  return;
+}
+
+

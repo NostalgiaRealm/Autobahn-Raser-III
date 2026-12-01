@@ -1,0 +1,16 @@
+type,name,lang,size,file,note
+NE,stream_001_0000458a.exe_12_115.cur,,32,resources/stream_001_0000458a.exe_12_115.cur,wrestool --raw
+NE,stream_001_0000458a.exe_1_1,,320,resources/stream_001_0000458a.exe_1_1,wrestool --raw
+NE,stream_001_0000458a.exe_2_10.bmp,,240,resources/stream_001_0000458a.exe_2_10.bmp,wrestool --raw
+NE,stream_001_0000458a.exe_2_11.bmp,,240,resources/stream_001_0000458a.exe_2_11.bmp,wrestool --raw
+NE,stream_001_0000458a.exe_2_12.bmp,,240,resources/stream_001_0000458a.exe_2_12.bmp,wrestool --raw
+NE,stream_001_0000458a.exe_2_2.bmp,,240,resources/stream_001_0000458a.exe_2_2.bmp,wrestool --raw
+NE,stream_001_0000458a.exe_2_3.bmp,,240,resources/stream_001_0000458a.exe_2_3.bmp,wrestool --raw
+NE,stream_001_0000458a.exe_2_4.bmp,,240,resources/stream_001_0000458a.exe_2_4.bmp,wrestool --raw
+NE,stream_001_0000458a.exe_2_5.bmp,,240,resources/stream_001_0000458a.exe_2_5.bmp,wrestool --raw
+NE,stream_001_0000458a.exe_2_6.bmp,,240,resources/stream_001_0000458a.exe_2_6.bmp,wrestool --raw
+NE,stream_001_0000458a.exe_5_103,,64,resources/stream_001_0000458a.exe_5_103,wrestool --raw
+NE,stream_001_0000458a.exe_5_107,,144,resources/stream_001_0000458a.exe_5_107,wrestool --raw
+NE,stream_001_0000458a.exe_5_114,,112,resources/stream_001_0000458a.exe_5_114,wrestool --raw
+NE,stream_001_0000458a.exe_5_1538,,96,resources/stream_001_0000458a.exe_5_1538,wrestool --raw
+NE,stream_001_0000458a.exe_5_1539,,176,resources/stream_001_0000458a.exe_5_1539,wrestool --raw

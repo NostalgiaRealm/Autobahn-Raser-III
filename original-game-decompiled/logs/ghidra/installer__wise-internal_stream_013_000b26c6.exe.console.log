@@ -1,0 +1,178 @@
+openjdk version "25.0.5" 2026-10-20
+OpenJDK Runtime Environment (Red_Hat-25.0.5.0.8-3) (build 25.0.5+8)
+OpenJDK 64-Bit Server VM (Red_Hat-25.0.5.0.8-3) (build 25.0.5+8, mixed mode)
+INFO  Using log config file: jar:file:/home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: /home/rick/.config/ghidra/ghidra_12.1.4_PUBLIC/application.log (LoggingInitialization)  
+INFO  Loading user preferences: /home/rick/.config/ghidra/ghidra_12.1.4_PUBLIC/preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (892 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: NativePRNGNonBlocking (SecureRandomFactory)  
+INFO  Trust manager disabled, cacerts have not been set (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (1820 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 59 extension points (20 false positives) (ClassSearcher)  
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::staticFieldOffset has been called by org.apache.felix.framework.util.SecureAction (file:/home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/lib/org.apache.felix.framework-7.0.5.jar)
+WARNING: Please consider reporting this to the maintainers of class org.apache.felix.framework.util.SecureAction
+WARNING: sun.misc.Unsafe::staticFieldOffset will be removed in a future release
+INFO  HEADLESS Script Paths:
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/SwiftDemangler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/VersionTracking/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/DATA/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/JVM/ghidra_scripts
+    /home/rick/Documents/Rebuilds/Autobahn Raser III/original-game-decompiled/scripts/ghidra
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/8051/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/Atmel/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/FileFormats/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/PyGhidra/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Debug/Debugger/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/PDB/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/PIC/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Decompiler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/BytePatterns/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/FunctionID/ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Creating project: /home/rick/Documents/Rebuilds/Autobahn Raser III/original-game-decompiled/analysis-projects/installer__wise-internal_stream_013_000b26c6.exe/analysis (HeadlessAnalyzer)  
+INFO  Creating project: /home/rick/Documents/Rebuilds/Autobahn Raser III/original-game-decompiled/analysis-projects/installer__wise-internal_stream_013_000b26c6.exe/analysis (DefaultProject)  
+INFO  REPORT: Processing input files:  (HeadlessAnalyzer)  
+INFO       project: /home/rick/Documents/Rebuilds/Autobahn Raser III/original-game-decompiled/analysis-projects/installer__wise-internal_stream_013_000b26c6.exe/analysis (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///home/rick/Documents/Rebuilds/Autobahn Raser III/original-game-decompiled/extracted/disc_Helpdesk_Daosetup_SETUP_DE.EXE__wise/_unnamed/stream_013_000b26c6.exe (HeadlessAnalyzer)  
+INFO  Using Loader: Portable Executable (PE) (ProgramLoader)  
+INFO  Using Language/Compiler: x86:LE:32:default:windows (ProgramLoader)  
+INFO  Using Library Search Path: [., /bin, /lib, /lib64, /lib/x86_64-linux-gnu, /lib/aarch64-linux-gnu, /usr/bin, /usr/lib, /usr/X11R6/bin, /usr/X11R6/lib, /usr/java/packages/lib, /usr/lib64] (ProgramLoader)  
+INFO  Additional info:
+Loading file:///home/rick/Documents/Rebuilds/Autobahn Raser III/original-game-decompiled/extracted/disc_Helpdesk_Daosetup_SETUP_DE.EXE__wise/_unnamed/stream_013_000b26c6.exe?MD5=146263312871d16ba8e06b3cf68b88df...
+------------------------------------------------
+
+Searching 7 paths for library KERNEL32.DLL...
+Library not found.
+------------------------------------------------
+
+Linking the External Programs of 'stream_013_000b26c6.exe' to imported libraries...
+  [KERNEL32.DLL] -> not found in project
+------------------------------------------------
+
+ (ProgramLoader)  
+INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: ConfigureAnalysis.java 'deep'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /home/rick/Documents/Rebuilds/Autobahn Raser III/original-game-decompiled/scripts/ghidra/ConfigureAnalysis.java (HeadlessAnalyzer)  
+INFO  ConfigureAnalysis.java> CONFIGURED analysis mode=deep (GhidraScript)  
+INFO  ANALYZING all memory and code: file:///home/rick/Documents/Rebuilds/Autobahn Raser III/original-game-decompiled/extracted/disc_Helpdesk_Daosetup_SETUP_DE.EXE__wise/_unnamed/stream_013_000b26c6.exe (HeadlessAnalyzer)  
+WARN  Ignoring leading '_' chars on no-return name '___raise_securityfailure' specified in file: /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/PEFunctionsThatDoNotReturn (NoReturnFunctionAnalyzer)  
+WARN  Ignoring leading '_' chars on no-return name '___report_rangecheckfailure' specified in file: /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/PEFunctionsThatDoNotReturn (NoReturnFunctionAnalyzer)  
+INFO  Skipping PDB processing: missing PDB information in program metadata (PdbUniversalAnalyzer)  
+INFO  Packed database cache: /var/tmp/rick-ghidra/packed-db-cache (PackedDatabaseCache)  
+INFO  Applied data type archive: windows_vs12_32 (ApplyDataArchiveAnalyzer)  
+INFO  Applied data type archive: windows_vs12_32 (ApplyDataArchiveAnalyzer)  
+INFO  Applied data type archive: windows_vs12_32 (ApplyDataArchiveAnalyzer)  
+INFO  -----------------------------------------------------
+    ASCII Strings                              0.394 secs
+    Apply Data Archives                        0.603 secs
+    Call Convention ID                         1.105 secs
+    Call-Fixup Installer                       0.043 secs
+    Create Address Tables                      0.079 secs
+    Create Address Tables - One Time           0.070 secs
+    Create Function                            0.128 secs
+    Data Reference                             0.098 secs
+    Decompiler Parameter ID                    2.275 secs
+    Decompiler Switch Analysis                 3.105 secs
+    Demangler Microsoft                        0.245 secs
+    Disassemble                                0.013 secs
+    Disassemble Entry Points                   2.467 secs
+    Disassemble Entry Points - One Time        0.006 secs
+    Embedded Media                             0.008 secs
+    External Entry References                  0.012 secs
+    Function ID                                0.603 secs
+    Function Start Pre Search                  0.015 secs
+    Function Start Search                      0.141 secs
+    Function Start Search After Code           0.025 secs
+    Function Start Search After Data           0.106 secs
+    Non-Returning Functions - Discovered       0.189 secs
+    Non-Returning Functions - Known            0.015 secs
+    PDB Universal                              0.002 secs
+    Reference                                  0.117 secs
+    Scalar Operand References                  0.426 secs
+    Shared Return Calls                        0.178 secs
+    Stack                                      1.794 secs
+    Subroutine References                      0.116 secs
+    Subroutine References - One Time           0.008 secs
+    WindowsResourceReference                   0.247 secs
+    X86 Function Callee Purge                  0.136 secs
+    x86 Constant Reference Analyzer            1.605 secs
+-----------------------------------------------------
+     Total Time   16 secs
+-----------------------------------------------------
+ (AutoAnalysisManager)  
+INFO  REPORT: Analysis succeeded for file: file:///home/rick/Documents/Rebuilds/Autobahn Raser III/original-game-decompiled/extracted/disc_Helpdesk_Daosetup_SETUP_DE.EXE__wise/_unnamed/stream_013_000b26c6.exe (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: RecoverGaps.java '/home/rick/Documents/Rebuilds/Autobahn Raser III/original-game-decompiled/decompiled/installer__wise-internal_stream_013_000b26c6.exe' '1'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /home/rick/Documents/Rebuilds/Autobahn Raser III/original-game-decompiled/scripts/ghidra/RecoverGaps.java (HeadlessAnalyzer)  
+INFO  RecoverGaps.java> RECOVERGAPS prepass removed_padding=0 switch_parents_fixed=0 unreachable_regions=13 (GhidraScript)  
+WARN  Decompiling 10204b4d, pcode error at 18306bf8: Could not follow disassembly flow into non-existing memory at 18306bf8 (DecompileCallback)  
+WARN  Decompiling 102054d9, pcode error at 263075a7: Could not follow disassembly flow into non-existing memory at 263075a7 (DecompileCallback)  
+WARN  Decompiling 10205545, pcode error at 2630759f: Could not follow disassembly flow into non-existing memory at 2630759f (DecompileCallback)  
+WARN  Decompiling 102041e6, pcode error at f810202e: Could not follow disassembly flow into non-existing memory at f810202e (DecompileCallback)  
+WARN  Decompiling 10204165, pcode error at f810202e: Could not follow disassembly flow into non-existing memory at f810202e (DecompileCallback)  
+WARN  Decompiling 1021cd09, pcode error at 1021cd15: Unable to resolve constructor at 1021cd15 (DecompileCallback)  
+INFO  RecoverGaps.java> RECOVERGAPS seeds=0 orphan=876 prologue=4 fragment=177 (GhidraScript)  
+INFO  REPORT: Execute script: ExportModule.java '/home/rick/Documents/Rebuilds/Autobahn Raser III/original-game-decompiled/decompiled/installer__wise-internal_stream_013_000b26c6.exe' '1' '2'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /home/rick/Documents/Rebuilds/Autobahn Raser III/original-game-decompiled/scripts/ghidra/ExportModule.java (HeadlessAnalyzer)  
+WARN  Decompiling 10204165, pcode error at f810202e: Could not follow disassembly flow into non-existing memory at f810202e (DecompileCallback)  
+WARN  Decompiling 102041e6, pcode error at f810202e: Could not follow disassembly flow into non-existing memory at f810202e (DecompileCallback)  
+WARN  Decompiling 10204b4d, pcode error at 18306bf8: Could not follow disassembly flow into non-existing memory at 18306bf8 (DecompileCallback)  
+WARN  Decompiling 102054d9, pcode error at 263075a7: Could not follow disassembly flow into non-existing memory at 263075a7 (DecompileCallback)  
+WARN  Decompiling 10205545, pcode error at 2630759f: Could not follow disassembly flow into non-existing memory at 2630759f (DecompileCallback)  
+INFO  ExportModule.java> exported 1000/2633 (GhidraScript)  
+WARN  Decompiling 1021cd09, pcode error at 1021cd15: Unable to resolve constructor at 1021cd15 (DecompileCallback)  
+INFO  ExportModule.java> exported 2000/2633 (GhidraScript)  
+WARN  Decompiling 1023ad81, pcode error at 1023ad9c: Unable to resolve constructor at 1023ad9c (DecompileCallback)  
+WARN  Decompiling 1023d25a, pcode error at 1023d260: Unable to resolve constructor at 1023d260 (DecompileCallback)  
+INFO  ExportModule.java> EXPORT COMPLETE functions=2633 decompiled=2633 assembly_only=0 out=/home/rick/Documents/Rebuilds/Autobahn Raser III/original-game-decompiled/decompiled/installer__wise-internal_stream_013_000b26c6.exe (GhidraScript)  
+INFO  ANALYZING changes made by post scripts: file:///home/rick/Documents/Rebuilds/Autobahn Raser III/original-game-decompiled/extracted/disc_Helpdesk_Daosetup_SETUP_DE.EXE__wise/_unnamed/stream_013_000b26c6.exe (HeadlessAnalyzer)  
+INFO  Applied data type archive: windows_vs12_32 (ApplyDataArchiveAnalyzer)  
+WARN  Decompiling 1023d25a, pcode error at 1023d260: Unable to resolve constructor at 1023d260 (DecompileCallback)  
+WARN  Decompiling 1023ad81, pcode error at 1023ad9c: Unable to resolve constructor at 1023ad9c (DecompileCallback)  
+INFO  -----------------------------------------------------
+    ASCII Strings                              0.000 secs
+    Apply Data Archives                        0.021 secs
+    Call Convention ID                         0.003 secs
+    Call-Fixup Installer                       0.012 secs
+    Create Address Tables                      0.000 secs
+    Create Function                            0.000 secs
+    Decompiler Parameter ID                    1.224 secs
+    Decompiler Switch Analysis                 0.000 secs
+    Demangler Microsoft                        0.000 secs
+    Disassemble Entry Points                   0.002 secs
+    Embedded Media                             0.000 secs
+    External Entry References                  0.000 secs
+    Function ID                                0.000 secs
+    Function Start Pre Search                  0.002 secs
+    Function Start Search                      0.023 secs
+    Function Start Search After Code           0.000 secs
+    Non-Returning Functions - Discovered       0.001 secs
+    Non-Returning Functions - Known            0.000 secs
+    PDB Universal                              0.000 secs
+    Reference                                  0.000 secs
+    Scalar Operand References                  0.000 secs
+    Shared Return Calls                        0.022 secs
+    Stack                                      0.037 secs
+    Subroutine References                      0.003 secs
+    WindowsResourceReference                   0.223 secs
+    X86 Function Callee Purge                  0.013 secs
+    x86 Constant Reference Analyzer            0.003 secs
+-----------------------------------------------------
+     Total Time   1 secs
+-----------------------------------------------------
+ (AutoAnalysisManager)  
+INFO  REPORT: Post-analysis succeeded for file: file:///home/rick/Documents/Rebuilds/Autobahn Raser III/original-game-decompiled/extracted/disc_Helpdesk_Daosetup_SETUP_DE.EXE__wise/_unnamed/stream_013_000b26c6.exe (HeadlessAnalyzer)  
+INFO  /stream_013_000b26c6.exe: file created (rick) (LocalFileSystem)  
+INFO  REPORT: Save succeeded for: /stream_013_000b26c6.exe (analysis:/stream_013_000b26c6.exe) (HeadlessAnalyzer)  
+INFO  REPORT: Import succeeded (HeadlessAnalyzer)  

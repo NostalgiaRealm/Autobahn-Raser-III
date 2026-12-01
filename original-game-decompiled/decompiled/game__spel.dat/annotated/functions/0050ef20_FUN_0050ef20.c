@@ -1,0 +1,29 @@
+
+/* ==== FUN_0050ef20 @ 0050ef20 ==== 
+ * signature: undefined4 * __stdcall FUN_0050ef20(void)
+ * body: 0050ef20-0050ef34
+ */
+
+undefined4 * FUN_0050ef20(void)
+
+{
+  undefined4 *puVar1;
+  int in_EAX;
+  char unaff_BL;
+  int unaff_EBP;
+  int unaff_ESI;
+  void *in_stack_00000068;
+  undefined1 uStack00000070;
+  
+  puVar1 = *(undefined4 **)(unaff_EBP + 8);
+  puVar1[2] = 2;
+  puVar1[4] = in_EAX / unaff_ESI;
+  *puVar1 = &PTR_FUN_005caa08;
+  FUN_00402930(&stack0x00000038,unaff_BL);
+  uStack00000070 = 0;
+  FUN_00402930(&stack0x00000048,unaff_BL);
+  ExceptionList = in_stack_00000068;
+  return puVar1;
+}
+
+

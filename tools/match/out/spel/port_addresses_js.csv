@@ -1,0 +1,117 @@
+a2,ar3,evidence,used_in
+0041c150,0041c230,"function start, exact",source/host/race.js
+00426f60,00427070,"function start, exact",tools/check-driving.mjs
+0042e440,0042e550,"function start, exact-ordered",source/host/race.js
+0042e4a0,0042e5b0,"function start, exact-ordered",source/host/race.js
+00436318,00436708,instruction 115 of 00436170->00436560 (exact),tools/check-lights.mjs
+00436c8b,0043707b,instruction 64 of 00436b90->00436f80 (exact),tools/check-lights.mjs
+00438670,00438a60,"function start, exact",source/input/keyboard.js
+0043ac80,0043b070,"function start, exact",source/app.js;source/race-runner.js
+0043bc20,0043c010,"function start, exact",source/race-runner.js
+00443770,00443b70,"function start, exact",source/host/race.js
+00443ab8,,nearest operand 00443710 has no confirming neighbour,source/host/race.js
+00448330,00448730,"function start, exact",source/host/race.js
+004483a0,004487a0,"function start, exact",source/host/race.js
+00448470,00448870,"function start, exact",tools/check-race-ui.mjs
+00448cd0,004490d0,"function start, exact",source/host/race.js
+004491f0,004496d0,"function start, exact",source/race-runner.js
+0044c990,0044ce70,"function start, exact",source/race-runner.js
+0044ca80,0044cf60,"function start, exact",source/race-runner.js
+0044cb80,0044d060,"function start, exact",source/host/race.js
+0044cda0,0044d280,"function start, exact",source/host/race.js;tools/check-race-ui.mjs
+0044cf60,0044d440,"function start, exact",source/host/race.js
+0044e180,0044e660,"function start, exact",source/host/race.js
+004517f0,00451cd0,"function start, exact",source/host/race.js
+00457ab0,00457f90,"function start, exact",tools/check-race-ui.mjs
+00458020,00458500,"function start, exact",source/host/race.js
+004580e0,004585c0,"function start, exact",source/host/race.js
+004581aa,0045868a,instruction 57 of 004580e0->004585c0 (exact),source/host/race.js
+004581c1,004586a1,instruction 62 of 004580e0->004585c0 (exact),source/host/race.js
+00458210,004586f0,"function start, exact",source/host/race.js
+00458270,00458750,"function start, exact",source/host/race.js
+00458386,00458866,"function start, exact",source/input/keyboard.js
+0046ced0,0046d560,"function start, exact",source/input/keyboard.js
+0046d8a0,0046df30,"function start, exact",source/input/gamepad.js
+0046e350,0046e9e0,"function start, exact",source/input/gamepad.js
+0046ee10,0046f4a0,"function start, exact",source/race-runner.js
+0046f530,0046fbc0,"function start, exact",source/input/keyboard.js
+0047fd20,00480b10,"function start, exact",source/host/hud-layout.js
+00484fc0,00485db0,"function start, exact",source/host/hud-layout.js;source/host/race.js
+00487240,00488670,"function start, exact",source/host/hud-layout.js
+00492980,00494bb0,"function start, exact",source/host/hud-layout.js
+004976d0,00499c00,"function start, exact",source/race-runner.js
+0049e890,004a1370,"function start, exact",source/audio/game-audio.js
+004a4d20,,no mapped operand nearby,source/app.js
+004a6840,004aa210,"function start, exact",source/host/race.js
+004aac20,004af940,"function start, exact",source/dev/bot.js
+004b3ea0,004bd8d0,"function start, exact",source/host/hud-layout.js
+004b5770,004c0f00,"function start, exact",source/host/hud-layout.js
+004c4150,004d95e0,"function start, exact",source/race-runner.js
+004c55c0,004dba30,"function start, exact",source/app.js
+004ce030,004e9f30,"function start, call-position",source/host/race.js
+004ce0d0,004e9fd0,"function start, call-position",source/host/race.js
+004f0df0,00522f60,"function start, exact",source/input/keyboard.js
+0051e7a0,00565360,"function start, exact",source/host/hooks.js
+0051e837,005653f7,instruction 51 of 0051e7a0->00565360 (exact),source/host/hooks.js
+005251c0,0056e070,"function start, exact",source/host/hooks.js
+005251dd,0056e08d,instruction 10 of 005251c0->0056e070 (exact),source/host/hooks.js
+00578568,005cba20,operand,tools/reference-wine/port-launch.mjs;tools/reference-wine/refwine.py
+0057d508,005d0de8,operand,source/host/hooks.js
+00599c80,005ef8dc,operand,source/input/keyboard.js;tools/check-race-ui.mjs
+0059a190,005efdd8,operand,tools/check-race-ui.mjs
+005b23bc,00608050,operand,source/host/hud-layout.js
+005b3798,006096c0,operand,tools/reference-wine/refwine.py
+005b379c,006096c4,operand,tools/reference-wine/refwine.py
+005b37a0,006096c8,operand,tools/reference-wine/refwine.py
+005d1b00,0062c8b0,operand,tools/check-race-ui.mjs
+005d1ba8,0062c958,operand,tools/check-traffic.mjs;tools/reference-wine/port-launch.mjs;tools/reference-wine/refwine.py
+005d3118,0062dec8,operand,source/host/race.js
+005d3460,0062e210,operand,tools/check-driving.mjs
+006c3b98,0071e948,operand,tools/reference-wine/refwine.py
+006c3b9c,0071e94c,operand,tools/reference-wine/port-launch.mjs
+006c4208,0071efb8,operand,source/render/d3d-renderer.js
+006c9410,007241c0,operand,source/render/d3d-renderer.js
+006c9468,00724218,operand,source/render/d3d-renderer.js
+006cbee8,00726c98,operand,source/render/d3d-renderer.js
+006f5090,0074fe40,operand,source/render/d3d-renderer.js
+006fa298,00755048,operand,source/render/d3d-renderer.js
+006fa558,00755308,operand,source/host/race.js
+006fb89c,0075664c,operand,source/host/race.js
+006fb8a0,00756650,operand,tools/check-race-ui.mjs;tools/reference-wine/port-launch.mjs;tools/reference-wine/refwine.py
+006fb8b0,00756660,operand,tools/reference-wine/refwine.py
+006fb8d0,00756680,operand,tools/reference-wine/refwine.py
+006fb8d8,00756688,operand,source/host/race.js
+006fb8dc,0075668c,operand,tools/reference-wine/port-launch.mjs;tools/reference-wine/refwine.py
+006fb924,007566d4,operand,tools/check-race-ui.mjs
+006fba58,00756808,operand,source/dev/bot.js;tools/check-driving.mjs;tools/check-phone-flow.mjs;tools/check-race-ui.mjs;tools/check-tail-glow.mjs;tools/reference-wine/port-launch.mjs;tools/reference-wine/refwine.py
+006fba64,00756814,operand,tools/check-driving.mjs;tools/reference-wine/port-launch.mjs;tools/reference-wine/refwine.py
+006fba9c,0075684c,operand,tools/reference-wine/port-launch.mjs;tools/reference-wine/refwine.py
+006fbabc,0075686c,operand,tools/check-driving.mjs;tools/check-race-ui.mjs;tools/reference-wine/port-launch.mjs;tools/reference-wine/refwine.py
+006fbac0,00756870,operand,tools/reference-wine/port-launch.mjs
+006fbac4,00756874,operand,tools/reference-wine/port-launch.mjs
+006fbaec,0075689c,operand 006fbae4 + 8 (delta shared by 7 neighbours),tools/reference-wine/port-launch.mjs;tools/reference-wine/refwine.py
+006fbaf0,007568a0,operand,tools/reference-wine/refwine.py
+007126ec,0076d49c,operand 007126e8 + 4 (delta shared by 7 neighbours),source/host/hud-layout.js
+007126fc,0076d4ac,operand 007126e8 + 20 (delta shared by 7 neighbours),source/host/hud-layout.js
+0071277c,0076d52c,operand,source/host/hud-layout.js;source/host/race.js;tools/reference-wine/port-launch.mjs;tools/reference-wine/refwine.py
+00712784,0076d534,operand,tools/check-race-ui.mjs
+00712868,0076d618,operand,source/host/race.js;tools/reference-wine/port-launch.mjs;tools/reference-wine/refwine.py
+007128b0,0076d660,operand,source/host/race.js;tools/reference-wine/refwine.py
+007128b8,0076d668,operand,tools/reference-wine/port-launch.mjs
+007128bc,0076d66c,operand,tools/reference-wine/port-launch.mjs
+007128c0,0076d670,operand,source/host/race.js;tools/reference-wine/port-launch.mjs;tools/reference-wine/refwine.py
+00715b20,007708d0,operand,tools/reference-wine/port-launch.mjs;tools/reference-wine/refwine.py
+00715e50,00770c00,operand,source/dev/bot.js;source/host/race.js;source/race-runner.js;tools/check-driving.mjs;tools/check-phone-flow.mjs;tools/check-race-ui.mjs;tools/check-tail-glow.mjs;tools/check-traffic.mjs;tools/reference-wine/port-launch.mjs;tools/reference-wine/refwine.py
+00715eac,00770c5c,operand,tools/reference-wine/refwine.py
+00715eb8,00770c68,operand,source/dev/bot.js
+0073b0d0,00795e80,operand,source/dev/bot.js;source/host/race.js;source/race-runner.js;tools/check-driving.mjs;tools/check-tail-glow.mjs;tools/check-traffic.mjs;tools/reference-wine/port-launch.mjs;tools/reference-wine/refwine.py
+00740924,0079b6d4,operand,tools/reference-wine/refwine.py
+00740dfc,0079bbac,operand,tools/reference-wine/refwine.py
+0074c514,007a72c4,operand,source/host/hooks.js
+0074c57c,007a732c,operand,source/host/hooks.js
+00751f00,,no mapped operand nearby,tools/check-owner-fixes.mjs
+00751f40,,no mapped operand nearby,tools/check-owner-fixes.mjs
+00751f90,,no mapped operand nearby,tools/check-owner-fixes.mjs
+00751f98,,no mapped operand nearby,tools/check-owner-fixes.mjs
+00751fa4,,no mapped operand nearby,tools/check-owner-fixes.mjs
+00751fa8,,no mapped operand nearby,tools/check-owner-fixes.mjs

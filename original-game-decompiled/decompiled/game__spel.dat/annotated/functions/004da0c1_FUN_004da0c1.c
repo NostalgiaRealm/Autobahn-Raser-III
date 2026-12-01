@@ -1,0 +1,54 @@
+
+/* ==== FUN_004da0c1 @ 004da0c1 ==== 
+ * signature: undefined4 __stdcall FUN_004da0c1(int param_1)
+ * body: 004da0c1-004da0cf
+ */
+
+undefined4 FUN_004da0c1(int param_1)
+
+{
+  int iVar1;
+  int *piVar2;
+  undefined4 *puVar3;
+  undefined4 auStack_6c [4];
+  undefined4 uStack_5c;
+  
+  if (param_1 == 0) {
+    piVar2 = DAT_0079b65c;
+    if (DAT_0079b66c == 0) {
+      return 0;
+    }
+  }
+  else if (param_1 == 1) {
+    piVar2 = DAT_0079b660;
+    if (DAT_0079b670 == 0) {
+      return 0;
+    }
+  }
+  else {
+    if (param_1 != 2) {
+                    /* WARNING: Subroutine does not return */
+      Fatal((byte *)s__s__d____unidentified_focus_erro_0060a1f0);
+    }
+    piVar2 = DAT_0079b640;
+    if (DAT_0079b674 == 0) {
+      return 0;
+    }
+  }
+  FUN_004da500(piVar2);
+  puVar3 = auStack_6c;
+  for (iVar1 = 0x1b; iVar1 != 0; iVar1 = iVar1 + -1) {
+    *puVar3 = 0;
+    puVar3 = puVar3 + 1;
+  }
+  auStack_6c[0] = 0x6c;
+  iVar1 = (**(code **)(*piVar2 + 100))(piVar2,0,auStack_6c,1,0);
+  if (iVar1 == 0) {
+    return uStack_5c;
+  }
+  hardware(iVar1);
+                    /* WARNING: Subroutine does not return */
+  Fatal((byte *)s__s__d____could_not_lock_surface___0060a1ac);
+}
+
+

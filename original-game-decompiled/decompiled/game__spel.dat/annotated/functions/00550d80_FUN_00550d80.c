@@ -1,0 +1,25 @@
+
+/* ==== FUN_00550d80 @ 00550d80 ==== 
+ * signature: undefined __thiscall FUN_00550d80(void * this, int param_1)
+ * body: 00550d80-00550da5
+ */
+
+void __thiscall FUN_00550d80(void *this,int param_1)
+
+{
+  float *pfVar1;
+  int iVar2;
+  
+  iVar2 = 0;
+  if (0 < *(int *)this) {
+    pfVar1 = (float *)((int)this + 0x10);
+    do {
+      iVar2 = iVar2 + 1;
+      *pfVar1 = *(float *)((param_1 - (int)this) + (int)pfVar1) + *pfVar1;
+      pfVar1 = pfVar1 + 1;
+    } while (iVar2 < *(int *)this);
+  }
+  return;
+}
+
+

@@ -1,0 +1,2 @@
+--type=14 --name=108 [type=group_icon offset=0x3470 size=32]
+--type=3 --name=1 [type=icon offset=0x3490 size=752]

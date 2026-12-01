@@ -1,0 +1,95 @@
+id	lang	text
+140	1043	Davi-Service
+141	1043	Services für Davilex Programme
+65440	0	Saturday
+65441	0	Cannot assign a %s to a %s
+65442	0	Cannot create file %s
+65443	0	Cannot open file %s
+65444	0	Stream read error
+65445	0	Stream write error
+65446	0	List index out of bounds (%d)
+65447	0	List capacity out of bounds (%d)
+65448	0	List count out of bounds (%d)
+65449	0	Operation not allowed on sorted string list
+65450	0	String list does not allow duplicates
+65451	0	Invalid property value
+65456	0	October
+65457	0	November
+65458	0	December
+65459	0	Sun
+65460	0	Mon
+65461	0	Tue
+65462	0	Wed
+65463	0	Thu
+65464	0	Fri
+65465	0	Sat
+65466	0	Sunday
+65467	0	Monday
+65468	0	Tuesday
+65469	0	Wednesday
+65470	0	Thursday
+65471	0	Friday
+65472	0	Jun
+65473	0	Jul
+65474	0	Aug
+65475	0	Sep
+65476	0	Oct
+65477	0	Nov
+65478	0	Dec
+65479	0	January
+65480	0	February
+65481	0	March
+65482	0	April
+65483	0	May
+65484	0	June
+65485	0	July
+65486	0	August
+65487	0	September
+65488	0	Variant is not an array
+65489	0	Variant array index out of bounds
+65490	0	External exception %x
+65491	0	Assertion failed
+65492	0	Interface not supported
+65493	0	Exception in safecall method
+65494	0	%s (%s, line %d)
+65495	0	Abstract Error
+65496	0	Access violation at address %p in module '%s'. %s of address %p
+65497	0	Win32 Error.  Code: %d.\n%s
+65498	0	A Win32 API function failed
+65499	0	Jan
+65500	0	Feb
+65501	0	Mar
+65502	0	Apr
+65503	0	May
+65504	0	Invalid pointer operation
+65505	0	Invalid class typecast
+65506	0	Access violation at address %p. %s of address %p
+65507	0	Stack overflow
+65508	0	Control-C hit
+65509	0	Privileged instruction
+65510	0	Exception %s in module %s at %p.\n%s%s
+65511	0	Application Error
+65512	0	Format '%s' invalid or incompatible with argument
+65513	0	No argument for format '%s'
+65514	0	Invalid variant type conversion
+65515	0	Invalid variant operation
+65516	0	Variant method calls not supported
+65517	0	Read
+65518	0	Write
+65519	0	Error creating variant array
+65520	0	Out of memory
+65521	0	I/O error %d
+65522	0	File not found
+65523	0	Invalid filename
+65524	0	Too many open files
+65525	0	File access denied
+65526	0	Read beyond end of file
+65527	0	Disk full
+65528	0	Invalid numeric input
+65529	0	Division by zero
+65530	0	Range check error
+65531	0	Integer overflow
+65532	0	Invalid floating point operation
+65533	0	Floating point division by zero
+65534	0	Floating point overflow
+65535	0	Floating point underflow

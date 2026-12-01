@@ -1,0 +1,65 @@
+:Base Service.hlp
+1 Davi-Service
+2 Wilkommen=hw_Welcome
+2 Welche Dokumentation kann ich zu Rate ziehen?
+3 Handbuch=hb_Manual
+3 Hilfe-Datei=hb_Helpfile
+3 LiesMich-Datei=hb_Readme
+3 Häufig gestellte Fragen im Internet=hb_FAQ
+2 Wie gehe ich vor?
+3 Problemlöser benutzen=hh_ProblemSolver
+3 Neuestes Update herunterladen=hh_Update
+3 Kontakt mit dem Helpdesk=hh_HelpdeskContact
+3 Technische Informationen=hh_ViewSettings
+3 Helpdesk-Bericht erstellen=hh_MakeHelpdeskReport
+3 Helpdesk-Bericht senden=hh_SendHelpdeskReport
+3 Adreßänderungen senden=hh_ChangeAddress
+3 Davilex E-News abonnieren=hh_SubscribeENews
+3 E-News Abonnement abbestellen=hh_CancelENews
+3 Online Shop=hh_Shop
+3 Sich den Helpdesk-Bericht ansehen=hh_ReadHelpdeskReport
+3 Heruntergeladenes Update installieren=hh_ViewUpdate
+3 Ein Programm löschen
+4 Programm löschen=hh_RemoveProgram
+4 Automatisches Löschen eines Programms=hh_RemoveProgramAuto
+4 Manuelles Löschen eines Programms=hh_RemoveProgramManual
+2 Was sehe ich?
+3 Statusleiste und Symbolleiste
+4 Statusleiste und Symbolleiste=hw_StatusBarToolBar
+3 Hauptmenüleiste
+4 Menü-Datei=hw_MnuFile
+4 Menü-Anzeige=hw_MnuView
+4 Menü-Hilfe=hw_MnuHelp
+3 Symbole
+4 Allgemeine Symbole=hw_GenIcons
+4 Symbole für ein spezifisches Programm=hw_SpecIcons
+2 Hilfe benutzen
+3 Funktionstaste F1=hlp_F1
+3 Davilex Online=hlp_DavilexOnline
+3 Online Hilfe-Datei
+4 Erläuterung
+5 Online Hilfe-Datei=hlp_Helpfile
+5 Violett Kopfzeilen in der Hilfe-Datei=hlp_HelpfileHeadings
+5 Tastenkombinationen=hlp_sneltoets
+4 Suchen in einer Hilfe-Datei
+5 Suchen in einer Hilfe-Datei=hlp_HelpfileFind
+5 Suchen über Inhalt-Registerblatt=hlp_FindContents
+5 Suchen über das Index-Registerblatt=hlp_FindIndex
+5 Ausführlich suchen=hlp_FindPlus
+2 Häufig vorkommende Probleme
+3 Häufig vorkommende Probleme=hp_Problems
+3 Probleme mit der Geschwindigkeit und der Stabilität
+4 Das Programm bleibt beim Drucken hängen.=hp_Conditie
+4 Es werde regelmäßig allgemeine Schutzfehler gemeldet.=hp_Conditie
+4 Das Programm arbeitet langsamer, als ich es normalerweise gewohnt bin.=hp_Conditie
+4 Regelmäßig erscheinen Fehlermeldungen beim Lesen der Festplatte (I/O error during read).=hp_Conditie
+4 Meldungen über beschädigte Dateien erscheinen.=hp_Conditie
+4 Eine Meldung erscheint, daß eine Datei nicht geöffnet werden kann.=hp_Conditie
+3 Probleme mit der Wiedergabe
+4 Die Schaltflächen im Programm sind nicht deutlich sichtbar.=hp_grafisch
+4 Das Betriebsprogramm der Grafikkarte gibt Fehlermeldungen.=hp_grafisch
+4 Die Wiedergabe funktioniert nach der Installation eines Davilex Programms nicht richtig.=hp_grafisch
+3 Probleme mit Datums, Zahlen und Betragen
+4 Eine Jahreszahl wird nur mit zwei Ziffern wiedergegeben.=hp_landinstelling
+4 Das Datum oder die Zeit werden nicht richtig wiedergegeben.=hp_landinstelling
+4 Punkte oder Kommata in Beträgen oder Zahlen werden nicht richtig wiedergegeben.=hp_landinstelling

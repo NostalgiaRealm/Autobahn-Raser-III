@@ -1,0 +1,9 @@
+CompanyName: Davilex Software bv
+FileDescription: Service CPL
+FileVersion: 1, 0, 0, 2
+InternalName: SERVICE-CPL
+LegalCopyright: Copyright Â© Davilex Software bv 1998
+LegalTrademarks: 
+OriginalFilename: SERVICE.CPL
+ProductName: Davilex Control Panel Applets
+ProductVersion: 1, 0, 0, 2

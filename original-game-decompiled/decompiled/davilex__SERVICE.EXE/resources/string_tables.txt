@@ -1,0 +1,1035 @@
+id	lang	text
+10000	0	[0] No Error
+10004	0	[10004] Interrupted function call
+10009	0	[10009] Bad file number
+10013	0	[10013] Permission denied.
+10014	0	[10014] Bad address
+10022	0	[10022] Invalid argument
+10024	0	[10024] Too many open files
+10035	0	[10035] Resource temporarily not available
+10036	0	[10036] Operation now in progress
+10037	0	[10037] Operation already in progress
+10038	0	[10038] Socket operation on non-socket
+10039	0	[10039] Destination address required
+10040	0	[10040] Message too long
+10041	0	[10041] Protocol wrong type for socket
+10042	0	[10042] Bad protocol option
+10043	0	[10043] Protocol not supported
+10044	0	[10044] Socket type not supported
+10045	0	[10045] Operation not supported
+10046	0	[10046] Protocol family not supported
+10047	0	[10047] Address family not supported by protocol family
+10048	0	[10048] Address already in use
+10049	0	[10049] Cannot assign requested address
+10050	0	[10050] Network is down
+10051	0	[10051] Network is unreachable
+10052	0	[10052] Network dropped connection or reset
+10053	0	[10053] Software caused connection abort
+10054	0	[10054] Connection reset by peer
+10055	0	[10055] No buffer space available
+10056	0	[10056] Socket is already connected
+10057	0	[10057] Socket is not connected
+10058	0	[10058] Can't send after socket shutdown
+10059	0	[10059] Too many references, can't splice
+10060	0	[10060] Connection timed out
+10061	0	[10061] Connection refused
+10062	0	[10062] Too many levels of symbolic links
+10063	0	[10063] File name too long
+10064	0	[10064] Host is down
+10065	0	[10065] No Route to Host
+10066	0	[10066] Directory not empty
+10067	0	[10067] Too many processes
+10068	0	[10068] Too many users
+10069	0	[10069] Disc Quota Exceeded
+10070	0	[10070] Stale NFS file handle
+10071	0	[10071] Too many levels of remote in path
+10091	0	[10091] Network subsystem is unavailable
+10092	0	[10092] WINSOCK DLL Version out of range
+10093	0	[10093] Successful WSAStartup() not yet performed
+10094	0	[10094] Graceful shutdown in progress
+11001	0	[11001] Host not found
+11002	0	[11002] Non-Authoritative Host not found
+11003	0	[11003] Non-Recoverable errors: FORMERR, REFUSED, NOTIMP
+11004	0	[11004] Valid name, no data record of requested type
+20000	0	OK
+20001	0	Annuleren
+20002	0	Af&drukken
+20003	0	Alles &Markeren
+20004	0	Alles &Demarkeren
+20005	0	&Acties
+20006	0	&Eigenschappen
+20007	0	Help (F1)
+20008	0	Sluiten (Ctrl-F4)
+20009	0	Toevoegen
+20010	0	Verwijderen
+20011	0	Wijzigen
+20012	0	Vorige
+20013	0	Volgende
+20014	0	Alles &Demarkeren
+20015	0	Openen
+20016	0	Opslaan
+20017	0	Printer instellingen
+20018	0	Standaard
+20019	0	Zoeken
+57000	0	Operation timed out
+57001	0	Operation has been canceled
+57002	0	Server property is required
+57003	0	Invalid Winsock version
+57004	0	Error resolving remote host
+57005	0	Service name is required
+57006	0	Proxy port is required
+57007	0	Invalid URL
+57008	0	You have to connect to the server first
+57009	0	Server is busy
+57010	0	Function %s not found
+57011	0	Winsock is not loaded
+57012	0	Winsock not found
+57100	0	The address of sender is required
+57101	0	At least one Recipient, CC or BCC must be entered
+57102	0	MailMessage property must be assigned
+57103	0	UserName property is required
+57104	0	Password property is required
+57105	0	IDs are different
+57106	0	This is a multipart message in MIME format
+57107	0	Unable to retrieve headers
+57108	0	Missing required field: Content-Type
+57109	0	Cannot find closing boundary
+57110	0	Cannot find boundary
+57111	0	Error decoding the attachment
+57112	0	Unable to execute attachment #%d\nbecause file name is blank
+57113	0	Error executing ShellExec.  Error code %d
+57114	0	Article property must be assigned
+57115	0	Newsgroup header is required
+57116	0	Subject header is required
+64592	0	Online Helpdesk %s
+64593	0	Een overzicht op Internet van veelgestelde vragen over %s.
+64594	0	Online Shop
+64595	0	De Davilex-winkel op het Internet.
+64608	0	Helpdeskrapport weergeven, afdrukken en verzenden.
+64609	0	Geen Internetbrowser gevonden.
+64610	0	Davilex Online
+64611	0	Informatie op het Internet over Davilex programma's.
+64612	0	http://www.davilex.nl/
+64613	0	NL
+64614	0	%s update
+64615	0	Update installeren voor %s
+64616	0	Helpbestand %s
+64617	0	Raadpleeg het helpbestand voor uitleg over alle functies van het programma.
+64618	0	LeesMij %s
+64619	0	Raadpleeg het 'leesmij'-bestand voor de laatste informatie over het programma.
+64620	0	%s de-installeren
+64621	0	Het programma verwijderen van uw computer.
+64622	0	Online Helpdesk
+64623	0	Een overzicht op Internet van veelgestelde vragen over Davilex-producten.
+64624	0	Uw opdracht is verwerkt.
+64625	0	Het verzenden van uw opdacht is niet gelukt.
+64626	0	Geef minimaal één onderwerp aan, waarin u geïnteresseerd bent.
+64627	0	Service kan niet worden verwijderd.
+64628	0	Service kan niet worden afgedrukt.
+64629	0	Probleemoplosser
+64630	0	De probleemoplosser loodst u langs de meest efficiënte manier om problemen op te lossen.
+64631	0	Online Update
+64632	0	Download de meest recente versie van uw programma's van het Internet.
+64633	0	Online Update %s
+64634	0	Download de meest recente versie van %s.
+64635	0	Adreswijziging
+64636	0	Verstuur uw adreswijziging per e-mail naar de klantenservice van Davilex.
+64637	0	Davilex E-Nieuws
+64638	0	Abonneer u op de e-mail nieuwsservice van Davilex.
+64639	0	Helpdeskrapport %s
+64640	0	De adreswijziging is verzonden.
+64641	0	Het verzenden van de adreswijziging is niet gelukt.
+64642	0	Er is een fout opgetreden bij het afdrukken van de adreswijziging.
+64643	0	Adreswijziging
+64644	0	Stuur of fax dit formulier naar:
+64645	0	Davilex Software bv
+64646	0	Postbus 257
+64647	0	6660 AG Elst (Gld)
+64648	0	(0481) 37 84 94
+64649	0	Oude adresgegevens
+64650	0	Klantennummer:
+64651	0	Postcode
+64652	0	Huisnummer
+64653	0	Straat
+64654	0	Plaats
+64655	0	Land
+64656	0	Er moet minstens één onderdeel geselecteerd zijn.
+64657	0	Selecteer deze alsnog.
+64658	0	Unhandled case
+64659	0	Onjuiste afsluiting van de Probleemoplosser.
+64660	0	Plaats een lege diskette in drive %s
+64661	0	Dit bestand bestaat al.
+64662	0	Overschrijven?
+64663	0	Uw PC kan geen verbinding maken met Davilex Online
+64664	0	http://www.davilex.nl/cgi-davilex/select/fileopen.cgi?open_bestand=iupdate2_nl.dat
+64665	0	Geen updates gemarkeerd
+64666	0	1 update gemarkeerd. Totale download-grootte: %d kB
+64667	0	%d updates gemarkeerd. Totale download-grootte: %d kB
+64668	0	Internal error: Unknown status for updates
+64669	0	Internal error: Unhandled case
+64670	0	adresinfo@davilex.nl
+64671	0	Versturen adreswijziging
+64672	0	Het Helpdeskrapport is niet opgeslagen voor verzending.
+64673	0	helpdesk@davilex.nl
+64674	0	Het helpdeskrapport is verzonden.
+64675	0	Het verzenden van het helpdeskrapport is niet gelukt.
+64676	0	LET OP : u staat op het punt een helpdeskrapport via e-mail te versturen. De Davilex Helpdesk zal het door u opgegeven e-mailadres gebruiken om met u te communiceren.Weet u zeker dat het door u opgegeven e-mailadres '%s' correct is?
+64677	0	Het Helpdeskrapport is niet verzonden omdat het ZIP-bestand niet gemaakt kon worden.
+64678	0	Probeer daarna in %s of de gevonden oplossing werkt. Het is daarvoor niet nodig om Davi-Service af te sluiten.
+64679	0	Klik op 'Voltooien' om het helpdeskrapport per e-mail te verzenden.
+64680	0	Controleer of de printer aan staat.
+64681	0	Klik op 'Voltooien' om het helpdeskrapport af te drukken.
+64682	0	Plaats een lege diskette in station A:
+64683	0	Klik op 'Voltooien' om het helpdeskrapport op te slaan op diskette.
+64684	0	Beschrijf wat u wilde &doen in %s.
+64685	0	Online Update maakt verbinding met het Internet om te controleren of er een nieuwere versie is van %s.
+64686	0	De omschrijving van het probleem is nog niet ingevuld.
+64687	0	Vul deze alsnog in.
+64688	0	De service '%s' kon niet afgedrukt worden.
+64689	0	Ongeldig type service item: "%s"
+64690	0	Selecteer een pictogram om de beschrijving te zien.
+64691	0	www.davilex.nl/cgi-davilex/frames/produkt_inlog.cgi?set=helpdesk
+64692	0	www.davilex.nl/cgi-davilex/frames/produkt_inlog.cgi?set=shop
+64693	0	Alle bestanden (*.*)|*.*
+64694	0	Bijlage
+64695	0	Bijlagen
+64696	0	Er is een fout opgetreden waardoor het rapport misschien niet volledig is.
+64697	0	Fout bij het laden van het helpdeskrapport.
+64698	0	Zoektekst '%s' is niet gevonden.
+64699	0	Er is een fout opgetreden bij het printen van het Helpdeskrapport.
+64700	0	Er is een fout opgetreden bij het maken van het ZIP-bestand.
+64701	0	Bestand kon niet worden overschreven.
+64702	0	ZIP-bestand (*.zip)|*.ZIP
+64703	0	Het Helpdeskrapport is opgeslagen voor verzending.
+64704	0	OLE control activation failed
+64705	0	Could not obtain OLE control window handle
+64706	0	License information for %s is invalid
+64707	0	License information for %s not found. You cannot use this control in design mode
+64708	0	http://www.davilex.nl/cgi-davilex/formmail/nwsbrf_abb_nl_produkt.cgi
+64709	0	Anders...
+64710	0	???
+64711	0	%s is geen geldige datum
+64712	0	Het veld %s kan alleen tekst bevatten
+64713	0	%s property out of range
+64714	0	Voltooien
+64715	0	ServiceItem bestaat niet.
+64716	0	ServiceItem '%s' niet gevonden.
+64717	0	De service '%s' kon niet gestart worden.
+64718	0	De service '%s' kon niet verwijderd worden.
+64719	0	Wilt u service '%s' verwijderen?
+64720	0	Grote pictogrammen
+64721	0	Kleine pictogrammen
+64722	0	Lijst
+64723	0	Details
+64724	0	Zoeken... (Ctrl+F3)
+64725	0	Volgende zoeken (F3)
+64726	0	Vorige zoeken (Shift+F3)
+64727	0	Knippen (Ctrl+X)
+64728	0	Kopiëren Ctrl+C)
+64729	0	Plakken (Ctrl+V)
+64730	0	Toevoegen
+64731	0	Negatieve beoordeling
+64732	0	Neutrale beoordeling
+64733	0	Positieve beoordeling
+64734	0	Vervangen
+64735	0	Alles vervangen
+64736	0	Annuleren
+64737	0	Alles Markeren
+64738	0	Alles Demarkeren
+64739	0	Acties
+64740	0	Eigenschappen
+64741	0	Help
+64742	0	Sluiten
+64743	0	Toevoegen (Ins)
+64744	0	Wijzigen (F2)
+64745	0	Vorige
+64746	0	Volgende
+64747	0	Openen... (Ctrl+O)
+64748	0	Opslaan (Ctrl+S)
+64749	0	Printer instellingen
+64750	0	Standaard
+64751	0	Zoeken... (Ctrl+F3)
+64752	0	Zoeken
+64753	0	Zoek eerste
+64754	0	Zoek volgende
+64755	0	Zoek vorige
+64756	0	Knippen
+64757	0	Kopiëren
+64758	0	Plakken
+64759	0	Toevoegen
+64760	0	Negatief
+64761	0	Neutraal
+64762	0	Positief
+64763	0	Vervang
+64764	0	Vervang alles
+64765	0	OK
+64766	0	Verwijderen (Del)
+64767	0	Afdrukken... (Ctrl+P)
+64768	0	Af&drukken
+64769	0	Annuleren
+64770	0	Alles &Markeren
+64771	0	Alles &Demarkeren
+64772	0	&Acties
+64773	0	&Eigenschappen
+64774	0	Help
+64775	0	Sluiten
+64776	0	Toevoegen
+64777	0	Wijzigen
+64778	0	Vorige
+64779	0	Volgende
+64780	0	Openen
+64781	0	Opslaan
+64782	0	Printer instellingen
+64783	0	Standaard
+64784	0	Klantnummer
+64785	0	Klantgegevens
+64786	0	Bedrijfsnaam
+64787	0	Voorletters
+64788	0	Tussenvoegsel
+64789	0	Achternaam
+64790	0	Adresgegevens
+64791	0	PC+Plaats
+64792	0	Straat+Nr
+64793	0	Land
+64794	0	Communicatie
+64795	0	Telefoon
+64796	0	Fax
+64797	0	E-mail
+64798	0	OK
+64799	0	Verwijderen
+64800	0	Tijd vanaf de gebruiker per telefoon bereikbaar is.
+64801	0	Bereikbaar tot
+64802	0	Tijd totdat de gebruiker per telefoon bereikbaar is.
+64803	0	&Fax
+64804	0	Het faxnummer van de gebruiker.
+64805	0	Bellen alvorens &naar dit nummer te faxen
+64806	0	Gebruiker moet eerst worden gebeld voordat een fax kan worden gestuurd.
+64807	0	&Ik beschik over een Internet-aansluiting
+64808	0	De gebruiker beschikt over een Internet-aansluiting
+64809	0	&Mailserver
+64810	0	Mailserver
+64811	0	Geen correct e-mailadres.
+64812	0	Er is geen mail-server ingesteld.
+64813	0	Bezig met afdrukken.
+64814	0	Er is een fout opgetreden bij het afdrukken.
+64815	0	Het veld %s moet ingevuld worden.
+64816	0	Het bedrijf van de gebruiker.
+64817	0	&Straat
+64818	0	De straat waar de gebruiker woont.
+64819	0	&Huisnummer
+64820	0	Het huisnummer in de straat waar de gebruiker woont.
+64821	0	Post&code
+64822	0	De postcode van de gebruiker.
+64823	0	&Plaats
+64824	0	De plaats waar de gebruiker woont.
+64825	0	&Land
+64826	0	Het land waar de gebruiker in woont.
+64827	0	&E-mail
+64828	0	Het e-mailadres van de gebruiker.
+64829	0	&Telefoon
+64830	0	Het telefoonnummer van de gebruiker.
+64831	0	&Bereikbaar van
+64832	0	Aantal technische onderdelen verzameld
+64833	0	Aangemaakt dd
+64834	0	Archief
+64835	0	Categorie
+64836	0	Probleemomschrijving
+64837	0	Stappenplan
+64838	0	Foutmelding
+64839	0	Gebruiker
+64840	0	Gebruiker(s)
+64841	0	Achter&naam
+64842	0	De achternaam van de gebruiker.
+64843	0	&Voorletters
+64844	0	De voorletters van de gebruiker.
+64845	0	T&ussenvoegsel(s)
+64846	0	Het tussenvoegsel van de gebruiker.
+64847	0	&Bedrijf
+64848	0	Kids
+64849	0	Games
+64850	0	Training
+64851	0	Product
+64852	0	Fax: (030) 635 03 57
+64853	0	CD
+64854	0	Disk
+64855	0	Taal
+64856	0	NL
+64857	0	EN
+64858	0	DU
+64859	0	Ontvangen dd
+64860	0	Medewerker
+64861	0	Klantnummer
+64862	0	Casenummer
+64863	0	Beantwoord
+64864	0	ReportText
+64865	0	De tekst van het helpdeskrapport.
+64866	0	Bijlage %s kon niet worden verwijderd.
+64867	0	Er is niet genoeg vrije schijfruimte om de bijlagen te kopieren.
+64868	0	Het Helpdeskrapport is niet gevonden.
+64869	0	Sluit de Probleemoplosser en maak een nieuw rapport aan.
+64870	0	Helpdeskrapport
+64871	0	Stuur of fax dit formulier naar:
+64872	0	Onderstaande ruimte niet beschrijven
+64873	0	deze is bestemd voor de Helpdesk
+64874	0	Helpdesk Davilex Software bv
+64875	0	Postbus 174
+64876	0	3990 DD Houten
+64877	0	Business
+64878	0	Personal
+64879	0	Hobby
+64880	0	Het log-bestand van het het programma
+64881	0	HelpdeskEmailAddress
+64882	0	Het Emailadres van de helpdesk
+64883	0	HelpdeskPostAddress
+64884	0	Het Postadres van de helpdesk
+64885	0	HelpdeskFaxNumber
+64886	0	Het Faxnummer van de helpdesk
+64887	0	HelpdeskZipCode
+64888	0	De adresgegevens van de helpdesk
+64889	0	HelpdeskOmschrijving
+64890	0	De helpdesk omschrijving
+64891	0	(Algemeen)
+64892	0	Helpdeskrapport
+64893	0	Helpdeskrapport(en)
+64894	0	Naam
+64895	0	De naam van het helpdeskrapport.
+64896	0	Het helpbestand van de applicatie
+64897	0	ReadmeFile
+64898	0	Het LeesMij-bestand van de applicatie
+64899	0	Build
+64900	0	Het buildnummer van de applicatie
+64901	0	 Uninstall
+64902	0	Het de-installatie programma van de applicatie
+64903	0	HelpdeskURL
+64904	0	De URL van de helpdeskpagina voor het service item
+64905	0	ShopURL
+64906	0	De URL van de Online Shop
+64907	0	Uitgiftedatum
+64908	0	De datum waarop deze versie uitgegeven is
+64909	0	InstallLog
+64910	0	Het log-bestand van de installatie
+64911	0	ProgramLog
+64912	0	Bereikbaar van %s tot en met %s uur
+64913	0	Technische Informatie
+64914	0	Relatie
+64915	0	Case
+64916	0	Aanmaakdatum
+64917	0	Produktversie
+64918	0	Probleem
+64919	0	Foutmelding
+64920	0	Handelingen
+64921	0	Bedoeling
+64922	0	Techinfos
+64923	0	ServiceItem
+64924	0	ServiceItem(s)
+64925	0	Naam
+64926	0	De naam van het item waarvoor service gegeven kan worden.
+64927	0	Helpfile
+64928	0	%s Processor:%s %s
+64929	0	%s Bios:%s %s
+64930	0	%s Monitor:%s %s
+64931	0	%s Video adapter:%s %s
+64932	0	%s Seriële/Parallele poorten:%s %s
+64933	0	%s Toetsenbord:%s %s
+64934	0	%s Muis:%s %s
+64935	0	%s Netwerk geinstalleerd:%s %s
+64936	0	%s Langzame Machine:%s %s
+64937	0	%s Standaard Internet browser: %s %s
+64938	0	%s Geïnstalleerde Modem(s): %s %s
+64939	0	%s %s %s
+64940	0	Log bestanden
+64941	0	Bestand is groter dan 200 Kb en zal niet worden opgenomen in het rapport.
+64942	0	Systeem bestanden
+64943	0	Bellen alvorens naar dit nummer te faxen
+64944	0	%s Huidige verticale verversing:%s %s
+64945	0	%s Video driver:%s %s
+64946	0	%s Driver versie:%s %s
+64947	0	%s Screen saver is actief:%s %s
+64948	0	%s Screen saver timeout:%s %d Minute(s)
+64949	0	%s Adapter naam:%s %s
+64950	0	%s Huidige video mode:%s %s
+64951	0	%s Ondersteunde modes:
+64952	0	Systeem
+64953	0	Niet aanwezig
+64954	0	%s Computer type:%s %s
+64955	0	%s Computer naam:%s %s
+64956	0	%s Gebruiker naam:%s %s
+64957	0	%s Geheugen:%s %s
+64958	0	%s Taal:%s %s
+64959	0	%s Windows versie:%s %s
+64960	0	%s Alias:%s %s
+64961	0	%s Type:%s %s
+64962	0	%s Kan afspelen:%s %s
+64963	0	%s Kan opnemen:%s %s
+64964	0	%s Kan medium uitwerpen:%s %s
+64965	0	%s Heeft audio:%s %s
+64966	0	%s Heeft video:%s %s
+64967	0	%s Expliciet openen en sluiten:%s %s
+64968	0	%s Heeft een bestand nodig:%s %s
+64969	0	%s Kan bestanden maken:%s %s
+64970	0	Beeldscherm
+64971	0	Windows mode %d, %d x %d, %d bits
+64972	0	%d x %d, %d bits
+64973	0	%s Monitor naam:%s %s
+64974	0	%s Maximale resolutie:%s %s
+64975	0	%s Video geheugen:%s %s
+64976	0	%s DirectX is niet geinstalleerd
+64977	0	VCR
+64978	0	Video Disc
+64979	0	Overlay
+64980	0	CD Audio
+64981	0	DAT
+64982	0	Scanner
+64983	0	Animatie
+64984	0	Digitale Video
+64985	0	Onbekend
+64986	0	Waveform Audio
+64987	0	Sequencer
+64988	0	Gebruiker
+64989	0	MCI apparaten
+64990	0	%s Aantal MCI apparaten:%s %d
+64991	0	%s Naam:%s %s
+64992	0	%s Gedeelde printer:%s %s
+64993	0	%s Print spooler prioriteit:%s %s
+64994	0	%s Driver versie:%s %s
+64995	0	%s Ondersteunde windows versie:%s %s
+64996	0	%s Printer mode:%s %s
+64997	0	%s Afdruk kwaliteit:%s %s
+64998	0	%s Papier formaat:%s %s
+64999	0	%s Pagina orientatie:%s %s
+65000	0	%s Duplex printen:%s %s
+65001	0	%s TrueType lettertype ondersteuning:%s %s
+65002	0	DirectX
+65003	0	%s : %s  %s  Date: %s  Size: %d bytes
+65004	0	%s : File not found
+65005	0	%s DirectX Versie(registry):%s %s
+65006	0	%s DirectX Componenten
+65007	0	%s DirectX Drivers
+65008	0	Druk TrueType lettertypen als afbeeldingen af
+65009	0	Apparaat kan TrueType lettertypen downloaden
+65010	0	Apparaat kan outline TrueType lettertypen downloaden
+65011	0	Apparaat kan TrueType lettertypen vervangen door eigen lettertypen
+65012	0	Liggend
+65013	0	Staand
+65014	0	%d x %d dpi Kleur
+65015	0	%d x %d dpi Monochroom
+65016	0	Printer
+65017	0	%s Aantal printers:%s %d
+65018	0	%s Printer naam:%s %s
+65019	0	%s Printer status:%s %s
+65020	0	%s Printer poort:%s %s
+65021	0	%s Print processor:%s %s
+65022	0	%s Data type:%s %s
+65023	0	%s Is standaard printer:%s %s
+65024	0	Geen papier
+65025	0	Papier probleem
+65026	0	Bezig met afdrukken
+65027	0	Bezig met verwerken
+65028	0	Weinig toner
+65029	0	Gebruiker onderbreking
+65030	0	Aan het wachten
+65031	0	Bezig met opwarmen
+65032	0	Gedefinieerd door gebruiker
+65033	0	Hoog
+65034	0	Medium
+65035	0	Laag
+65036	0	Draft
+65037	0	Simplex
+65038	0	Horizontaal
+65039	0	Verticaal
+65040	0	Gepauseerd
+65041	0	Wachtend op verwijdering
+65042	0	Gereed
+65043	0	Bezig
+65044	0	Deur open
+65045	0	Fout
+65046	0	Initialiseren
+65047	0	IO-aktief
+65048	0	Handmatige invoer
+65049	0	Geen toner
+65050	0	Niet beschikbaar
+65051	0	Off-line
+65052	0	Geen geheugen
+65053	0	Output bak is vol
+65054	0	PAGE_PUNT (te complex om af te drukken)
+65055	0	Vastgelopen papier
+65056	0	CD-ROM
+65057	0	RAM
+65058	0	Schijven
+65059	0	%s Schijfstation is niet toegankelijk/leesbaar.
+65060	0	%s Aantal stations:%s %d
+65061	0	%s Station-letter:%s %s
+65062	0	%s Station-type:%s %s
+65063	0	%s Bytes per sector:%s %d
+65064	0	%s Sectors per cluster:%s %d
+65065	0	%s Vrije schijfruimte:%s %s
+65066	0	%s Totale schijfruimte:%s %s
+65067	0	%s Volume naam:%s %s
+65068	0	%s Serie nummer:%s %s
+65069	0	%s Ondersteund lange namen:%s %s
+65070	0	%s Bestand systeem:%s %s
+65071	0	%s CD-Rom merk / driver:%s %s
+65072	0	%s Lijstscheidingsteken:%s %s
+65073	0	%s Valuta symbool:%s %s
+65074	0	%s Positie van valuta symbool:%s %s
+65075	0	%s Notatie van negatief valuta:%s %s
+65076	0	%s Valuta decimaal symbool:%s %s
+65077	0	%s Valuta aantal decimalen:%s %d
+65078	0	%s Valuta cijfergroeperingssymbool:%s %s
+65079	0	%s Valuta aantal cijfers in groep:%s %d
+65080	0	%s Notatie van tijd:%s %s
+65081	0	%s Tijd scheidingssymbool:%s %s
+65082	0	%s Datum korte notatie:%s %s
+65083	0	%s Datum scheidingssymbool:%s %s
+65084	0	%s Datum lange notatie:%s %s
+65085	0	Verwisselbaar/Diskette
+65086	0	Vast
+65087	0	Netwerk
+65088	0	%s OEM codepagina:%s %d
+65089	0	%s Opstart programma's:
+65090	0	%s Temp bestanden in %s:
+65091	0	%s %d tijdelijke bestanden met totale grootte: %d bytes.
+65092	0	Scandisk.log
+65093	0	Landinstellingen
+65094	0	Metric
+65095	0	U.S.
+65096	0	%s Decimaalsymbool:%s %s
+65097	0	%s Aantal decimalen:%s %d
+65098	0	%s Cijfergroeperingssymbool:%s %s
+65099	0	%s Aantal cijfers in groep:%s %d
+65100	0	%s Symbool negatief getal:%s %s
+65101	0	%s Notatie van negatief getal:%s %s
+65102	0	%s Voorloopnullen weergeven:%s %s
+65103	0	%s Maatstelsel:%s %s
+65104	0	Windows systeem
+65105	0	Normal boot
+65106	0	Fail-safe boot
+65107	0	Fail-safe with network boot
+65108	0	%s Windows versie:%s %s
+65109	0	%s Debug versie:%s %s
+65110	0	%s Security aanwezig:%s %s
+65111	0	%s Double-Byte compatibiliteit:%s %s
+65112	0	%s Midden-Oosten compatibiliteit:%s %s
+65113	0	%s Boot Type:%s %s
+65114	0	%s Windows map:%s %s
+65115	0	%s Systeem map:%s %s
+65116	0	%s Temp map:%s %s
+65117	0	%s Programma pad:%s %s
+65118	0	%s Land:%s %s
+65119	0	%s Ansi codepagina:%s %d
+65120	0	%s Kanalen:%s %d
+65121	0	%s Max sampling rate:%s %s
+65122	0	%s Max sampling bits:%s %s
+65123	0	%s Aantal wave out apparaten:%s %d
+65124	0	%s Aantal midi in apparaten:%s %d
+65125	0	%s Aantal midi out apparaten:%s %d
+65126	0	%s Apparaat type:%s %s
+65127	0	%s Channel mask:%s %s
+65128	0	%s Aantal stemmen:%s %d
+65129	0	%s Aantal noten:%s %d
+65130	0	%s Patch caching:%s %s
+65131	0	%s Balans:%s %s
+65132	0	%s Direct stream:%s %s
+65133	0	%s Volume controle:%s %s
+65134	0	%s Aantal mixer apparaten:%s %d
+65135	0	%s Aantal aux apparaten:%s %d
+65136	0	Geluidskaart
+65137	0	8-bit
+65138	0	16-bit
+65139	0	11.025 kHz
+65140	0	22.05 kHz
+65141	0	44.1 kHz
+65142	0	FM synthesizer
+65143	0	Microsoft MIDI mapper
+65144	0	MIDI hardware port
+65145	0	Square wave synthesizer
+65146	0	Synthesizer
+65147	0	Line-in
+65148	0	CD Audio
+65149	0	%s Aantal wave in apparaten:%s %d
+65150	0	%s Driver:%s %s
+65151	0	%s Versie:%s %s
+65152	0	Joystick
+65153	0	Not Connected
+65154	0	Connected
+65155	0	%s Aantal joysticks ondersteund:%s %d
+65156	0	%s Aantal joysticks aangesloten:%s %d
+65157	0	%s Joystick driver:%s %s
+65158	0	%s Joystick OEM driver:%s %s
+65159	0	%s Aantal knoppen:%s %d
+65160	0	%s Heeft Z-Coordinaat:%s %s
+65161	0	%s Heeft Rudder:%s %s
+65162	0	%s Heeft U-Coordinaat:%s %s
+65163	0	%s Heeft V-Coordinaat:%s %s
+65164	0	%s Heeft Point-of-view:%s %s
+65165	0	%s Discrete Values Point-of-view:%s %s
+65166	0	%s Continuous degree Bearings:%s %s
+65167	0	%s Huidige status:%s %s
+65168	0	%s  Size: %d bytes
+65169	0	CollectInfo is nog niet aangeroepen.
+65170	0	%s kon niet worden geladen!
+65171	0	Het adres van %s kon niet worden gevonden!
+65172	0	Windows geheugen
+65173	0	%s Geheugen in gebruik:%s %d%%
+65174	0	%s Totale fysieke geheugen:%s %f %s
+65175	0	%s Beschikbaar fysiek geheugen:%s %f %s
+65176	0	%s Totale wissel-bestand:%s %f %s
+65177	0	%s Beschikbare wissel-bestand:%s %f %s
+65178	0	%s Wissel-bestand in gebruik:%s %d%%
+65179	0	%s Totale virtueel geheugen:%s %f %s
+65180	0	%s Beschikbaar virtueel geheugen:%s %f %s
+65181	0	%s Vrije systeem resources:%s %s
+65182	0	%s Vrije GDI resources:%s %s
+65183	0	%s Vrije gebruiker resources:%s %s
+65184	0	RichEdit line insertion error
+65185	0	Failed to Load Stream
+65186	0	Failed to Save Stream
+65187	0	%d is an invalid PageIndex value.  PageIndex must be between 0 and %d
+65188	0	Niet gevonden
+65189	0	Ja
+65190	0	Nee
+65191	0	Onbekend
+65192	0	 Mhz.
+65193	0	System\CurrentControlSet\Services\Class\Modem
+65194	0	Model
+65195	0	AttachedTo
+65196	0	Windows NT
+65197	0	Bytes
+65198	0	Kb
+65199	0	Mb
+65200	0	Het veld %s kan alleen tekst bevatten
+65201	0	%d is geen geldig getal.\r\nDe waarde van het veld %s moet groter/gelijk zijn aan %d.
+65202	0	%d is geen geldig getal.\r\nDe waarde van het veld %s moet kleiner/gelijk zijn aan %d.
+65203	0	%s is geen geldig getal.\r\nHet veld %s kan alleen een geheel getal bevatten.
+65204	0	%s is geen geldige datum.\r\nDe waarde van het veld '%s' moet groter/gelijk zijn aan %s.
+65205	0	%s is geen geldige datum.\r\nDe waarde van het veld '%s' moet kleiner/gelijk zijn aan %s.
+65206	0	%s is geen geldige datum.\r\nHet veld '%s' kan alleen datums bevatten.
+65207	0	%s is geen geldige logische waarde.\r\nHet veld %s kan alleen een logische waarde bevatten
+65208	0	Failed to clear tab control
+65209	0	Failed to delete tab at index %d
+65210	0	Failed to retrieve tab at index %d
+65211	0	Failed to get object at index %d
+65212	0	Failed to set tab "%s" at index %d
+65213	0	Failed to set object at index %d
+65214	0	MultiLine must be True when TabPosition is tpLeft or tpRight
+65215	0	Invalid owner
+65216	0	0009
+65217	0	BDE error $%.4x
+65218	0	Missing DataSetField property
+65219	0	Not in cached update mode
+65220	0	Cannot access field '%s' in a filter
+65221	0	Untitled Application
+65222	0	No provider available
+65223	0	Het veld '%s' mag uit maximaal %d tekens bestaan.\r\nVoer een kortere tekst in.
+65224	0	Het veld '%s' kan alleen tekst bevatten.
+65225	0	PropRef not found
+65226	0	Sortorder-orderby fields van "%s" mogen geen volatile props bevatten \r\ntenzij deze sortorder de flag SO_NO_INDEX heeft.
+65227	0	The SortPropRefList and the SelectPropRefList of sortorder "%s" must contain PK-appProp.
+65228	0	het veld %s moet een waarde krijgen
+65229	0	Onherkenbare exceptie
+65230	0	Het veld '%s' is leeg.\r\nGeef het veld '%s' een waarde.
+65231	0	Kan OnChangeHandler van '%s' niet verwijderen
+65232	0	Model '%s' niet gevonden
+65233	0	Cannot enable AutoSessionName property with more than one session on a form or data-module
+65234	0	Cannot add a session to the form or data-module while session '%s' has AutoSessionName enabled
+65235	0	Cannot modify SessionName while AutoSessionName is enabled
+65236	0	Duplicate database name '%s'
+65237	0	Duplicate session name '%s'
+65238	0	Invalid session name %s
+65239	0	Database name missing
+65240	0	Session name missing
+65241	0	Cannot perform this operation on an open database
+65242	0	Database handle owned by a different session
+65243	0	Cannot perform this operation on an active session
+65244	0	Error creating cursor handle
+65245	0	ReferenceTableName not specified for field '%s'
+65246	0	Cannot connect to database '%s'
+65247	0	An error occurred while attempting to initialize the Borland Database Engine (error $%.4x)
+65248	0	Record not found
+65249	0	 Parameter kan niet nil zijn
+65250	0	 Interne fout
+65251	0	 Niet ge-initialiseerd
+65252	0	 Niet afgehandeld case-part
+65253	0	 self is nil
+65254	0	Not enough memory to create message box.
+65255	0	Niet genoeg geheugen om melding te tonen.
+65256	0	het veld %s moet een waarde krijgen
+65257	0	Fatal error
+65258	0	Event handler was not found
+65259	0	OLE error %.8x
+65260	0	Method '%s' not supported by automation object
+65261	0	Variant does not reference an automation object
+65262	0	Kon OnChangedHandler voor %s.%s niet verwijderen
+65263	0	Kon OnChangedHandler voor %s niet verwijderen
+65264	0	Expression expected but %s found
+65265	0	Field '%s' cannot be used in a filter expression
+65266	0	NULL only allowed with '=' and '<>'
+65267	0	Constant out of range
+65268	0	Incorrectly formed filter expression
+65269	0	nothing
+65270	0	Type mismatch in expression
+65271	0	Operation cannot mix aggregate value with record-varying value
+65272	0	Arithmetic in filter expressions not supported
+65273	0	Expression is not an aggregate expression
+65274	0	Constant is not correct type %s
+65275	0	Aggregate expressions not allowed in filters
+65276	0	IN predicate list may not be empty
+65277	0	Invalid use of keyword
+65278	0	False
+65279	0	True
+65280	0	Field '%s' cannot be a calculated or lookup field
+65281	0	Field '%s' cannot be modified
+65282	0	Field '%s' is not indexed and cannot be modified
+65283	0	Circular datalinks are not allowed
+65284	0	Lookup information for field '%s' is incomplete
+65285	0	Cannot perform this operation on an open dataset
+65286	0	Dataset not in edit or insert mode
+65287	0	Cannot perform this operation on a closed dataset
+65288	0	Nested dataset must inherit from %s
+65289	0	Filter expression incorrectly terminated
+65290	0	Unterminated field name
+65291	0	Unterminated string constant
+65292	0	Invalid filter expression character: '%s'
+65293	0	'(' expected but %s found
+65294	0	')' expected but %s found
+65295	0	')' or ',' expected but %s found
+65296	0	Field name missing
+65297	0	Duplicate field name '%s'
+65298	0	Field '%s' not found
+65299	0	Cannot access field '%s' as type %s
+65300	0	Invalid value for field '%s'
+65301	0	%g is not a valid value for field '%s'. The allowed range is %g to %g
+65302	0	'%s' is not a valid integer value for field '%s'
+65303	0	'%s' is not a valid boolean value for field '%s'
+65304	0	'%s' is not a valid floating point value for field '%s'
+65305	0	Type mismatch for field '%s', expecting: %s actual: %s
+65306	0	Size mismatch for field '%s', expecting: %d actual: %d
+65307	0	Invalid variant type or size for field '%s'
+65308	0	Value of field '%s' is out of range
+65309	0	(Overflow)
+65310	0	Field '%s' must have a value
+65311	0	Field '%s' has no dataset
+65312	0	There is no default printer currently selected
+65313	0	Unable to write to %s
+65314	0	Bits index out of range
+65315	0	Invalid data type for '%s'
+65316	0	Failed to create key %s
+65317	0	Failed to set data for '%s'
+65318	0	Failed to get data for '%s'
+65319	0	Menu '%s' is already being used by another form
+65320	0	Docked control must have a name
+65321	0	Error removing control from dock tree
+65322	0	 - Dock zone not found
+65323	0	 - Dock zone has no control
+65324	0	U heeft geen juiste tijd ingevoerd.
+65325	0	Invalid field size
+65326	0	Invalid FieldKind
+65327	0	Field '%s' is of an unknown type
+65328	0	Up
+65329	0	Right
+65330	0	Down
+65331	0	Ins
+65332	0	Del
+65333	0	Shift+
+65334	0	Ctrl+
+65335	0	Alt+
+65336	0	Value must be between %d and %d
+65337	0	Unable to insert a line
+65338	0	Unable to create directory
+65339	0	Invalid clipboard format
+65340	0	Clipboard does not support Icons
+65341	0	Cannot open clipboard
+65342	0	Text exceeds memo capacity
+65343	0	Operation not supported on selected printer
+65344	0	&Abort
+65345	0	&Retry
+65346	0	&Ignore
+65347	0	&All
+65348	0	N&o to All
+65349	0	Yes to &All
+65350	0	BkSp
+65351	0	Tab
+65352	0	Esc
+65353	0	Enter
+65354	0	Space
+65355	0	PgUp
+65356	0	PgDn
+65357	0	End
+65358	0	Home
+65359	0	Left
+65360	0	Metafiles
+65361	0	Enhanced Metafiles
+65362	0	Icons
+65363	0	Bitmaps
+65364	0	Invalid property value
+65365	0	Invalid input value
+65366	0	Invalid input value.  Use escape key to abandon changes
+65367	0	Warning
+65368	0	Error
+65369	0	Information
+65370	0	Confirm
+65371	0	&Yes
+65372	0	&No
+65373	0	OK
+65374	0	Cancel
+65375	0	&Help
+65376	0	%s on %s
+65377	0	GroupIndex cannot be less than a previous menu item's GroupIndex
+65378	0	Cannot create form. No MDI forms are currently active
+65379	0	Can only modify an image if it contains a bitmap
+65380	0	A control cannot have itself as its parent
+65381	0	OK
+65382	0	Cancel
+65383	0	&Yes
+65384	0	&No
+65385	0	&Help
+65386	0	&Close
+65387	0	&Ignore
+65388	0	&Retry
+65389	0	Abort
+65390	0	&All
+65391	0	Cannot drag a form
+65392	0	Failed to read ImageList data from stream
+65393	0	Error creating window device context
+65394	0	Error creating window class
+65395	0	Cannot focus a disabled or invisible window
+65396	0	Control '%s' has no parent window
+65397	0	Cannot hide an MDI Child Form
+65398	0	Cannot change Visible in OnShow or OnHide
+65399	0	Cannot make a visible window modal
+65400	0	%s property out of range
+65401	0	Menu index out of range
+65402	0	Menu inserted twice
+65403	0	Sub-menu is not in menu
+65404	0	Not enough timers available
+65405	0	Printer is not currently printing
+65406	0	Printing in progress
+65407	0	Printer selected is not valid
+65408	0	Property does not exist
+65409	0	Property is read-only
+65410	0	Error reading %s%s%s: %s
+65411	0	Ancestor for '%s' not found
+65412	0	Bitmap image is not valid
+65413	0	Icon image is not valid
+65414	0	Metafile is not valid
+65415	0	Cannot change the size of an icon
+65416	0	Invalid operation on TOleGraphic
+65417	0	Unsupported clipboard format
+65418	0	Out of system resources
+65419	0	Canvas does not allow drawing
+65420	0	Invalid image size
+65421	0	Invalid ImageList
+65422	0	Unable to Replace Image
+65423	0	Invalid ImageList Index
+65424	0	Can't write to a read-only resource stream
+65425	0	Class %s not found
+65426	0	Invalid stream format
+65427	0	Resource %s not found
+65428	0	List index out of bounds (%d)
+65429	0	List capacity out of bounds (%d)
+65430	0	List count out of bounds (%d)
+65431	0	Operation not allowed on sorted string list
+65432	0	String list does not allow duplicates
+65433	0	Tab position incompatible with current tab style
+65434	0	Tab style incompatible with current tab position
+65435	0	A component named %s already exists
+65436	0	''%s'' is not a valid component name
+65437	0	A class named %s already exists
+65438	0	Invalid property value
+65439	0	Invalid property path
+65440	0	Thu
+65441	0	Fri
+65442	0	Sat
+65443	0	Sunday
+65444	0	Monday
+65445	0	Tuesday
+65446	0	Wednesday
+65447	0	Thursday
+65448	0	Friday
+65449	0	Saturday
+65450	0	Cannot assign a %s to a %s
+65451	0	Cannot create file %s
+65452	0	Cannot open file %s
+65453	0	Stream read error
+65454	0	Stream write error
+65455	0	Out of memory while expanding memory stream
+65456	0	January
+65457	0	February
+65458	0	March
+65459	0	April
+65460	0	May
+65461	0	June
+65462	0	July
+65463	0	August
+65464	0	September
+65465	0	October
+65466	0	November
+65467	0	December
+65468	0	Sun
+65469	0	Mon
+65470	0	Tue
+65471	0	Wed
+65472	0	Access violation at address %p in module '%s'. %s of address %p
+65473	0	Win32 Error.  Code: %d.\n%s
+65474	0	A Win32 API function failed
+65475	0	Application is not licensed to use this feature
+65476	0	Jan
+65477	0	Feb
+65478	0	Mar
+65479	0	Apr
+65480	0	May
+65481	0	Jun
+65482	0	Jul
+65483	0	Aug
+65484	0	Sep
+65485	0	Oct
+65486	0	Nov
+65487	0	Dec
+65488	0	Format '%s' invalid or incompatible with argument
+65489	0	No argument for format '%s'
+65490	0	Invalid variant type conversion
+65491	0	Invalid variant operation
+65492	0	Variant method calls not supported
+65493	0	Read
+65494	0	Write
+65495	0	Format string too long
+65496	0	Error creating variant array
+65497	0	Variant is not an array
+65498	0	Variant array index out of bounds
+65499	0	External exception %x
+65500	0	Assertion failed
+65501	0	Interface not supported
+65502	0	%s (%s, line %d)
+65503	0	Abstract Error
+65504	0	Division by zero
+65505	0	Range check error
+65506	0	Integer overflow
+65507	0	Invalid floating point operation
+65508	0	Floating point division by zero
+65509	0	Floating point overflow
+65510	0	Floating point underflow
+65511	0	Invalid pointer operation
+65512	0	Invalid class typecast
+65513	0	Access violation at address %p. %s of address %p
+65514	0	Stack overflow
+65515	0	Control-C hit
+65516	0	Privileged instruction
+65517	0	Operation aborted
+65518	0	Exception %s in module %s at %p.\n%s%s
+65519	0	Application Error
+65520	0	'%s' is not a valid integer value
+65521	0	'%s' is not a valid floating point value
+65522	0	'%s' is not a valid date
+65523	0	'%s' is not a valid time
+65524	0	'%s' is not a valid date and time
+65525	0	Invalid argument to time encode
+65526	0	Invalid argument to date encode
+65527	0	Out of memory
+65528	0	I/O error %d
+65529	0	File not found
+65530	0	Invalid filename
+65531	0	Too many open files
+65532	0	File access denied
+65533	0	Read beyond end of file
+65534	0	Disk full
+65535	0	Invalid numeric input

@@ -1,0 +1,3 @@
+## Scope decision
+
+The owner's decision of 2026-12-01: every Davilex module is decompiled — the game (`spel.dat`, `Menu.exe`, `ARaser3.exe`, `Rsc.dll`, `SetDebug.exe`, `bonus.dso`), the installers and their Wise runtime, both updaters and `Trkuinst.exe`, and the Davilex support tools (`autorun.exe`, `SERVICE.EXE`, `SERVICE.CPL`). Third-party code is out of scope: the driver and runtime packages in the disc's `Helpdesk/` folder, DirectX, DirectX Media, Microsoft Agent, the NetManage controls and the Microsoft redistributables inside `setup.EXE`. Those are extracted and hashed, and each module is listed in `inventory/modules.csv` with `analysis_scope=inventory-only`, but not decompiled.

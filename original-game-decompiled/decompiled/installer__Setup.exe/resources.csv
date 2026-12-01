@@ -1,0 +1,3 @@
+type,name,lang,size,file,note
+NE,Setup.exe_14_108.ico,,32,resources/Setup.exe_14_108.ico,wrestool --raw
+NE,Setup.exe_3_1,,752,resources/Setup.exe_3_1,wrestool --raw

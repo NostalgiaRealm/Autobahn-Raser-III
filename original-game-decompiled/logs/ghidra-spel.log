@@ -1,0 +1,3 @@
+23:14:32 batch start: 1 modules, ceiling 16.0 GB, at most 1 jobs
+23:25:58 game__spel.dat                                                  687s ok 17656 functions, 2 assembly-only
+23:25:59 batch finished: 1 modules, 0 failed []

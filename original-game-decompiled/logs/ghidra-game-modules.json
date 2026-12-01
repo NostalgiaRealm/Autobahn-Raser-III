@@ -1,0 +1,87 @@
+[
+ {
+  "sha256": "411610a498d839cc75ea8fdf54ae2e5ab8872a67730c08fa30111b4cdb8d7fb9",
+  "size": 36864,
+  "format": "PE32",
+  "arch": "x86/EXE",
+  "magic": "PE32 executable for MS Windows 4.00 (GUI), Intel i386, 4 sections",
+  "locations": [
+   "original/install/ARaser3.exe",
+   "original/disc/Data/ARaser3.exe"
+  ],
+  "id": "game__ARaser3.exe",
+  "group": "game",
+  "analysis_scope": "decompile",
+  "toolchain": "ghidra",
+  "primary_location": "original/install/ARaser3.exe",
+  "is_delphi": false
+ },
+ {
+  "sha256": "e8cf4f97ab1c1e96f972f7c3d8733cfd3e0cb2ec406c64a8ead9cf650fd1d6c4",
+  "size": 1159680,
+  "format": "PE32",
+  "arch": "x86/EXE",
+  "magic": "PE32 executable for MS Windows 4.00 (GUI), Intel i386, 8 sections",
+  "locations": [
+   "original/install/menu.exe",
+   "original/disc/Data/MenuData/Menu.exe"
+  ],
+  "id": "game__menu.exe",
+  "group": "game",
+  "analysis_scope": "decompile",
+  "toolchain": "ghidra",
+  "primary_location": "original/install/menu.exe",
+  "is_delphi": true
+ },
+ {
+  "sha256": "9dd77374ae5b636734260e993830f9d4ea10f21728a5d1debe0c10de87f3cda4",
+  "size": 217134,
+  "format": "PE32",
+  "arch": "x86/DLL",
+  "magic": "PE32 executable for MS Windows 4.00 (DLL), Intel i386, 5 sections",
+  "locations": [
+   "original/install/rsc.dll",
+   "original/disc/Data/MenuData/Rsc.dll"
+  ],
+  "id": "game__rsc.dll",
+  "group": "game",
+  "analysis_scope": "decompile",
+  "toolchain": "ghidra",
+  "primary_location": "original/install/rsc.dll",
+  "is_delphi": false
+ },
+ {
+  "sha256": "0e467b035138b3b741830fdbd93e92ba2dcc1b89157b572cd8d582739a877192",
+  "size": 326144,
+  "format": "PE32",
+  "arch": "x86/EXE",
+  "magic": "PE32 executable for MS Windows 4.00 (GUI), Intel i386, 8 sections",
+  "locations": [
+   "original/install/setdebug.exe",
+   "original/disc/Data/MenuData/SetDebug.exe"
+  ],
+  "id": "game__setdebug.exe",
+  "group": "game",
+  "analysis_scope": "decompile",
+  "toolchain": "ghidra",
+  "primary_location": "original/install/setdebug.exe",
+  "is_delphi": true
+ },
+ {
+  "sha256": "b44ca812adbf73213bf6e022af4a5e3fc938377ea6a8e8b736ffe2ede6dc9915",
+  "size": 2248756,
+  "format": "PE32",
+  "arch": "x86/EXE",
+  "magic": "PE32 executable for MS Windows 4.00 (GUI), Intel i386, 3 sections",
+  "locations": [
+   "original/install/spel.dat",
+   "original/disc/Data/spel.dat"
+  ],
+  "id": "game__spel.dat",
+  "group": "game",
+  "analysis_scope": "decompile",
+  "toolchain": "ghidra",
+  "primary_location": "original/install/spel.dat",
+  "is_delphi": false
+ }
+]

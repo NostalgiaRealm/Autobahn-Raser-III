@@ -1,0 +1,166 @@
+
+/* ==== FUN_0056c6d0 @ 0056c6d0 ==== 
+ * signature: undefined __stdcall FUN_0056c6d0(void)
+ * body: 0056c6d0-0056cb02
+ */
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_0056c6d0(void)
+
+{
+  undefined *puVar1;
+  
+  (&DAT_007a7b90)[DAT_007a82b8] = 0x3f;
+  _DAT_007a7d58 = s_renamed_vertex_statistics_0061a518;
+  _DAT_007a7fe2 = 0xffff;
+  DAT_007a8127 = 0;
+  puVar1 = &DAT_007a7b91 + DAT_007a82b8;
+  DAT_007a82b8 = DAT_007a82b8 + 1;
+  *puVar1 = 0x9c;
+  _DAT_007a7ecc = s_renamed_vertices_shared_by_two_f_0061a4f0;
+  _DAT_007a809c = 0xffff;
+  DAT_007a8184 = 1;
+  puVar1 = &DAT_007a7b91 + DAT_007a82b8;
+  DAT_007a82b8 = DAT_007a82b8 + 1;
+  *puVar1 = 0x9b;
+  _DAT_007a7ec8 = s_renamed_vertices_in_a_pinched_fa_0061a4cc;
+  _DAT_007a809a = 0xffff;
+  DAT_007a8183 = 1;
+  puVar1 = &DAT_007a7b91 + DAT_007a82b8;
+  DAT_007a82b8 = DAT_007a82b8 + 1;
+  *puVar1 = 0x9a;
+  _DAT_007a7ec4 = s_renamed_vertices_shared_by_multi_0061a4a0;
+  _DAT_007a8098 = 0xffff;
+  DAT_007a8182 = 1;
+  puVar1 = &DAT_007a7b91 + DAT_007a82b8;
+  DAT_007a82b8 = DAT_007a82b8 + 1;
+  *puVar1 = 0x4b;
+  _DAT_007a7d88 = s_rename_failures_due_to_duplicate_0061a474;
+  _DAT_007a7ffa = 0xffff;
+  DAT_007a8133 = 1;
+  puVar1 = &DAT_007a7b91 + DAT_007a82b8;
+  DAT_007a82b8 = DAT_007a82b8 + 1;
+  *puVar1 = 0x49;
+  _DAT_007a7d80 = s_duplicate_ridges_detected_0061a458;
+  _DAT_007a7ff6 = 0xffff;
+  DAT_007a8131 = 1;
+  puVar1 = &DAT_007a7b91 + DAT_007a82b8;
+  DAT_007a82b8 = DAT_007a82b8 + 1;
+  *puVar1 = 0x2c;
+  _DAT_007a7d0c = s_deleted_ridges_due_to_renamed_ve_0061a430;
+  _DAT_007a7fbc = 0xffff;
+  DAT_007a8114 = 1;
+  puVar1 = &DAT_007a7b91 + DAT_007a82b8;
+  DAT_007a82b8 = DAT_007a82b8 + 1;
+  *puVar1 = 0x44;
+  _DAT_007a7d6c = s_dropped_neighbors_due_to_renamed_0061a404;
+  _DAT_007a7fec = 0xffff;
+  DAT_007a812c = 1;
+  puVar1 = &DAT_007a7b91 + DAT_007a82b8;
+  DAT_007a82b8 = DAT_007a82b8 + 1;
+  *puVar1 = 0x43;
+  _DAT_007a7d68 = s_degenerate_facets_due_to_dropped_0061a3d8;
+  _DAT_007a7fea = 0xffff;
+  DAT_007a812b = 1;
+  puVar1 = &DAT_007a7b91 + DAT_007a82b8;
+  DAT_007a82b8 = DAT_007a82b8 + 1;
+  *puVar1 = 0x2b;
+  _DAT_007a7d08 = s_facets_deleted_because_of_no_nei_0061a3ac;
+  _DAT_007a7fba = 0xffff;
+  DAT_007a8113 = 1;
+  puVar1 = &DAT_007a7b91 + DAT_007a82b8;
+  DAT_007a82b8 = DAT_007a82b8 + 1;
+  *puVar1 = 0x98;
+  _DAT_007a7ebc = s_vertices_removed_from_facets_due_0061a37c;
+  _DAT_007a8094 = 0xffff;
+  DAT_007a8180 = 1;
+  puVar1 = &DAT_007a7b91 + DAT_007a82b8;
+  DAT_007a82b8 = DAT_007a82b8 + 1;
+  *puVar1 = 0x99;
+  _DAT_007a7ec0 = s_deleted_0061a370;
+  _DAT_007a8096 = 0xffff;
+  DAT_007a8181 = 1;
+  puVar1 = &DAT_007a7b91 + DAT_007a82b8;
+  DAT_007a82b8 = DAT_007a82b8 + 1;
+  *puVar1 = 0x5a;
+  _DAT_007a7dc4 = s_vertex_intersections_for_locatin_0061a338;
+  _DAT_007a8018 = 0xffff;
+  DAT_007a8142 = 1;
+  puVar1 = &DAT_007a7b91 + DAT_007a82b8;
+  DAT_007a82b8 = DAT_007a82b8 + 1;
+  *puVar1 = 0x58;
+  _DAT_007a7dbc = s_intersections_failed_to_find_a_r_0061a308;
+  _DAT_007a8014 = 0xffff;
+  DAT_007a8140 = 1;
+  puVar1 = &DAT_007a7b91 + DAT_007a82b8;
+  DAT_007a82b8 = DAT_007a82b8 + 1;
+  *puVar1 = 0x57;
+  _DAT_007a7db8 = s_intersections_found_redundant_ve_0061a2e0;
+  _DAT_007a8012 = 0xffff;
+  DAT_007a813f = 1;
+  puVar1 = &DAT_007a7b91 + DAT_007a82b8;
+  DAT_007a82b8 = DAT_007a82b8 + 1;
+  *puVar1 = 0x5b;
+  _DAT_007a7dc8 = s_ave__number_found_per_vertex_0061a2c0;
+  _DAT_007a801a = 0x57;
+  DAT_007a8143 = 2;
+  puVar1 = &DAT_007a7b91 + DAT_007a82b8;
+  DAT_007a82b8 = DAT_007a82b8 + 1;
+  *puVar1 = 0x59;
+  _DAT_007a7dc0 = s_max__found_for_a_vertex_0061a2a4;
+  _DAT_007a8016 = 0xffff;
+  DAT_007a8141 = 3;
+  puVar1 = &DAT_007a7b91 + DAT_007a82b8;
+  DAT_007a82b8 = DAT_007a82b8 + 1;
+  *puVar1 = 0xb8;
+  _DAT_007a7f3c = 0;
+  _DAT_007a80d4 = 0xffff;
+  DAT_007a81a0 = 1;
+  puVar1 = &DAT_007a7b91 + DAT_007a82b8;
+  DAT_007a82b8 = DAT_007a82b8 + 1;
+  *puVar1 = 0xb9;
+  _DAT_007a7f40 = s_ave__number_of_ridges_per_tested_0061a278;
+  _DAT_007a80d6 = 0xb8;
+  DAT_007a81a1 = 2;
+  puVar1 = &DAT_007a7b91 + DAT_007a82b8;
+  DAT_007a82b8 = DAT_007a82b8 + 1;
+  *puVar1 = 0xba;
+  _DAT_007a7f44 = s_max__number_of_ridges_per_tested_0061a24c;
+  _DAT_007a80d8 = 0xffff;
+  DAT_007a81a2 = 3;
+  puVar1 = &DAT_007a7b91 + DAT_007a82b8;
+  DAT_007a82b8 = DAT_007a82b8 + 1;
+  *puVar1 = 0x41;
+  _DAT_007a7d60 = s_memory_usage_statistics__in_byte_0061a228;
+  _DAT_007a7fe6 = 0xffff;
+  DAT_007a8129 = 0;
+  puVar1 = &DAT_007a7b91 + DAT_007a82b8;
+  DAT_007a82b8 = DAT_007a82b8 + 1;
+  *puVar1 = 99;
+  _DAT_007a7de8 = s_for_facets_and_their_normals__ne_0061a1f0;
+  _DAT_007a802a = 0xffff;
+  DAT_007a814b = 2;
+  puVar1 = &DAT_007a7b91 + DAT_007a82b8;
+  DAT_007a82b8 = DAT_007a82b8 + 1;
+  *puVar1 = 0x66;
+  _DAT_007a7df4 = s_for_vertices_and_their_neighbor_s_0061a1c8;
+  _DAT_007a8030 = 0xffff;
+  DAT_007a814e = 2;
+  puVar1 = &DAT_007a7b91 + DAT_007a82b8;
+  DAT_007a82b8 = DAT_007a82b8 + 1;
+  *puVar1 = 100;
+  _DAT_007a7dec = s_for_input_points_and_outside_and_0061a198;
+  _DAT_007a802c = 0xffff;
+  DAT_007a814c = 2;
+  puVar1 = &DAT_007a7b91 + DAT_007a82b8;
+  DAT_007a82b8 = DAT_007a82b8 + 1;
+  *puVar1 = 0x65;
+  _DAT_007a7df0 = s_for_ridges_and_their_vertex_sets_0061a174;
+  _DAT_007a802e = 0xffff;
+  DAT_007a82b8 = DAT_007a82b8 + 1;
+  DAT_007a814d = 2;
+  return;
+}
+
+

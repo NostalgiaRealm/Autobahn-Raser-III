@@ -1,0 +1,23 @@
+{
+ "program": "SERVICE.EXE",
+ "language": "x86:LE:32:default",
+ "compiler_spec": "borlanddelphi",
+ "image_base": "00400000",
+ "ghidra_version": "12.1.4",
+ "functions": 11862,
+ "decompiled": 11859,
+ "assembly_only": 3,
+ "retried": 3,
+ "decompiled_with_fallback_style": 0,
+ "strings": 4306,
+ "instructions": 265417,
+ "executable_bytes": 1070592,
+ "executable_bytes_without_instructions": 302455,
+ "gap_padding_bytes": 1603,
+ "gap_defined_data_bytes": 2634,
+ "gap_ambiguous_bytes": 192912,
+ "instruction_bytes_outside_functions": 1,
+ "unreachable_after_noreturn_regions": 1,
+ "unreachable_after_noreturn_bytes": 1,
+ "error_bookmarks": 39
+}

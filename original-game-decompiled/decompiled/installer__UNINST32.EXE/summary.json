@@ -1,0 +1,23 @@
+{
+ "program": "UNINST32.EXE",
+ "language": "x86:LE:32:default",
+ "compiler_spec": "windows",
+ "image_base": "00400000",
+ "ghidra_version": "12.1.4",
+ "functions": 198,
+ "decompiled": 198,
+ "assembly_only": 0,
+ "retried": 0,
+ "decompiled_with_fallback_style": 0,
+ "strings": 477,
+ "instructions": 18389,
+ "executable_bytes": 59904,
+ "executable_bytes_without_instructions": 714,
+ "gap_padding_bytes": 296,
+ "gap_defined_data_bytes": 356,
+ "gap_ambiguous_bytes": 14,
+ "instruction_bytes_outside_functions": 4,
+ "unreachable_after_noreturn_regions": 2,
+ "unreachable_after_noreturn_bytes": 4,
+ "error_bookmarks": 8
+}

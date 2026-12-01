@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#000000">
+<title>Autobahn Raser III</title>
+<link rel="icon" href="favicon.ico" sizes="32x32" type="image/x-icon">
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<canvas id="game"></canvas>
+<canvas id="menu"></canvas>
+<div id="overlay"></div>
+<div id="touch-controls" hidden aria-label="Touch-Steuerung">
+  <div id="touch-wheel" role="group" aria-label="Lenkrad: links und rechts lenken, oben Gas geben, unten bremsen und rückwärts fahren" aria-describedby="touch-wheel-help" tabindex="0">
+    <img src="assets/touch/steering-wheel.svg" alt="" draggable="false">
+    <span class="touch-wheel-forward" aria-hidden="true">▲ Gas</span>
+    <span class="touch-wheel-reverse" aria-hidden="true">Rückwärts ▼</span>
+  </div>
+  <span id="touch-wheel-help" class="visually-hidden">Halten Sie das Lenkrad fest. Bewegen Sie den Finger nach links oder rechts, um zu lenken, nach oben, um Gas zu geben, und nach unten, um zu bremsen und rückwärts zu fahren.</span>
+  <div class="touch-actions">
+    <button id="touch-taunt" data-vk="84" data-dik="20" aria-label="Rufen">Rufen</button>
+    <button id="touch-horn" data-button="1" aria-label="Hupe">Hupe</button>
+    <button id="touch-turbo" data-button="0" aria-label="Turbo">Turbo</button>
+    <button id="touch-handbrake" data-button="3" aria-label="Handbremse"><img src="assets/touch/brake-pedal.svg" alt="" draggable="false"><span>Handbremse</span></button>
+  </div>
+  <div class="touch-top">
+    <button id="touch-lookback" data-vk="51" data-dik="4" aria-label="Zurückschauen, solange Sie gedrückt halten">Zurückschauen</button>
+  </div>
+</div>
+<div id="dialog-keys" hidden>
+  <button id="dlg-yes" data-vk="74">Ja</button>
+  <button id="dlg-no" data-vk="78">Nein</button>
+  <button id="dlg-go" data-vk="1">Weiter</button>
+  <button id="dlg-results" data-vk="32">Weiter</button>
+</div>
+<div id="loading" hidden><div id="loading-stage"><img id="loading-art" alt=""><img id="loading-bar" alt=""></div></div>
+<button id="race-settings" hidden aria-label="Einstellungen">⚙</button>
+<button id="race-stop" hidden data-vk="27" aria-label="Rennen beenden">Stop</button>
+<div id="settings-panel" hidden></div>
+<div id="fps" hidden></div>
+<div id="status"></div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

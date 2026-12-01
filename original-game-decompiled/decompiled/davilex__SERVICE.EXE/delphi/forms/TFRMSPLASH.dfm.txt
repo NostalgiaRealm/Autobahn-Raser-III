@@ -1,0 +1,30 @@
+object frmSplash: TfrmSplash
+  Left = 315
+  Top = 224
+  BorderIcons = []
+  BorderStyle = bsNone
+  Caption = 'frmSplash'
+  ClientHeight = 330
+  ClientWidth = 435
+  Font.Charset = DEFAULT_CHARSET
+  Font.Color = clWindowText
+  Font.Height = -14
+  Font.Name = 'MS Sans Serif'
+  Font.Style = []
+  FormStyle = fsStayOnTop
+  Position = poScreenCenter
+  Scaled = False
+  PixelsPerInch = 120
+  TextHeight = 16
+  object imgSplash: TImage
+    Left = 0
+    Top = 0
+    Width = 435
+    Height = 330
+    Align = alClient
+    AutoSize = True
+    Center = True
+    Picture.Data = {binary 121090 bytes 07544269746d6170f6d80100424df6d801000000000036040000280000009001}
+    Stretch = True
+  end
+end

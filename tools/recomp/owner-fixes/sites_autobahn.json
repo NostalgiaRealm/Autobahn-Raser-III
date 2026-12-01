@@ -1,0 +1,482 @@
+[
+ {
+  "label": "frame limit",
+  "a2": "0x0044CB9E",
+  "addr": "0x0044D07E",
+  "match": "instruction 8 of 0044cb80->0044d060 (exact)",
+  "original": "e84dd00500",
+  "replacement": "e8c63cfbff"
+ },
+ {
+  "label": "hung car",
+  "a2": "0x00428F30",
+  "addr": "0x00429040",
+  "match": "instruction 206 of 00428c70->00428d80 (exact)",
+  "original": "e87ba1fdff",
+  "replacement": "e86679fdff"
+ },
+ {
+  "label": "contact check",
+  "a2": "0x00505CC6",
+  "addr": "0x00540E06",
+  "match": "instruction 3 of 00505cc0->00540e00 (exact)",
+  "original": "81ecb0000000",
+  "replacement": "e989fcebff90"
+ },
+ {
+  "label": "object move",
+  "a2": "0x004F3130",
+  "addr": "0x00526090",
+  "match": "function start, exact",
+  "original": "81ecd8000000",
+  "replacement": "e90eaaedff90"
+ },
+ {
+  "label": "reset waypoint",
+  "a2": "0x0040E7C0",
+  "addr": "0x0040E810",
+  "match": "instruction 154 of 0040e5a0->0040e5f0 (exact)",
+  "original": "8b4c17108d542444",
+  "replacement": "e8df22ffff909090"
+ },
+ {
+  "label": "reset time and rotation",
+  "a2": "0x0040E818",
+  "addr": "0x0040E868",
+  "match": "instruction 175 of 0040e5a0->0040e5f0 (exact)",
+  "original": "d91db0c86200",
+  "replacement": "e8b822ffff90"
+ },
+ {
+  "label": "reset next section",
+  "a2": "0x0040E838",
+  "addr": "0x0040E888",
+  "match": "instruction 184 of 0040e5a0->0040e5f0 (exact)",
+  "original": "4681c594090000",
+  "replacement": "e8ed22ffff9090"
+ },
+ {
+  "label": "reset previous section",
+  "a2": "0x0040E841",
+  "addr": "0x0040E891",
+  "match": "instruction 187 of 0040e5a0->0040e5f0 (exact)",
+  "original": "4e81ed94090000",
+  "replacement": "e8f822ffff9090"
+ },
+ {
+  "label": "reset height",
+  "a2": "0x0040E7B6",
+  "addr": "0x0040E806",
+  "match": "instruction 152 of 0040e5a0->0040e5f0 (exact)",
+  "original": "d805dc935c00",
+  "replacement": "e8ae22ffff90"
+ },
+ {
+  "label": "camera damping",
+  "a2": "0x004B18D4",
+  "addr": "0x004B90A4",
+  "match": "instruction 384 of 004b1380->004b8b50 (exact)",
+  "original": "e8b7020200",
+  "replacement": "e8fc7af4ff"
+ },
+ {
+  "label": "camera damping",
+  "a2": "0x004B195F",
+  "addr": "0x004B912F",
+  "match": "instruction 419 of 004b1380->004b8b50 (exact)",
+  "original": "d88d88000000",
+  "replacement": "d80d98cf7a00"
+ },
+ {
+  "label": "camera damping",
+  "a2": "0x004B1974",
+  "addr": "0x004B9144",
+  "match": "instruction 424 of 004b1380->004b8b50 (exact)",
+  "original": "d88d8c000000",
+  "replacement": "d80d9ccf7a00"
+ },
+ {
+  "label": "camera damping",
+  "a2": "0x004B198D",
+  "addr": "0x004B915D",
+  "match": "instruction 430 of 004b1380->004b8b50 (exact)",
+  "original": "d88d90000000",
+  "replacement": "d80da0cf7a00"
+ },
+ {
+  "label": "car lighting",
+  "a2": "0x004A83A1",
+  "addr": "0x004AC291",
+  "match": "instruction 119 of 004a8200->004ac0f0 (exact)",
+  "original": "e8ceb80f00",
+  "replacement": "e83c49f5ff"
+ },
+ {
+  "label": "car lighting",
+  "a2": "0x004A83B1",
+  "addr": "0x004AC2A1",
+  "match": "instruction 124 of 004a8200->004ac0f0 (exact)",
+  "original": "e8beb80f00",
+  "replacement": "e82c49f5ff"
+ },
+ {
+  "label": "car lighting",
+  "a2": "0x004A83BD",
+  "addr": "0x004AC2AD",
+  "match": "instruction 128 of 004a8200->004ac0f0 (exact)",
+  "original": "e8b2b80f00",
+  "replacement": "e82049f5ff"
+ },
+ {
+  "label": "portrait outline",
+  "a2": "0x00493D41",
+  "addr": "0x00495F71",
+  "match": "instruction 24 of 00493d00->00495f30 (exact)",
+  "original": "e8ee1b1100",
+  "replacement": "e85cacf6ff"
+ },
+ {
+  "label": "skid mark length",
+  "a2": "0x00444EA6",
+  "addr": "0x004452A6",
+  "match": "instruction 59 of 00444de0->004451e0 (exact)",
+  "original": "e875feffff",
+  "replacement": "e84bb9fbff"
+ },
+ {
+  "label": "skid mark fade",
+  "a2": "0x0044516B",
+  "addr": "0x0044556B",
+  "match": "instruction 47 of 004450e0->004454e0 (exact)",
+  "original": "e810feffff",
+  "replacement": "e88db6fbff"
+ },
+ {
+  "label": "smoke fade",
+  "a2": "0x004467E2",
+  "addr": "0x00446BE2",
+  "match": "instruction 7 of 004467d0->00446bd0 (exact-ordered)",
+  "original": "e849ffffff",
+  "replacement": "e81da0fbff"
+ },
+ {
+  "label": "smoke fade",
+  "a2": "0x0043D962",
+  "addr": "0x0043DD52",
+  "match": "instruction 7 of 0043d950->0043dd40 (exact-ordered)",
+  "original": "e889ffffff",
+  "replacement": "e8b42efcff"
+ },
+ {
+  "label": "smoke drift",
+  "a2": "0x0044685D",
+  "addr": "0x00446C5D",
+  "match": "instruction 30 of 004467f0->00446bf0 (exact)",
+  "original": "e86e350600d80d58985c00",
+  "replacement": "e803a0fbff909090909090"
+ },
+ {
+  "label": "smoke drift",
+  "a2": "0x0043D9D3",
+  "addr": "0x0043DDC3",
+  "match": "instruction 29 of 0043d970->0043dd60 (exact)",
+  "original": "e808c40600d80dac975c00",
+  "replacement": "e8aa2efcff909090909090"
+ },
+ {
+  "label": "smoke rise",
+  "a2": "0x00446AC3",
+  "addr": "0x00446EC3",
+  "match": "instruction 61 of 004469e0->00446de0 (exact)",
+  "original": "e808330600",
+  "replacement": "e8849dfbff"
+ },
+ {
+  "label": "smoke rise",
+  "a2": "0x0043DB45",
+  "addr": "0x0043DF35",
+  "match": "instruction 41 of 0043daa0->0043de90 (exact)",
+  "original": "e896c20600",
+  "replacement": "e8122dfcff"
+ },
+ {
+  "label": "mud spray",
+  "a2": "0x00451E0F",
+  "addr": "0x004522EF",
+  "match": "instruction 23 of 00451dd0->004522b0 (exact-ordered)",
+  "original": "e8ac980000",
+  "replacement": "e81ee9faff"
+ },
+ {
+  "label": "water spray",
+  "a2": "0x004553EF",
+  "addr": "0x004558CF",
+  "match": "instruction 23 of 004553b0->00455890 (exact-ordered)",
+  "original": "e82c660000",
+  "replacement": "e845b3faff"
+ },
+ {
+  "label": "pickup spin",
+  "a2": "0x004513DC",
+  "addr": "0x004518BC",
+  "match": "instruction 25 of 00451380->00451860 (exact)",
+  "original": "d881cc000000",
+  "replacement": "e8f2f3faff90"
+ },
+ {
+  "label": "pickup fade",
+  "a2": "0x0045153B",
+  "addr": "0x00451A1B",
+  "match": "instruction 19 of 004514f1->004519d1 (exact)",
+  "original": "e8706e0200",
+  "replacement": "e80af2faff"
+ },
+ {
+  "label": "animation",
+  "a2": "0x0045366A",
+  "addr": "0x00453B4A",
+  "match": "instruction 4 of 0045365f->00453b3f (exact)",
+  "original": "e841670100",
+  "replacement": "e8ebd0faff"
+ },
+ {
+  "label": "animation",
+  "a2": "0x00453693",
+  "addr": "0x00453B73",
+  "match": "instruction 16 of 00453675->00453b55 (exact)",
+  "original": "e818670100",
+  "replacement": "e8c2d0faff"
+ },
+ {
+  "label": "animation",
+  "a2": "0x00469D3C",
+  "addr": "0x0046A36C",
+  "match": "instruction 73 of 00469c63->0046a293 (exact)",
+  "original": "e85ffe0300",
+  "replacement": "e8db68f9ff"
+ },
+ {
+  "label": "speed camera flash",
+  "a2": "0x0043B1AE",
+  "addr": "0x0043B59E",
+  "match": "instruction 39 of 0043b130->0043b520 (exact)",
+  "original": "b801000000",
+  "replacement": "e87757fcff"
+ },
+ {
+  "label": "police brake",
+  "a2": "0x00407EA4",
+  "addr": "0x00407EF4",
+  "match": "instruction 82 of 00407d90->00407de0 (exact)",
+  "original": "e8d7afffff",
+  "replacement": "e8898dffff"
+ },
+ {
+  "label": "police brake",
+  "a2": "0x00407FFE",
+  "addr": "0x0040804E",
+  "match": "instruction 84 of 00407ed0->00407f20 (exact)",
+  "original": "e87daeffff",
+  "replacement": "e82f8cffff"
+ },
+ {
+  "label": "police brake",
+  "a2": "0x004080EB",
+  "addr": "0x0040813B",
+  "match": "instruction 55 of 00408030->00408080 (exact)",
+  "original": "e890adffff",
+  "replacement": "e8428bffff"
+ },
+ {
+  "label": "police brake",
+  "a2": "0x00408ECC",
+  "addr": "0x00408F1C",
+  "match": "instruction 56 of 00408e10->00408e60 (exact)",
+  "original": "e8af9fffff",
+  "replacement": "e8617dffff"
+ },
+ {
+  "label": "Supercop pedal",
+  "a2": "0x0041F7F9",
+  "addr": "0x0041F8F9",
+  "match": "instruction 137 of 0041f5e0->0041f6e0 (exact)",
+  "original": "e8d2a80800",
+  "replacement": "e84e13feff"
+ },
+ {
+  "label": "Supercop pedal",
+  "a2": "0x004204B3",
+  "addr": "0x004205B3",
+  "match": "instruction 273 of 004200e0->004201e0 (exact)",
+  "original": "e8189c0800",
+  "replacement": "e89406feff"
+ },
+ {
+  "label": "Supercop patrol",
+  "a2": "0x0041F29A",
+  "addr": "0x0041F39A",
+  "match": "instruction 162 of 0041f070->0041f170 (exact)",
+  "original": "8b4b308b5328",
+  "replacement": "e80319feff90"
+ },
+ {
+  "label": "turbo tank",
+  "a2": "0x0044E9D5",
+  "addr": "0x0044EEB5",
+  "match": "instruction 26 of 0044e970->0044ee50 (exact)",
+  "original": "a3f0677500",
+  "replacement": "e8331efbff"
+ },
+ {
+  "label": "mail drift",
+  "a2": "0x0045CCE8",
+  "addr": "0x0045D218",
+  "match": "instruction 25 of 0045cca0->0045d1d0 (exact)",
+  "original": "d80da0995c00",
+  "replacement": "e8be3afaff90"
+ },
+ {
+  "label": "mail drift",
+  "a2": "0x0045CCFC",
+  "addr": "0x0045D22C",
+  "match": "instruction 30 of 0045cca0->0045d1d0 (exact)",
+  "original": "d80da0995c00",
+  "replacement": "e8aa3afaff90"
+ },
+ {
+  "label": "debris spin",
+  "a2": "0x0045B0B1",
+  "addr": "0x0045B5E1",
+  "match": "instruction 89 of 0045af90->0045b4c0 (exact-ordered)",
+  "original": "e82a520000",
+  "replacement": "e8dd56faff"
+ },
+ {
+  "label": "debris spin",
+  "a2": "0x0045B0C6",
+  "addr": "0x0045B5F6",
+  "match": "instruction 94 of 0045af90->0045b4c0 (exact-ordered)",
+  "original": "e815520000",
+  "replacement": "e8c856faff"
+ },
+ {
+  "label": "debris spin",
+  "a2": "0x0045B0DB",
+  "addr": "0x0045B60B",
+  "match": "instruction 99 of 0045af90->0045b4c0 (exact-ordered)",
+  "original": "e800520000",
+  "replacement": "e8b356faff"
+ },
+ {
+  "label": "debris spin",
+  "a2": "0x0045C736",
+  "addr": "0x0045CC66",
+  "match": "instruction 66 of 0045c660->0045cb90 (exact)",
+  "original": "e8a53b0000",
+  "replacement": "e85840faff"
+ },
+ {
+  "label": "debris spin",
+  "a2": "0x0045C74B",
+  "addr": "0x0045CC7B",
+  "match": "instruction 71 of 0045c660->0045cb90 (exact)",
+  "original": "e8903b0000",
+  "replacement": "e84340faff"
+ },
+ {
+  "label": "debris spin",
+  "a2": "0x0045C760",
+  "addr": "0x0045CC90",
+  "match": "instruction 76 of 0045c660->0045cb90 (exact)",
+  "original": "e87b3b0000",
+  "replacement": "e82e40faff"
+ },
+ {
+  "label": "debris spin",
+  "a2": "0x0045D006",
+  "addr": "0x0045D536",
+  "match": "instruction 66 of 0045cf30->0045d460 (exact-ordered)",
+  "original": "e8d5320000",
+  "replacement": "e88837faff"
+ },
+ {
+  "label": "debris spin",
+  "a2": "0x0045D01B",
+  "addr": "0x0045D54B",
+  "match": "instruction 71 of 0045cf30->0045d460 (exact-ordered)",
+  "original": "e8c0320000",
+  "replacement": "e87337faff"
+ },
+ {
+  "label": "debris spin",
+  "a2": "0x0045D030",
+  "addr": "0x0045D560",
+  "match": "instruction 76 of 0045cf30->0045d460 (exact-ordered)",
+  "original": "e8ab320000",
+  "replacement": "e85e37faff"
+ },
+ {
+  "label": "debris spin",
+  "a2": "0x00461271",
+  "addr": "0x004617A1",
+  "match": "instruction 89 of 00461150->00461680 (exact-ordered)",
+  "original": "e86af0ffff",
+  "replacement": "e81df5f9ff"
+ },
+ {
+  "label": "debris spin",
+  "a2": "0x00461286",
+  "addr": "0x004617B6",
+  "match": "instruction 94 of 00461150->00461680 (exact-ordered)",
+  "original": "e855f0ffff",
+  "replacement": "e808f5f9ff"
+ },
+ {
+  "label": "debris spin",
+  "a2": "0x0046129B",
+  "addr": "0x004617CB",
+  "match": "instruction 99 of 00461150->00461680 (exact-ordered)",
+  "original": "e840f0ffff",
+  "replacement": "e8f3f4f9ff"
+ },
+ {
+  "label": "debris spin",
+  "a2": "0x00462421",
+  "addr": "0x00462951",
+  "match": "instruction 89 of 00462300->00462830 (exact)",
+  "original": "e8badeffff",
+  "replacement": "e86de3f9ff"
+ },
+ {
+  "label": "debris spin",
+  "a2": "0x00462436",
+  "addr": "0x00462966",
+  "match": "instruction 94 of 00462300->00462830 (exact)",
+  "original": "e8a5deffff",
+  "replacement": "e858e3f9ff"
+ },
+ {
+  "label": "debris spin",
+  "a2": "0x0046244B",
+  "addr": "0x0046297B",
+  "match": "instruction 99 of 00462300->00462830 (exact)",
+  "original": "e890deffff",
+  "replacement": "e843e3f9ff"
+ },
+ {
+  "label": "Supercop pedal",
+  "a2": "0x0041F8DB",
+  "addr": "0x0041F9DB",
+  "match": "instruction 188 of 0041f5e0->0041f6e0 (exact)",
+  "original": "e8f0a70800",
+  "replacement": "e86c12feff"
+ },
+ {
+  "label": "Supercop pedal",
+  "a2": "0x00420E15",
+  "addr": "0x00420F15",
+  "match": "instruction 102 of 00420ca0->00420da0 (exact)",
+  "original": "e8b6920800",
+  "replacement": "e832fdfdff"
+ }
+]

@@ -1,0 +1,2823 @@
+; Text extracted from Menu.hlp by winhelp_to_text.py. Formatting, hotspots and pictures omitted.
+; WinHelp version 1.33, flags 0, internal files: |CONTEXT, |CTXOMAP, |FONT, |KWBTREE, |KWDATA, |KWMAP, |SYSTEM, |TOPIC, |TTLBTREE, |VIOLA, |bm0, |bm1, |bm10, |bm11, |bm12, |bm13, |bm14, |bm15, |bm16, |bm17, |bm18, |bm19, |bm2, |bm20, |bm21, |bm22, |bm23, |bm24, |bm25, |bm26, |bm27, |bm28, |bm29, |bm3, |bm30, |bm31, |bm32, |bm33, |bm34, |bm35, |bm36, |bm37, |bm38, |bm39, |bm4, |bm40, |bm41, |bm42, |bm5, |bm6, |bm7, |bm8, |bm9
+
+
+===== TOPIC 1: Das Hauptmenü =====
+
+
+
+ Das Hauptmenü
+
+
+
+
+Im 
+Hauptmenü
+ können Sie zwei Spielmöglichkeiten wählen: 
+
+
+
+
+
+
+
+
+
+die 
+Tour 
+oder das 
+Quick Race
+. 
+
+
+
+
+
+
+Sie sehen die Schaltflächen: 
+Optionen, Spieler
+ und
+ Internet. 
+
+
+
+ Wenn Sie auf 
+Ende
+ klicken, beenden Sie den 
+Autobahn Raser
+ und kehren zu Windows zurück.
+
+
+
+
+===== TOPIC 2: Willkommen =====
+
+
+
+ Willkommen
+
+
+
+
+Es ist wieder so weit. Das 
+
+Raceteam
+
+ hat dafür gesorgt, dass der illegale Autobahn-Raceclub wieder loslegt. Und auch Sie gehören zu dem ausgewählten Team der Rennfahrer, die in Europa über die Autobahnen flitzen.  
+
+Aber es lauert Gefahr! Die Polizei hat die Autobahnraser nämlich für vogelfrei erklärt. Wenn Sie dieses Autobahnrennen gewinnen wollen, müssen Sie unter größtem Druck Topleistungen erbringen. 
+
+Viel Erfolg! 
+
+
+
+
+
+===== TOPIC 3: Das Raceteam =====
+
+
+
+ Das Raceteam
+
+
+
+
+Manager
+ 
+Produktenwicklung
+
+Rudolf Wolterbeek-Muller
+
+
+Projektleitung
+
+Igor Frid
+Michael Scholz
+
+
+Produktentwurf
+
+Byron Tik
+
+
+Technischer Entwurf
+
+Jeroen Krebbers
+
+
+Grafischer Entwurf
+
+André van Rooijen
+Bone Buddrus
+
+
+Programmierung
+
+Cameron Rabelink
+Frits Broekhuis
+Jasja Glasbeek
+Jelle van der Beek
+Jeroen Krebbers
+Marcel Egtberts
+Mark van der Gugten
+
+
+Redaktion
+
+Nineke van Lieren
+
+
+Grafikdesign
+
+
+
+Arne Goossens 
+Bone Buddrus 
+Dirk Dobbert 
+Gijs de Jong
+Hidde van Dijk 
+Jack Hageraats
+Kent Kuné
+Marcel du Long
+Marco Kachel
+Pepijn Rijnders
+Ralf Schmäing 
+Sven Faltus
+
+
+Musik und Ton
+
+Mike van Dalm
+Nico Verrips
+
+
+Qualitätskontrolle
+
+Didier Pippel
+
+Francois Rademakers
+
+Jan Molenaar
+
+
+Produktmanager
+
+Marcus Keller
+
+
+
+
+===== TOPIC 4: Tour =====
+
+
+
+ Tour
+
+
+
+
+
+ 
+
+In der 
+Tour
+ kämpfen Sie gemeinsam mit anderen ausgeflippten Mitgliedern des illegalen Autobahn-Raserclubs um das Preisgeld und um ewigen Ruhm! Die 
+Tour
+ ist in neun verschiedene Etappen unterteilt. Das Rennen beginnt im niederländischen Strandbad Scheveningen und endet schließlich in Berlin.
+
+
+
+Die Organisation des Autobahnrennens macht ihre Wahl der jeweils dazwischen liegenden  Etappen von der Anwesenheit der Polizei abhängig.
+
+
+
+
+
+ 
+
+
+Wenn Sie in der 
+Tour
+ einen Charakter bis zum Schluss gespielt haben und sich als Erster platzieren konnten, dürfen Sie als Bonuspreis im 
+Quick Race
+ mit dem megastarken Wagen von Krüger fahren!
+
+
+
+
+
+
+
+
+
+
+
+===== TOPIC 5: Quick Race =====
+
+
+
+ Quick Race
+
+
+
+
+
+
+
+
+Im 
+Quick Race
+ können Sie selber einen Wagen und eine Etappe auswählen und gegen vier andere Fahrer um die schnellste Zeit fahren. 
+Sie können das 
+Quick Race
+ natürlich auch zum Üben einer Etappe oder zum Ausprobieren eines der zur Verfügung stehenden Wagen benutzen.
+
+
+
+
+
+
+Wenn 
+Sie 
+in der 
+Tour
+ einen Charakter bis zum Schluss gespielt haben und sich als Erster platzieren konnten, dürfen Sie als Bonuspreis im 
+Quick Race
+ mit dem megastarken Wagen von Krüger fahren!
+
+
+
+
+
+
+
+
+
+
+===== TOPIC 6: Optionen =====
+
+
+
+ Optionen
+
+
+
+
+ 
+Wenn Sie auf 
+Optionen 
+ klicken, kommen Sie zum 
+Optionen
+-Menü. In diesem Menü können Sie die Steuerung, die Anzeige und den Ton des Spiels ganz nach Ihren Wünschen einstellen. Vor Beginn des Spiels sollten Sie kurz alle Einstellungen durchlaufen.
+
+
+
+
+===== TOPIC 7: Internet =====
+
+
+
+ Internet
+
+
+
+
+
+
+Mithilfe der 
+Internet
+-Schaltfläche gelangen Sie zur offiziellen Autobahn Raser-Site.
+
+
+
+
+Klicken Sie darauf, wenn Sie die neuesten Informationen haben wollen oder Updates brauchen. 
+Darüber hinaus können Sie hier einen zusätzlichen Charakter mit einem Wagen oder eine zusätzliche Strecke herunterladen.
+
+
+
+
+===== TOPIC 8: Spieler =====
+
+
+Spieler
+
+
+
+
+ Wenn Sie auf 
+Spieler
+ klicken, kommen Sie in das 
+Spielermenü
+. In diesem Menü können Sie einen neuen Spieler hinzufügen, einen Spieler löschen oder einen Spieler auswählen, mit dem Sie spielen möchten. 
+
+
+
+Achtung!
+ Autobahn Raser speichert automatisch Ihre aktuellen Spielerdaten. Jedes Mal, wenn Sie das Spiel neu starten, setzen sie es dort fort, wo Sie es zuletzt beendet hatten.
+
+
+
+
+===== TOPIC 9: Schwierigkeitsgrad =====
+
+
+
+ 
+Schwierigkeitsgrad
+
+
+
+
+Hier legen Sie den Schwierigkeitsgrad fest, mit dem Sie spielen möchten.
+
+
+
+
+ 
+ 
+
+
+
+
+Leicht
+
+
+
+
+
+
+ 
+
+
+
+
+
+Normal
+ (Standardeinstellung)
+
+
+
+
+ 
+
+
+
+
+Schwierig
+ 
+
+
+
+
+
+Durch Anklicken einer der drei Möglichkeiten wählen Sie den Schwierigkeitsgrad.
+ 
+
+ Klicken Sie auf 
+Ende,
+ können Sie zum 
+Hauptmenü
+ zurückkehren oder das Spiel beenden.
+
+
+
+
+
+
+
+===== TOPIC 10: Aktueller Charakter =====
+
+
+
+ Aktueller Charakter
+
+
+
+
+In dieser Maske sehen Sie:
+
+
+
+·
+
+das Charakterprofil Ihres aktuellen Charakters,
+
+
+
+·
+
+das Budget Ihres aktuellen Charakters,
+
+
+
+·
+
+die bis dahin von Ihrem aktuellen Charakter gefahrenen Etappen.
+
+
+
+
+
+ 
+
+
+Ist alles wie Sie es wollen? Dann können Sie mit diesem Charakter weiterfahren, indem Sie auf  
+Weiter
+ klicken. 
+
+
+
+
+
+
+ 
+
+
+Wenn Sie lieber mit einem anderen Charakter spielen wollen, klicken Sie auf 
+Anderer Charakter
+.
+
+
+
+
+===== TOPIC 11: Weiter mit aktuellem Charakter =====
+
+
+
+ Weiter mit aktuellem Charakter
+
+
+
+
+
+
+
+
+
+Wenn Sie mit Ihrem aktuellen Charakter weiter spielen möchten, klicken Sie auf 
+Weiter
+ und setzen das angefangene Spiel fort. 
+
+
+
+
+
+
+===== TOPIC 12: Anderer Charakter =====
+
+
+
+ Anderer Charakter
+
+
+
+
+Wollen Sie mit einem anderen Charakter spielen?
+
+
+
+
+
+
+ 
+
+
+Klicken Sie auf 
+Anderer Charakter
+. Sie gelangen  dann zum Charaktermenü, wo Sie einen anderen Charakter wählen können.
+
+
+
+
+
+Achtung! Wenn Sie einen anderen Charakter wählen, setzen Sie das Spiel mit den gefahrenen Etappen und dem verdienten Geld dieses Charakters fort.
+
+
+
+
+
+
+===== TOPIC 13: Einfluss Schwierigkeitsgrad =====
+
+
+
+ Einfluss Schwierigkeitsgrad
+
+
+
+Die Wahl des Schwierigkeitsgrads wirkt sich auf Folgendes aus:
+
+
+
+·
+
+die Stärke Ihrer Gegner,
+
+
+
+·
+
+die Qualifikationsanforderungen, die darüber entscheiden, ob Sie in der nächsten Etappe mitfahren dürfen,
+
+
+
+·
+
+die Höchstgeschwindigkeit der Wagen während der Rennen. 
+
+
+
+
+===== TOPIC 14: Charaktermenü =====
+
+
+
+ Charaktermenü
+
+
+
+
+Im 
+Charakter
+-Menü wählen Sie den Charakter aus, mit dem Sie das Spiel spielen wollen. Zu jedem Charakter gehört ein anderer Wagen.
+
+
+
+
+
+
+
+
+
+Wollen Sie wissen, was für ein Typ Ihr Charakter ist? Dann können Sie einmal in das 
+Charakterprofil,
+ in dem der Charakter beschrieben wird,  hineinschauen oder 
+-hören. 
+
+
+
+
+
+
+
+
+
+
+
+
+Die Eigenschaften des Charakters formen gemeinsam mit den Eigenschaften des Wagens den Fahrstil. Sie können den Fahrstil an den vier 
+Eigenschaftsbalken 
+ablesen.
+
+
+
+
+
+
+Sie können in diesem Menü auch sehen, welche 
+Etappen
+ Sie jetzt mit diesem Charakter 
+gefahren 
+sind. 
+
+
+
+
+
+===== TOPIC 15: Fahrverhalten =====
+
+
+
+ Fahrverhalten
+
+
+
+
+Das Fahrverhalten wird durch die vier Fahreigenschaften bestimmt. Dieses können Sie in den Eigenschaftsbalken ablesen. 
+
+ 
+Es gibt folgende Fahreigenschaften:
+ Geschwindigkeit, Beschleunigung
+,
+ Straßenlage 
+und
+ Bremsen. 
+
+
+Die Zahl der brennenden Lämpchen neben einer Eigenschaft zeigt an, wie gut der Charakter diese Eigenschaften beherrscht. Also: Je mehr brennende Lämpchen, desto besser! Dies wird in großem Maße durch den Wagen bestimmt, den der Charakter fährt. 
+
+
+
+
+===== TOPIC 16: Charakter wählen =====
+
+
+
+ 
+Charakter wählen
+
+
+
+Sie sehen den ersten Charakter abgebildet. 
+
+
+
+
+
+ 
+
+
+Im 
+Charakterprofil
+ können Sie mehr über diesen Charakter erfahren.
+
+
+
+
+
+
+
+ 
+
+
+
+Durch Anklicken der Schaltflächen 
+Letzter
+ oder 
+Nächster 
+können Sie die Informationen zu den fünf verschiedenen Charaktern ansehen und anhören. 
+
+
+
+
+
+Jeder Charakter hat einen anderen Wagen. Die Wahl für einen Charakter bestimmt gleichzeitig den Wagen, mit dem Sie in dem Spiel fahren werden. Darüber hinaus beeinflussen die Charaktereigenschaften das Fahrverhalten.
+
+
+
+
+
+ 
+
+
+Wenn Sie auf 
+Weiter
+ klicken, spielen Sie das Spiel mit dem Charakter, der gerade angezeigt wird.
+
+
+
+
+
+
+ 
+
+
+
+Wenn Sie auf 
+Zurück 
+klicken, kehren Sie zum Menü 
+Schwierigkeitsgrad 
+zurück.
+
+
+
+
+
+
+
+ 
+
+
+
+Wenn Sie auf 
+Ende 
+klicken, kehren Sie zum 
+Hauptmenü 
+zurück. 
+
+
+
+
+
+
+===== TOPIC 17: Etappenmenü =====
+
+
+
+ Etappenmenü
+
+
+
+
+Hier gibt Christine Informationen zur kommenden Etappe. 
+
+
+
+
+
+
+
+
+
+
+
+Sie erklärt den Etappentyp. Und Sie sagt Ihnen, welchen Platz Sie mindestens erzielen müssen, um sich für die nächste Etappe zu qualifizieren (die so genannte Qualifikationsanforderung).
+
+
+
+Darüber hinaus sehen Sie die schnellste Rundenzeit und den Namen des Spielers, der diese Zeit geschafft hat.
+
+
+
+
+
+===== TOPIC 18: Die Etappe wählen =====
+
+
+
+ 
+Die Etappe wählen
+
+
+
+
+ 
+ 
+
+
+
+Durch Anklicken der Schaltflächen 
+Letzter
+ und 
+Nächster
+ können Sie sich die verschiedenen Etappen ansehen.
+
+
+
+
+
+
+
+ 
+
+
+Wenn Sie auf 
+Weiter 
+klicken, können Sie die Etappe fahren, die gerade angezeigt wird.
+
+
+
+
+
+
+
+ 
+
+
+Wenn Sie auf 
+Ende
+ klicken, kehren Sie zum 
+Hauptmenü 
+zurück.
+
+
+
+
+
+
+
+===== TOPIC 19: Etappentyp =====
+
+
+
+ Etappentyp
+
+
+
+Die Etappen sind natürlich in Bezug auf Kurven, Gelände, Höhenunterschiede, Hindernisse etc. unterschiedlich. 
+
+Aber es gibt noch einen Unterschied: Die Etappe kann ein 
+Rennen
+ oder eine 
+Verfolgungsjagd 
+sein.
+
+Beim 
+Rennen
+ müssen Sie Ihre Gegner schlagen, indem Sie als Erster ins Ziel kommen. 
+
+
+
+Bei der 
+Verfolgungsjagd 
+müssen Sie einen Checkpoint passieren und dürfen sich möglichst lange nicht von der Polizei schnappen lassen.
+
+
+
+
+===== TOPIC 20: Qualifikationsanforderungen =====
+
+
+
+ Qualifikationsanforderungen
+
+
+
+
+Bei den Rennen-Etappen müssen Sie bestimmten 
+Qualifikationsanforderungen 
+entsprechen, damit Sie mit der nächsten Etappe weitermachen können. Die 
+Qualifikation 
+ist der Platz, den Sie mindestens erkämpfen müssen. Dieser hängt vom  
+Schwierigkeitsgrad
+ ab, den Sie gewählt haben.
+
+
+
+Wenn Sie nach der gefahrenen Etappe den 
+Qualifikationsanforderungen 
+nicht entsprechen, beginnen Sie die gleiche Etappe noch einmal von vorn. 
+
+
+
+
+Bei den Verfolgungsetappen qualifizieren Sie sich für die nächste Etappe, wenn es Ihnen gelingt, sich für eine bestimmte Zeit nicht von Krüger und seinen Polizeikollegen schnappen zu lassen. 
+
+
+
+
+===== TOPIC 21: Werkstatt =====
+
+
+
+ 
+Werkstatt
+
+
+
+
+Hier sind Sie richtig, wenn Sie einen Tune-up kaufen wollen. Die Tune-ups sind unentbehrlich, wenn Sie Spitzenleistungen zeigen wollen. Aber durch ihre intensive Nutzung halten sie nur eine Runde. Sie müssen also nach einer Etappe wieder ersetzt werden. Sie bezahlen mit den Euros, die Sie unterwegs gesammelt haben. 
+
+
+
+
+
+ 
+
+
+
+Unter 
+Fahrverhalten
+ sehen Sie, welche Auswirkungen der entsprechende Tune-up auf den Fahrstil und die Eigenschaften hat.
+Beim 
+Budget
+ ist angezeigt, wie viel Euros Sie gerade haben. 
+
+
+
+
+
+  
+
+
+
+
+
+
+Um weiterzugehen, klicken Sie auf 
+Weiter
+.
+
+
+
+
+
+
+
+ 
+
+
+
+
+Wenn Sie auf 
+Zurück 
+klicken, kehren Sie zum 
+Etappen
+-Menü zurück.
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+ Klicken Sie auf 
+Ende
+, um zum 
+Hauptmenü 
+zurück zu kehren.
+
+
+
+
+
+
+===== TOPIC 22: Tune-ups =====
+
+
+
+ Tune-ups
+
+
+
+Sie haben folgende Tune-ups zur Auswahl:
+
+
+
+
+ 
+
+
+Motor einstellen: 
+Hiermit verbessern Sie die Beschleunigung und steigern die Höchstgeschwindigkeit Ihres Wagens.  
+
+
+
+
+
+
+ 
+
+
+ABS-Öl
+: Sorgt für zusätzliche Bremskraft der Bremsen.
+
+
+
+
+
+ 
+
+
+Reifen wechseln
+: So ein Satz neuer Rennsocken unter Ihrem Wagen sorgt für eine bessere Straßenlage.
+
+
+
+
+
+
+ 
+
+
+Getriebe einstellen: 
+ Wenn Sie das Getriebe einstellen lassen, erhöht sich Ihre Höchstgeschwindigkeit. 
+
+
+
+
+
+
+ 
+
+
+Turbo-Öl: 
+Das brauchen Sie, um während des Rennens den 'Turbo' zu aktivieren. Mit dem Turbo können Sie die Höchstgeschwindigkeit vorübergehend stark erhöhen. Am Eigenschaftsmesser können Sie sehen, wie viel Turbo-Öl Sie noch haben.
+
+
+
+
+
+===== TOPIC 23: Tune-up kaufen =====
+
+
+
+ Tune-up kaufen
+
+
+
+
+
+
+
+
+Mit den Schaltflächen 
+Letzter
+ und 
+Weiter
+ können Sie sich ansehen, welchen Tune-up Sie haben wollen.
+
+
+
+Haben Sie den Tune-up Ihrer Wahl gefunden? Klicke dann auf die Schaltfläche 
+Kaufen
+. 
+
+Aber Achtung! Sie müssen natürlich genug Geld dafür haben!
+
+Wenn Sie einen bestimmten Tune-up gekauft haben, wird dieser im Menü grau. Das bedeutet, dass dieser Tune-up in dieser Etappe nicht mehr gekauft werden kann. Pro Rennen können Sie aber mehrere Tune-ups kaufen.
+
+
+
+
+
+
+===== TOPIC 24: Ergebnisse =====
+
+
+
+ 
+Ergebnisse
+ 
+
+
+
+
+Hier sehen Sie die Ergebnisse der Etappe und die Rundenzeiten der einzelnen Rennfahrer. Ihr Charakter ist umrandet.
+
+
+
+
+
+
+
+
+
+Klicken Sie auf 
+Weiter,
+ wenn Sie weitergehen wollen.
+
+
+
+
+===== TOPIC 25: Debriefing von Christine =====
+
+
+
+ 
+Debriefing von Christine
+
+
+
+
+Hier gibt Christine ihren Kommentar zur gerade gefahrenen Etappe.
+
+Wenn Sie sich qualifiziert haben, können Sie nun zur nächsten Etappe übergehen.
+Wenn Sie sich nicht qualifiziert haben, müssen Sie diese Etappe noch einmal von vorn fahren.
+
+
+
+
+
+
+
+
+
+Klicken Sie auf 
+Weiter,
+ um weiterzugehen.
+
+
+
+
+===== TOPIC 26: Quick Race-Menü =====
+
+
+
+ 
+Quick Race-Menü
+
+
+
+
+
+Hier können Sie die Etappe und den Charakter aussuchen. Zu jedem Charakter gehört ein bestimmter Wagen. Mit der Wahl für einen Charakter entscheiden Sie sich gleichzeitig für einen bestimmten Wagen.
+
+
+
+
+
+ 
+
+
+Klicken Sie auf 
+Weiter
+, um das Spiel mit dem gerade angezeigten Charakter zu beginnen.
+
+
+
+
+
+
+
+ 
+
+
+
+Klicken Sie auf 
+Zurück
+, um zum Menü 
+Schwierigkeitsgrad 
+zurückzukehren. 
+
+
+
+
+
+
+
+ 
+
+
+
+Klicken Sie auf 
+Ende
+, um zum 
+Hauptmenü 
+zurückzukehren.
+
+
+
+
+
+
+
+
+===== TOPIC 27: Charakter wählen (Quick Race) =====
+
+
+
+ Charakter wählen (Quick Race)
+
+
+
+
+
+
+ 
+
+
+
+Klicken Sie unter der Charakterübersicht auf 
+Letzter
+ oder 
+Nächster
+, wenn Sie die verschiedenen Charakter ansehen möchten.
+
+
+
+
+
+
+
+ 
+
+
+
+In der Maske 
+Fahrverhalten
+ können Sie sehen, wie gut dieser Charakter die verschiedenen Eigenschaften (
+Beschleunigung
+, 
+Geschwindigkeit
+, 
+Bremsen und
+ 
+Straßenlage
+) beherrscht.
+
+
+
+
+
+
+ 
+
+
+Wenn Sie auf 
+Weiter 
+klicken, starten Sie das Spiel mit dem Charakter, der gerade angezeigt wird.
+
+
+
+
+
+
+
+===== TOPIC 28: Etappe wählen (Quick Race) =====
+
+
+
+ Etappe wählen (Quick Race)
+
+
+
+
+
+ 
+
+
+
+Klicken Sie unter der Etappenübersicht auf 
+Letzter
+ oder 
+Nächster
+, um sich die verschiedenen Etappen anzusehen.
+
+
+
+
+
+
+Sie finden hier auch mehr Informationen über die gewählte Etappe.
+
+
+
+
+
+
+ 
+
+
+Wenn Sie auf 
+Weiter
+ klicken, starten Sie die Etappe, die gerade angezeigt wird.
+
+
+
+
+
+===== TOPIC 29: Zusätzlichen Charakter aktivieren =====
+
+
+Zusätzlichen Charakter aktivieren
+
+
+
+
+Wenn Sie die 
+Tour 
+mit einem Charakter zu Ende gespielt haben, wird ein zusätzlicher Charakter (Krüger) freigegeben. 
+
+
+
+
+
+
+ 
+
+
+
+Damit können Sie im
+
+Quick Race 
+fahren.
+
+
+
+
+===== TOPIC 30: Strecken oder Charakter downloaden =====
+
+
+Strecken oder Charakter downloaden
+
+
+
+
+
+ 
+
+
+
+Um eine zusätzliche Strecke oder einen zusätzlichen Charakter mit Wagen herunterzuladen, müssen Sie auf 
+Ende
+ klicken. 
+
+
+
+
+
+
+Dann auf 
+Hauptmenü 
+klicken.
+
+
+
+
+
+ 
+
+
+
+Klicken Sie im 
+Hauptmenü
+ auf die 
+Internet-
+Schaltfläche. Sie kommen dann automatisch auf die Autobahn Raser-Site.
+
+
+
+
+
+===== TOPIC 31: Anzeige: Probleme =====
+
+
+
+ 
+Anzeige: Probleme
+
+
+
+Wenn Sie Schwierigkeiten mit dem Starten einer Etappe oder mit der Anzeige während des Rennens haben, können Sie das Problem hier möglicherweise lösen.
+
+
+
+Problem: Beim Starten einer Etappe erscheint die Fehlermeldung 
+‘
+FILTERING* error setting light state
+’
+. 
+
+
+
+Dieses Problem können Sie möglicherweise lösen, indem Sie folgendermaßen vorgehen:
+
+
+
+1.
+Schalten Sie die Option 
+‘
+Bilineairer Filter an (nur 3D-Karte)
+’
+ aus. Dazu mit der Maus auf das Kästchen mit dem Häkchen vor dieser Zeile klicken. Das Häkchen verschwindet dann.
+
+
+
+2.
+Anschließend auf 
+OK 
+klicken.
+
+
+
+
+
+Problem: Während des Spiels treten Anzeigeprobleme bei den Transparenzeffekten, wie schwarze Autofenster und Wölkchen, auf.
+
+Dieses Problem können Sie möglicherweise lösen, indem Sie folgendermaßen vorgehen:
+
+
+
+1.
+Die Option 
+‘
+Transparenzeffekte an (nur 3D-Karte)
+’
+ ausschalten. Dazu mit der Maus auf das Kästchen mit dem Häkchen vor dieser Zeile klicken. Das Häkchen verschwindet dann.
+
+
+
+2.
+Anschließend auf 
+OK 
+klicken.
+
+
+
+
+Problem: Das Bild flimmert, wenn Sie eine Etappe fahren.
+
+Dieses Problem können Sie möglicherweise lösen, indem Sie folgendermaßen vorgehen:
+
+
+
+1.
+Die Option 
+‘
+Bildwiederholungsfrequenz auf Bildschirm synchronisieren
+’
+ einschalten. Dazu mit der Maus auf das Kästchen vor dieser Zeile klicken. Nun wird ein Häkchen erscheinen.
+
+
+
+2.
+Anschließend auf 
+OK 
+klicken.
+
+
+
+
+
+Problem
+: 
+Das Spiel ist langsam oder es erscheint beim Starten der Etappe die Fehlermeldung 
+‘
+unhandled exception
+’
+.
+
+Dieses Problem können Sie möglicherweise lösen, indem Sie folgendermaßen vorgehen:
+
+
+
+1.
+Die Option 
+‘
+Renderspeicher durch Graphikkarte übernommen
+’
+ einschalten. Dazu mit der Maus auf das Kästchen vor dieser Zeile klicken. Nun wird ein Häkchen erscheinen.
+
+
+
+2.
+Anschließend auf 
+OK 
+klicken.
+
+
+
+Wenn Sie die Änderungen doch nicht speichern möchten, klicken Sie auf  
+Abbrechen
+. Dadurch gelangen Sie zum Menü 
+Optionen 
+zurück und spielen mit den alten Einstellungen weiter.
+
+
+
+
+===== TOPIC 32: Anzeige: Allgemein =====
+
+
+
+ 
+Anzeige: Allgemein
+
+
+
+
+
+Hier können Sie die erweiterten Einstellungen Ihrer Videokarte eingeben:
+
+
+
+
+·
+
+‘
+Helligkeit einstellen (nur 3D-Karte)
+’
+: Wenn Sie eine der beiden Schaltflächen anklicken, können Sie das Bild heller oder dunkler einstellen. 
+
+
+
+·
+
+‘
+Graphikkarte einstellen
+’
+: Haben Sie mehr als eine Videokarte in Ihrem Computer, können Sie die zusätzliche Videokarte hier einstellen. 
+
+
+
+Dazu gehen Sie wie folgt vor:
+
+
+
+1.
+Den Pfeil neben dem ersten Fenster anklicken. Sie erhalten nun eine Übersicht der möglichen Einstellungen: 
+Standard
+,
+ Automatisch
+ sowie alle in Ihrem System befindlichen 
+Videotreiber
+.
+
+
+
+2.
+Durch Mausklick eine der Einstellungen wählen.
+
+
+
+3.
+Im zweiten Fenster erscheint nun eine Liste mit den möglichen Auflösungen.
+
+
+
+4.
+Die gewünschte Auflösung mithilfe eines Mausklicks wählen.
+
+
+
+5.
+Auf 
+OK
+ klicken, um diese Einstellungen zu speichern. 
+
+
+
+6.
+Sie kehren nun automatisch zum 
+Optionen
+-Menü zurück.
+
+
+
+Wenn Sie die Änderungen doch nicht speichern möchten, auf 
+Abbrechen
+ klicken. Dadurch gelangen Sie zum Menü 
+Optionen 
+zurück.
+
+
+
+
+===== TOPIC 33: Tastatur einstellen =====
+
+
+
+ 
+Tastatur einstellen
+
+
+
+
+
+
+ 
+Klicken Sie auf 
+Einstellen
+.
+
+Sie kommen nun in die Maske, in der Sie die Tasten einstellen können. 
+
+
+
+Dies sind die Standardeinstellungen der Tasten:
+
+
+
+Gas geben:
+
+
+
+Pfeil nach oben
+
+Bremsen: 
+
+
+
+Pfeil nach unten
+
+Links:
+
+
+
+
+Pfeil nach links
+
+Rechts:
+
+
+
+
+Pfeil nach rechts
+
+Handbremse:
+
+
+
+Alt
+
+Hupe:
+
+
+
+
+Leertaste
+
+Turbo: 
+
+
+
+
+Ctrl (Strg)
+
+Kamera:
+ 
+
+
+
+1 - 4
+
+
+
+Reset:
+
+
+
+Enter
+
+Armaturenbrett ein/aus 
+
+5
+
+
+Indem Sie mit der Maus auf eine dieser Standardtasten klicken, wählen Sie diese Taste aus und können eine andere Tastenbelegung eingeben. 
+
+
+Achtung
+: Die Kamera und die Funktionen Reset und Armaturenbrett lassen sich 
+nicht
+ einstellen.
+
+
+
+
+
+
+ 
+
+
+
+Wenn alles so eingestellt ist, wie Sie es möchten, klicken Sie auf 
+OK
+. Sie kehren dann zum 
+Optionen-
+Menü zurück.
+
+
+
+
+
+
+
+ 
+
+
+
+Wollen Sie doch lieber wieder zu den Standardeinstellungen (siehe oben) zurück? Klicken Sie dann auf 
+Standard.
+ 
+
+
+
+
+
+
+ 
+
+
+
+Wenn Sie die Änderungen doch nicht übernehmen wollen, klicken Sie auf 
+Abbrechen. 
+Sie kehren dann zum Menü 
+Optionen 
+zurück und spielen mit den alten Einstellungen weiter.
+
+
+
+
+
+
+===== TOPIC 34: Lenkrad  einstellen =====
+
+
+
+ 
+Lenkrad  einstellen
+
+
+
+
+
+
+
+ Klicken Sie auf 
+Einstellen
+.
+
+Sie kommen nun in die Maske, in der Sie die Empfindlichkeit des Lenkrads nach Ihren Wünschen einstellen können.
+
+Mit der Maus auf das Blöckchen in der Bildlaufleiste klicken. Wenn Sie das Blöckchen nach links schieben, wird das Lenkrad weniger empfindlich, schieben Sie es nach rechts, wird das Lenkrad empfindlicher. 
+
+
+
+
+
+
+ 
+
+
+
+Klicken Sie auf 
+OK,
+ um diese Einstellungen zu speichern. Sie kehren nun automatisch zum Menü 
+Optionen 
+zurück.
+
+
+
+
+
+
+
+ 
+
+
+
+Wenn Sie die Änderungen doch nicht übernehmen wollen, klicken Sie auf 
+Abbrechen
+. Sie kehren nun automatisch zum Menü 
+Optionen
+ zurück und spielen mit den alten Einstellungen weiter.
+
+
+
+
+
+
+===== TOPIC 35: Joystick einstellen =====
+
+
+
+ 
+Joystick einstellen
+
+
+
+
+
+
+ Klicken Sie auf 
+Einstellen
+.
+
+Sie kommen nun in die Maske, in der Sie die Empfindlichkeit des Joysticks nach Ihren Wünschen einstellen können.
+
+Mit der Maus auf das Blöckchen in der Bildlaufleiste klicken. Wenn Sie das Blöckchen nach links schieben, wird der Joystick weniger empfindlich, schieben Sie es nach rechts, wird der Joystick empfindlicher. 
+
+
+
+
+
+
+ 
+
+
+
+Klicken Sie auf 
+OK,
+ um diese Einstellungen zu speichern. Sie kehren dann automatisch zum Menü 
+Optionen 
+zurück.
+
+
+
+
+
+
+
+ 
+
+
+
+Wenn Sie die Änderungen doch nicht übernehmen wollen, klicken Sie auf 
+Abbrechen. 
+Sie kehren dann zum Menü 
+Optionen
+ zurück und spielen mit den alten Einstellungen weiter.
+
+
+
+
+
+
+ Klicke auf 
+Einstellen
+.
+
+
+
+
+
+
+
+===== TOPIC 36: Spieler =====
+
+
+
+ 
+Spieler
+
+
+
+
+
+Hier sehen Sie eine Liste mit Namen von Spielern, die zu einem früheren Zeitpunkt eingegeben wurden. Wählen Sie einen Spieler aus, indem Sie ihn mit der Maus anklicken.
+
+
+
+
+
+
+
+
+Anschließend auf 
+OK
+ klicken, um mit diesem Spieler zu spielen.
+
+
+
+
+Sie können in diesem Menü auch neue Spieler eingeben oder Spieler aus der Liste löschen:
+
+
+
+
+
+
+
+
+Wenn Sie auf 
+Abbrechen
+ klicken, kehren Sie zum 
+Hauptmenü 
+zurück.
+
+
+
+
+===== TOPIC 37: Neue Spieler eingeben =====
+
+
+
+ Neue Spieler eingeben
+
+
+
+
+
+
+
+
+Die Schaltfläche 
+Neuer Spieler
+ anklicken und einen Namen eintippen.
+
+
+
+Mit einem Klick auf die Schaltfläche 
+OK
+ bestätigen. 
+ 
+
+
+
+
+===== TOPIC 38: Spieler entfernen =====
+
+
+
+ 
+Spieler entfernen
+
+
+
+Zuerst den Spieler anklicken, den Sie löschen wollen. 
+
+
+
+
+
+
+ 
+
+Klicken Sie anschließend auf die Schaltfläche 
+Entfernen
+. 
+
+
+
+
+
+Nun erscheint die Frage, ob Sie den Spieler wirklich löschen wollen. 
+
+
+
+
+
+
+
+
+Klicken Sie auf 
+OK
+, wenn Sie den Spieler wirklich löschen wollen.
+
+
+
+
+ 
+
+Wenn Sie auf 
+Abbrechen
+ klicken, kehren Sie zum 
+Spielermenü 
+zurück.
+
+
+
+
+===== TOPIC 39: Optionen-Menü =====
+
+
+
+ 
+Optionen-Menü
+
+
+
+
+
+Im Menü 
+Optionen 
+können Sie die verschiedenen Einstellungen innerhalb des Spiels ansehen und, wenn nötig, ändern. Um folgende Einstellungen geht es: 
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+Steuerung
+
+
+
+
+
+
+
+
+ 
+
+
+
+Anzeige
+
+
+
+
+
+
+ 
+
+
+
+Ton
+
+
+
+
+
+
+Bei 
+Steuerung
+ können Sie sehen, welche Steuerung zur Zeit aktiviert ist. Es gibt vier verschiedene Steuerungsarten: 
+
+
+
+
+Tastatur
+
+
+
+
+
+Joystick
+
+
+
+
+Gamepad
+
+
+
+
+Lenkrad
+
+
+
+
+
+
+Sie können die Steuerungsart ändern, indem Sie auf das Lämpchen neben der Steuerungsart Ihrer Wahl klicken. Diese ist nun 'aktiviert
+’
+.
+
+Sie können eine Tastatur, einen Joystick oder ein Lenkrad auch nach eigenen Wünschen einstellen. 
+
+
+
+
+
+
+ 
+
+
+Dazu klicken Sie zuerst auf die gewünschte Steuerungsart und dann auf die Schaltfläche 
+Einstellen.
+ Sie gehen dann automatisch zum nächsten Menü.
+
+
+
+
+
+ 
+
+
+Auf 
+OK
+ klicken, um weiterzugehen. 
+
+
+
+
+
+ 
+
+
+Wenn Sie auf 
+Abbrechen
+ klicken, kehren Sie zum 
+Hauptmenü 
+zurück.
+
+
+
+
+===== TOPIC 40: Anzeige einstellen =====
+
+
+
+ Anzeige einstellen
+
+
+
+
+
+ 
+
+
+
+
+
+Wenn Sie eine Videokarte mit 3D-Beschleunigung haben, wählen Sie dann 
+3D-Karte
+. 
+
+
+
+
+
+Die Standardeinstellung für die Anzeige steht auf 
+Normal
+.
+
+
+
+
+
+
+ 
+
+
+
+
+
+Wenn Sie auf 
+Erweitert 
+klicken, gelangen Sie zum Menü 
+‘
+Erweiterte Anzeige
+’
+. 
+
+
+
+
+Hier können Sie die erweiterten Einstellungen Ihrer Videokarte eingeben (Registerkarte 
+
+Allgemein
+
+) oder versuchen, Anzeigeprobleme zu lösen (Registerkarte 
+
+Probleme
+
+).
+
+
+
+
+
+===== TOPIC 41: Ton einstellen =====
+
+
+
+ Ton einstellen
+
+
+
+Hier können Sie die Lautstärke von 
+Musik
+, 
+Stimmen
+ und 
+Soundeffekten
+ einstellen. Dazu bewegen Sie mit der Maus das Blöckchen in der Bildlaufleiste nach links (leiser) oder nach rechts (lauter).
+
+
+
+
+
+===== TOPIC 42: Start-Info =====
+
+
+
+ Start-Info
+
+
+
+Hier sehen Sie die Einstellungen der Tasten, mit denen Sie im Spiel Ihren Wagen steuern. Sie können dieses Dialogfeld ausschalten, indem Sie im 
+Optionen
+-Menü durch Mausklick das Kästchen vor dem Text 
+‘
+Dieses Dialogfeld nicht mehr anzeigen
+’
+ mit einem Häkchen versehen.
+
+
+
+  Dies sind die Standardeinstellungen der Tasten:
+
+
+
+Gas geben:
+
+
+
+Pfeil nach oben
+
+Bremsen: 
+
+
+
+Pfeil nach unten
+
+Links:
+
+
+
+
+Pfeil nach links
+
+Rechts:
+
+
+
+
+Pfeil nach rechts
+
+Handbremse:
+
+
+
+Alt
+
+Hupe:
+
+
+
+
+Leertaste
+
+Turbo: 
+
+
+
+
+Ctrl (Strg)
+
+Kamera:
+ 
+
+
+
+1 - 4
+
+
+
+Armaturenbrett ein/aus 
+
+5
+
+Reset:
+
+
+
+Enter
+
+
+
+ 
+Klicken Sie auf 
+OK, 
+um weiterzugehen und das Rennen zu starten.
+
+
+
+
+===== TOPIC 43: Spielregeln =====
+
+
+
+ Spielregeln 
+
+
+
+Sie haben zwei Spielmöglichkeiten zur Auswahl:
+
+
+
+
+
+
+ 
+
+
+
+·
+
+die 
+Tour
+ 
+
+
+·
+
+Quick Race
+
+
+
+
+
+
+
+
+Tour
+
+In der 
+Tour
+ kämpfen Sie zusammen mit vier anderen ausgeflippten Mitgliedern des illegalen Autobahn Raser-Clubs um die Preisgelder und um ewigen Ruhm! Die 
+Tour
+ ist in neun verschiedene Etappen unterteilt. Das Rennen beginnt im niederländischen Strandbad Scheveningen und endet schließlich in Berlin. Die Organisation des Autobahnrennens macht ihre Wahl für die jeweils dazwischen liegenden Etappen von der Anwesenheit der Polizei abhängig.  
+
+Die Tour hat zwei verschiedene Etappentypen: 
+
+
+
+-
+
+Beim 
+Rennen
+ müssen Sie Ihre Gegner schlagen, indem Sie als Erster ins Ziel kommen. 
+
+
+
+
+-
+
+Bei der  
+Verfolgungsjagd 
+müssen Sie einen Checkpoint passieren und dürfen sich möglichst lange nicht von der Polizei schnappen lassen.
+
+
+
+
+Bei den Rennen-Etappen müssen Sie bestimmten 
+Qualifikationsanforderungen 
+entsprechen, damit Sie mit der nächsten Etappe weitermachen können. Die 
+Qualifikation 
+ist der Platz, den Sie mindestens erkämpfen müssen. Dieser hängt vom  
+Schwierigkeitsgrad
+ ab, den Sie gewählt haben.
+
+
+
+Wenn Sie einen zu niedrigen Platz belegt haben und daher den 
+Qualifikationsanforderungen 
+nicht entsprichen, beginnen Sie die gleiche Etappe noch einmal von vorn. 
+
+
+
+Bei den Verfolgungsetappen qualifizieren Sie sich für die nächste Etappe, wenn es Ihnen gelingt, sich für eine bestimmte Zeit nicht von Krüger und seinen Polizeikollegen schnappen zu lassen.
+
+
+Quick Race
+
+Im 
+Quick Race
+ können Sie selber einen Wagen und eine Etappe aussuchen und gegen vier Fahrer um die schnellste Zeit flitzen. Sie können das 
+Quick Race
+ natürlich auch zum Üben einer Etappe oder zum Ausprobieren eines der zur Verfügung stehenden Wagen verwenden.
+
+
+
+
+
+Bonus
+
+Wenn Sie in der 
+Tour
+ einen Charakter zu Ende gespielt haben und als Erster ins Ziel gekommen sind, dürfen Sie als Bonuspreis im 
+Quick Race
+ folgenden Wagen benutzen:
+
+
+
+
+
+ 
+
+
+
+den megastarken Flitzer von Krüger!
+
+
+
+
+
+
+
+
+===== TOPIC 44: Einstellungen =====
+
+
+
+ Einstellungen
+
+
+
+Spieler
+
+
+
+Den Namen, mit dem Sie spielen wollen, können Sie im 
+Spielermenü
+ einstellen. Dort sehen Sie eine Liste mit den Namen der Spieler, die schon zu einem früheren Zeitpunkt eingegeben wurden. Wählen Sie einen Namen aus der Liste, indem Sie ihn mit der Maus anklicken. Wenn Sie anschließend auf 
+OK
+ klicken, setzen Sie das Spiel mit diesem Spieler fort.
+Sie können in diesem Menü auch neue Spieler eingeben oder Spieler aus der Liste löschen
+
+
+
+
+
+
+
+
+Auf 
+Neuer Spieler
+ klicken, um einen Spieler hinzuzufügen. 
+Geben Sie einen Namen ein.
+
+
+
+
+
+
+Zur Bestätigung auf 
+OK 
+klicken.
+
+
+
+
+Um einen Spieler zu löschen, müssen Sie den entsprechenden Spieler erst anklicken. 
+
+
+
+
+
+
+
+Anschließend auf 
+Entfernen 
+klicken. 
+
+
+
+
+
+
+
+Nun erscheint die Frage, ob Sie den Spieler wirklich löschen wollen. 
+ 
+
+
+
+
+
+
+Klicken Sie auf 
+OK,
+ um den Spieler wirklich zu löschen.
+
+
+
+
+
+
+
+Im Menü 
+Optionen 
+können Sie die verschiedenen Einstellungen innerhalb des Spiels ansehen und, wenn nötig, ändern. Es geht um die Einstellungen 
+Steuerung
+, 
+Anzeige
+ und 
+Ton
+.
+
+
+
+
+Steuerung
+
+Bei Steuerung können Sie sehen, welche Steuerung zur Zeit aktiviert ist. Es gibt vier verschiedene Steuerungsarten: 
+
+- Tastatur 
+- Gamepad 
+- Joystick 
+- Lenkrad
+
+Sie können die Steuerungsart ändern, indem Sie auf das Lämchen neben der Steuerungsart Ihrer Wahl klicken. Diese ist nun 'aktiviert
+’
+.
+
+
+
+Sie können die 
+
+Steuerung
+
+ auch nach eigenen Wünschen einstellen. 
+
+
+Anzeige
+
+
+
+
+ 
+
+
+Wenn Sie eine Videokarte mit 3D-Beschleunigung haben, schalten Sie dann die 
+3D-Karte 
+an. 
+
+
+
+
+Die Standardeinstellung für die Anzeige steht auf 
+Normal
+.
+
+
+
+
+
+ 
+
+
+Durch Anklicken der Schaltfläche 
+Erweitert
+ gelangen Sie zum Menü  
+‘
+Erweiterte Anzeige
+’
+. 
+
+
+
+Hier können Sie die erweiterten Einstellungen Ihrer Videokarte eingeben (Registerkarte 
+Allgemein
+) oder versuchen, Anzeigeprobleme zu lösen (Registerkarte 
+Probleme
+).
+
+
+
+
+
+
+Ton
+
+Hier können Sie die Lautstärke von 
+Musik
+, 
+Stimmen
+ und 
+Soundeffekten
+ einstellen. Dazu bewegen Sie mit der Maus das Blöckchen in der Bildlaufleiste nach links (leiser) oder nach rechts (lauter).
+
+
+
+
+
+
+===== TOPIC 45: Steuerung einstellen =====
+
+
+Steuerung einstellen
+
+
+
+   
+
+Tastatur
+
+
+ 
+Klicken Sie im Menü 
+Optionen
+ auf 
+Einstellen
+.
+
+Sie kommen nun in die Maske, in der Sie die Tasten einstellen können. 
+
+Dies sind die Standardeinstellungen der Tasten:
+
+Gas geben:
+
+
+
+Pfeil nach oben
+
+Bremsen: 
+
+
+
+Pfeil nach unten
+
+Links:
+
+
+
+
+Pfeil nach links
+
+Rechts:
+
+
+
+
+Pfeil nach rechts
+
+Handbremse:
+
+
+
+Alt
+
+Hupe:
+
+
+
+
+Leertaste
+
+Turbo: 
+
+
+
+
+Ctrl (Strg)
+
+
+
+Kamera:
+ 
+
+
+1 - 4
+
+Reset:
+
+
+
+
+Enter
+
+Armaturenbrett ein/aus 
+
+
+5
+
+
+Wenn Sie mit der Maus auf eine dieser Standardtasten klicken, wählen Sie diese Taste und können Sie eine andere Tastenbelegung eingeben. 
+
+Achtung
+: Die Kamera und die Funktionen Reset und Armaturenbrett lassen sich 
+nicht
+ einstellen.
+
+Auf 
+OK
+ klicken, wenn alles nach Wunsch eingestellt ist.
+Auf 
+Standard
+ klicken, wenn Sie doch lieber wieder zu den Standardeinstellungen (siehe oben) zurück wollen.
+ 
+
+
+
+
+Auf 
+Abbrechen
+ klicken, wenn Sie die Änderungen doch nicht übernehmen wollen.
+
+
+Lenkrad einstellen
+
+
+ 
+Klicken Sie im Menü 
+Optionen
+ auf 
+Einstellen
+.
+
+Sie kommen nun in die Maske, in der Sie die Empfindlichkeit des Lenkrads nach Ihren Wünschen einstellen können.
+Mit der Maus auf das Blöckchen in der Bildlaufleiste klicken Wenn Sie das Blöckchen nach links schieben, wird das Lenkrad weniger empfindlich, schieben Sie es nach rechts, wird das Lenkrad empfindlicher. 
+
+
+
+
+Klicken Sie auf 
+OK,
+ um diese Einstellungen zu speichern. Klicken Sie auf 
+Abbrechen,
+ wenn Sie die Änderungen doch nicht übernehmen wollen.
+
+
+Joystick
+
+
+
+ 
+Klicken Sie im Menü 
+Optionen
+ auf 
+Einstellen
+.
+
+Sie kommen nun in die Maske, in der Sie die Empfindlichkeit des Joysticks nach Ihren Wünschen einstellen können.
+Mit der Maus auf das Blöckchen in der Bildlaufleiste klicken. Wenn Sie das Blöckchen nach links schieben, wird der Joystick weniger empfindlich, schieben Sie es nach rechts, wird der Joystick empfindlicher. 
+
+
+
+
+Klicken Sie auf 
+OK,
+ um diese Einstellungen zu speichern. Klicken Sie auf 
+Abbrechen,
+ wenn Sie die Änderungen doch nicht übernehmen wollen.
+
+
+
+
+
+===== TOPIC 46: Internet? =====
+
+
+
+ Internet?
+
+
+
+Wenn Sie hier auf 
+OK
+ klicken, wird Ihr Internetbrowser gestartet. Sie gehen dann automatisch zur Autobahn Raser-Site.
+
+
+
+
+
+
+
+
+===== TOPIC 47: Neuer Spieler =====
+
+
+
+ Neuer Spieler
+
+
+
+Wenn Sie einen neuen Spieler eingeben, beginnen Sie das Rennen wieder ganz von vorn. Auch Ihr Budget steht dann wieder auf null Euro!
+
+
+
+
+
+
+===== TOPIC 48: Spieler wirklich löschen? =====
+
+
+
+ Spieler wirklich löschen?
+
+
+
+Wenn Sie einen Spieler löschen, gehen die Daten ein für allemal verloren. Sie löschen dann also auch Daten für Budget, gefahrene Etappen, Rundenzeiten etc.
+
+
+
+
+
+
+
+
+
+
+
+===== TOPIC 49: Sieger Autobahn Raser =====
+
+
+Sieger Autobahn Raser
+
+
+
+Herzlichen Glückwunsch, Sie sind der Sieger! Sie haben Krüger abgeschüttelt und alle anderen weit hinter sich gelassen! 
+
+Als Bonuspreis wird nun der Wagen von Krüger aktiviert. Sie können jetzt im Quick Race mit diesem superstarken Flitzer fahren!
+
+
+
+
+
+
+
+===== TOPIC 50: Allgemeines =====
+
+
+
+ Allgemeines
+
+
+
+
+
+
+Spielregeln
+
+ 
+
+
+
+Einstellungen
+
+ 
+
+
+
+Steuerung einstellen
+
+ 
+
+
+
+Internet
+
+ 
+
+
+
+
+===== TOPIC 51:  =====

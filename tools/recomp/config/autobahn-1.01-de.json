@@ -1,0 +1,418 @@
+{
+ "build": "Autobahn Raser III 1.01 (German), spel.dat linked 2000-10-20 07:59:10 UTC",
+ "derived_from": "A2 Racer 4 tools/recomp/replacements.py through tools/match/translate.py",
+ "inputs": {
+  "spel_dat_sha256": "b44ca812adbf73213bf6e022af4a5e3fc938377ea6a8e8b736ffe2ede6dc9915",
+  "functions_csv_sha256": "890a7f97383d5c66efe267983d876d2e7f5449328a26072cdaec445bc5504c0a"
+ },
+ "functions": {
+  "_chkstk": {
+   "addr": "0x005A8C60",
+   "a2": "0x00559400",
+   "match": "function start, exact",
+   "note": "inline"
+  },
+  "__EH_prolog": {
+   "addr": "0x005AB01C",
+   "a2": "0x0055B39C",
+   "match": "function start, exact",
+   "note": "inline"
+  },
+  "__ftol": {
+   "addr": "0x005A7B64",
+   "a2": "0x00558524",
+   "match": "function start, exact",
+   "note": "inline"
+  },
+  "CxxThrowException": {
+   "addr": "0x005A8C1F",
+   "a2": "0x005593C0",
+   "match": "function start, exact",
+   "note": "hook"
+  },
+  "longjmp": {
+   "addr": "0x005AAD80",
+   "a2": "0x0055B100",
+   "match": "function start, exact",
+   "note": "hook"
+  },
+  "updateClock": {
+   "addr": "0x004AA0D0",
+   "a2": "0x004A6700",
+   "match": "function start, exact",
+   "note": "hook: frame clock"
+  },
+  "pauseBegin": {
+   "addr": "0x0044CF60",
+   "a2": "0x0044CA80",
+   "match": "function start, exact",
+   "note": "hook: pause and quit dialogs"
+  },
+  "hudDraw": {
+   "addr": "0x00485DB0",
+   "a2": "0x00484FC0",
+   "match": "function start, exact",
+   "note": "hook: HUD draw"
+  },
+  "playerShadow": {
+   "addr": "0x00443B70",
+   "a2": "0x00443770",
+   "match": "function start, exact",
+   "note": "hook: player shadow"
+  },
+  "setjmpGuardA": {
+   "addr": "0x00565360",
+   "a2": "0x0051E7A0",
+   "match": "function start, exact",
+   "note": "hook: qhull setjmp caller"
+  },
+  "setjmpGuardB": {
+   "addr": "0x0056E070",
+   "a2": "0x005251C0",
+   "match": "function start, exact",
+   "note": "hook: qhull setjmp caller"
+  },
+  "WinMain": {
+   "addr": "0x00458750",
+   "a2": "0x00458270",
+   "match": "function start, exact",
+   "note": "hook: WinMain"
+  },
+  "_CIacos": {
+   "addr": "0x005A7B90",
+   "a2": "0x00558550",
+   "match": "function start, exact-ordered",
+   "note": "inline"
+  },
+  "_CIasin": {
+   "addr": "0x005A96D0",
+   "a2": "0x00559E50",
+   "match": "function start, exact-ordered",
+   "note": "inline"
+  },
+  "_CIpow": {
+   "addr": "0x005A91C0",
+   "a2": "0x00559960",
+   "match": "function start, exact",
+   "note": "inline"
+  },
+  "_memset": {
+   "addr": "0x005AB380",
+   "a2": "0x0055B700",
+   "match": "function start, exact",
+   "note": "body"
+  },
+  "_memcpy": {
+   "addr": "0x005A7710",
+   "a2": "0x005580E0",
+   "match": "function start, exact-ordered",
+   "note": "body"
+  },
+  "_memmove": {
+   "addr": "0x005AB040",
+   "a2": "0x0055B3C0",
+   "match": "function start, exact-ordered",
+   "note": "body"
+  },
+  "_strrchr": {
+   "addr": "0x005A8EB0",
+   "a2": "0x00559650",
+   "match": "function start, exact",
+   "note": "body"
+  },
+  "_CIsinh": {
+   "addr": "0x005AA478",
+   "a2": "0x0055AAF8",
+   "match": "function start, exact-ordered",
+   "note": "inline"
+  },
+  "_CIcosh": {
+   "addr": "0x005AA482",
+   "a2": "0x0055AB02",
+   "match": "function start, exact-ordered",
+   "note": "inline"
+  },
+  "_CItanh": {
+   "addr": "0x005AA489",
+   "a2": "0x0055AB09",
+   "match": "function start, exact-ordered",
+   "note": "inline"
+  }
+ },
+ "guarded": [
+  {
+   "addr": "0x004597B0",
+   "a2": "0x00459280",
+   "match": "function start, exact",
+   "note": "particle function that catches its own exceptions"
+  },
+  {
+   "addr": "0x0045AA30",
+   "a2": "0x0045A500",
+   "match": "function start, exact-ordered",
+   "note": "particle function that catches its own exceptions"
+  },
+  {
+   "addr": "0x0045B2D0",
+   "a2": "0x0045ADA0",
+   "match": "function start, exact",
+   "note": "particle function that catches its own exceptions"
+  },
+  {
+   "addr": "0x0045C9D0",
+   "a2": "0x0045C4A0",
+   "match": "function start, exact-ordered",
+   "note": "particle function that catches its own exceptions"
+  },
+  {
+   "addr": "0x0045D2A0",
+   "a2": "0x0045CD70",
+   "match": "function start, exact-ordered",
+   "note": "particle function that catches its own exceptions"
+  },
+  {
+   "addr": "0x0045D6A0",
+   "a2": "0x0045D170",
+   "match": "function start, exact",
+   "note": "particle function that catches its own exceptions"
+  },
+  {
+   "addr": "0x0045E130",
+   "a2": "0x0045DC00",
+   "match": "function start, exact",
+   "note": "particle function that catches its own exceptions"
+  },
+  {
+   "addr": "0x0045E210",
+   "a2": "0x0045DCE0",
+   "match": "function start, exact",
+   "note": "particle function that catches its own exceptions"
+  },
+  {
+   "addr": "0x0045E340",
+   "a2": "0x0045DE10",
+   "match": "function start, exact",
+   "note": "particle function that catches its own exceptions"
+  },
+  {
+   "addr": "0x0045ECB0",
+   "a2": "0x0045E780",
+   "match": "function start, exact",
+   "note": "particle function that catches its own exceptions"
+  },
+  {
+   "addr": "0x0045F820",
+   "a2": "0x0045F2F0",
+   "match": "function start, exact-ordered",
+   "note": "particle function that catches its own exceptions"
+  },
+  {
+   "addr": "0x00460280",
+   "a2": "0x0045FD50",
+   "match": "function start, exact",
+   "note": "particle function that catches its own exceptions"
+  },
+  {
+   "addr": "0x004605A0",
+   "a2": "0x00460070",
+   "match": "function start, exact",
+   "note": "particle function that catches its own exceptions"
+  },
+  {
+   "addr": "0x004614C0",
+   "a2": "0x00460F90",
+   "match": "function start, exact-ordered",
+   "note": "particle function that catches its own exceptions"
+  },
+  {
+   "addr": "0x00461DD0",
+   "a2": "0x004618A0",
+   "match": "function start, exact-ordered",
+   "note": "particle function that catches its own exceptions"
+  },
+  {
+   "addr": "0x004626B0",
+   "a2": "0x00462180",
+   "match": "function start, exact-ordered",
+   "note": "particle function that catches its own exceptions"
+  }
+ ],
+ "resume_entries": [
+  {
+   "addr": "0x005653F7",
+   "a2": "0x0051E837",
+   "match": "instruction 51 of 0051e7a0->00565360 (exact)",
+   "note": "setjmp return address in qhull"
+  },
+  {
+   "addr": "0x0056E08D",
+   "a2": "0x005251DD",
+   "match": "instruction 10 of 005251c0->0056e070 (exact)",
+   "note": "setjmp return address in qhull"
+  }
+ ],
+ "extra_roots": [
+  {
+   "addr": "0x004490D0",
+   "a2": "0x00448CD0",
+   "match": "function start, exact",
+   "note": "called from the host"
+  },
+  {
+   "addr": "0x004585C0",
+   "a2": "0x004580E0",
+   "match": "function start, exact",
+   "note": "called from the host"
+  },
+  {
+   "addr": "0x0044D440",
+   "a2": "0x0044CF60",
+   "match": "function start, exact",
+   "note": "called from the host"
+  },
+  {
+   "addr": "0x0044D060",
+   "a2": "0x0044CB80",
+   "match": "function start, exact",
+   "note": "called from the host"
+  },
+  {
+   "addr": "0x00451CD0",
+   "a2": "0x004517F0",
+   "match": "function start, exact",
+   "note": "called from the host"
+  },
+  {
+   "addr": "0x0044E660",
+   "a2": "0x0044E180",
+   "match": "function start, exact",
+   "note": "called from the host"
+  },
+  {
+   "addr": "0x00458500",
+   "a2": "0x00458020",
+   "match": "function start, exact",
+   "note": "called from the host"
+  },
+  {
+   "addr": "0x004DD120",
+   "a2": "0x004C5E40",
+   "match": "function start, exact",
+   "note": "called from the host"
+  },
+  {
+   "addr": "0x004588E0",
+   "a2": "0x00458400",
+   "match": "function start, exact",
+   "note": "called from the host"
+  },
+  {
+   "addr": "0x0041C230",
+   "a2": "0x0041C150",
+   "match": "function start, exact",
+   "note": "called from the host"
+  },
+  {
+   "addr": "0x004586F0",
+   "a2": "0x00458210",
+   "match": "function start, exact",
+   "note": "called from the host"
+  },
+  {
+   "addr": "0x005653F7",
+   "a2": "0x0051E837",
+   "match": "instruction 51 of 0051e7a0->00565360 (exact)",
+   "note": "called from the host"
+  },
+  {
+   "addr": "0x0056E08D",
+   "a2": "0x005251DD",
+   "match": "instruction 10 of 005251c0->0056e070 (exact)",
+   "note": "called from the host"
+  },
+  {
+   "addr": "0x00565360",
+   "a2": "0x0051E7A0",
+   "match": "function start, exact",
+   "note": "called from the host"
+  },
+  {
+   "addr": "0x0056E070",
+   "a2": "0x005251C0",
+   "match": "function start, exact",
+   "note": "called from the host"
+  },
+  {
+   "addr": "0x00485DB0",
+   "a2": "0x00484FC0",
+   "match": "function start, exact",
+   "note": "called from the host"
+  },
+  {
+   "addr": "0x004E9FD0",
+   "a2": "0x004CE0D0",
+   "match": "function start, call-position",
+   "note": "called from the host"
+  },
+  {
+   "addr": "0x004E9F30",
+   "a2": "0x004CE030",
+   "match": "function start, call-position",
+   "note": "called from the host"
+  },
+  {
+   "addr": "0x00448730",
+   "a2": "0x00448330",
+   "match": "function start, exact",
+   "note": "called from the host"
+  },
+  {
+   "addr": "0x0042E550",
+   "a2": "0x0042E440",
+   "match": "function start, exact-ordered",
+   "note": "called from the host"
+  },
+  {
+   "addr": "0x004487A0",
+   "a2": "0x004483A0",
+   "match": "function start, exact",
+   "note": "called from the host"
+  },
+  {
+   "addr": "0x0042E5B0",
+   "a2": "0x0042E4A0",
+   "match": "function start, exact-ordered",
+   "note": "called from the host"
+  },
+  {
+   "addr": "0x004AA210",
+   "a2": "0x004A6840",
+   "match": "function start, exact",
+   "note": "called from the host"
+  },
+  {
+   "addr": "0x0044D280",
+   "a2": "0x0044CDA0",
+   "match": "function start, exact",
+   "note": "called from the host"
+  },
+  {
+   "addr": "0x00443B70",
+   "a2": "0x00443770",
+   "match": "function start, exact",
+   "note": "called from the host"
+  }
+ ],
+ "patches": [
+  {
+   "addr": "0x004E9248",
+   "a2": "0x004CD478",
+   "match": "instruction 60 of 004cd3b0->004e9180 (exact)",
+   "note": "owner's no-CD change (A2-Racer-4-Fixes part 7): the disc search returns instead of failing",
+   "original": "68b0",
+   "replacement": "EBB6",
+   "jump_target": "0x004E9200",
+   "jump_target_match": "instruction 36 of 004cd3b0->004e9180 (exact)"
+  }
+ ]
+}

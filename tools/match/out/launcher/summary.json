@@ -1,0 +1,13 @@
+{
+ "functions_a": 148,
+ "functions_b": 148,
+ "matched": 148,
+ "by_method": {
+  "exact": 117,
+  "exact-ordered": 31
+ },
+ "unmatched_a": 0,
+ "unmatched_b": 0,
+ "data_addresses": 226,
+ "data_agree": 226
+}

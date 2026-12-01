@@ -1,0 +1,45 @@
+
+/* ==== TOATimeSpinEdit.set_AppProp @ 004df368 ==== 
+ * signature: undefined __register TOATimeSpinEdit.set_AppProp(int * param_1, int * param_2)
+ * body: 004df368-004df408
+ * note: Name source: Delphi RTTI property accessor
+ */
+
+/* Name source: Delphi RTTI property accessor */
+
+void TOATimeSpinEdit_set_AppProp(int *param_1,int *param_2)
+
+{
+  undefined4 uVar1;
+  undefined4 *in_FS_OFFSET;
+  undefined4 uStack_11c;
+  code *pcStack_118;
+  code *pcStack_114;
+  byte local_110 [256];
+  int local_10;
+  int *local_c;
+  int *local_8;
+  
+  pcStack_114 = (code *)&stack0xfffffffc;
+  local_10 = 0;
+  pcStack_118 = thunk_FUN_004038d4;
+  uStack_11c = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_11c;
+  local_c = param_2;
+  local_8 = param_1;
+  uVar1 = FUN_00403398(param_2,(int)&PTR_TAppObjBase_vmt_000_004869f8);
+  if (((char)uVar1 == '\0') && (local_c != (int *)0x0)) {
+    FUN_00403168(*local_8,local_110);
+    FUN_00402d08(local_110,(byte *)"-.SetAppProp: anAppProp must be a TStringProp.");
+    FUN_00404050(&local_10,local_110);
+    FUN_00403e14(local_10);
+  }
+  FUN_0048fdd8((undefined4 *)local_8[0x8e],(int)local_c);
+  *in_FS_OFFSET = uStack_11c;
+  pcStack_114 = FUN_004df410;
+  pcStack_118 = (code *)0x4df408;
+  FUN_00403e30(&local_10);
+  return;
+}
+
+

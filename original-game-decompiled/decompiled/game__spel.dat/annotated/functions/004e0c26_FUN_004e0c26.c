@@ -1,0 +1,28 @@
+
+/* ==== FUN_004e0c26 @ 004e0c26 ==== 
+ * signature: undefined __stdcall FUN_004e0c26(int * param_1, COLORREF param_2)
+ * body: 004e0c26-004e0c2f
+ */
+
+void FUN_004e0c26(int *param_1,COLORREF param_2)
+
+{
+  int *piVar1;
+  int iVar2;
+  HDC unaff_ESI;
+  int unaff_retaddr;
+  
+  piVar1 = param_1;
+  FUN_004da500(param_1);
+  iVar2 = (**(code **)(*piVar1 + 0x44))(piVar1,&param_1);
+  if (iVar2 != 0) {
+    hardware(iVar2);
+                    /* WARNING: Subroutine does not return */
+    Fatal((byte *)s__s__d____error_getting_hdc_of_sc_0060bb7c);
+  }
+  SetPixel(unaff_ESI,unaff_retaddr,(int)param_1,param_2);
+  (**(code **)(*piVar1 + 0x68))(piVar1,unaff_ESI);
+  return;
+}
+
+

@@ -1,0 +1,66 @@
+{
+  "source": "original-game-decompiled/decompiled/game__ARaser3.exe/resources/ICON/ICON_1_1043.ico.raw",
+  "sourceSha256": "2704af1fc5873aeff289c1bb67c5e7729bf5d13b718039e1d239f29faf5388a1",
+  "sourceBytes": 2216,
+  "sourceImage": {
+    "width": 32,
+    "height": 32,
+    "bitsPerPixel": 8,
+    "format": "uncompressed paletted DIB plus 1-bit AND mask",
+    "transparentPixels": 272,
+    "opaquePixels": 752,
+    "rgbaSha256": "8f0d3d88e7330a8841aac22c1feefea71f30a80d96167aeda23cd40647fdab72"
+  },
+  "conversion": "Original palette RGB and binary transparency preserved. Nearest-neighbor pixel replication only; no smoothing, padding, redrawing, or synthesized detail. Original 32px DIB retained byte-for-byte inside ICO.",
+  "formats": {
+    "icon.png": {
+      "width": 512,
+      "height": 512
+    },
+    "icon.ico": {
+      "sizes": [
+        32,
+        48,
+        64,
+        128,
+        256
+      ]
+    },
+    "icon.icns": {
+      "records": [
+        {
+          "type": "ic08",
+          "size": 256
+        },
+        {
+          "type": "ic09",
+          "size": 512
+        },
+        {
+          "type": "ic10",
+          "size": 1024
+        }
+      ]
+    }
+  },
+  "outputs": {
+    "icon.png": {
+      "bytes": 6115,
+      "sha256": "af5c93596b3b10596d3c17b763ed8d25129c8ac70cd7ab4caf3e732f2ae9917e"
+    },
+    "icon.ico": {
+      "bytes": 8794,
+      "sha256": "499d386d80d16eadef7be57c4b16cfe54650fe5f531a1bed9d2322267ba00cfa"
+    },
+    "icon.icns": {
+      "bytes": 28647,
+      "sha256": "1830366e7716ced18ec5aa89e7010ef5ae27ef96f01f826e40e56af8345e6fa7"
+    }
+  },
+  "favicon": {
+    "path": "public/favicon.ico",
+    "source": "ARaser3.exe, GROUP_ICON 108 and ICON 1, language 1043",
+    "bytes": 2238,
+    "sha256": "3fac48672fb4a1a70c46f7c79debe134f0f9fd58af6481cb94aead64a9c0fb9a"
+  }
+}

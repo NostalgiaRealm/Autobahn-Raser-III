@@ -1,0 +1,1728 @@
+; Text extracted from LIESMICH.HLP by winhelp_to_text.py. Formatting, hotspots and pictures omitted.
+; WinHelp version 1.33, flags 0, internal files: |CF1, |CONTEXT, |CTXOMAP, |FONT, |KWBTREE, |KWDATA, |KWMAP, |SYSTEM, |TOPIC, |TTLBTREE, |bm0, |bm1
+
+
+===== TOPIC 1: Willkommen =====
+
+
+
+ 
+Willkommen
+
+
+
+
+Herzlichen Glückwunsch zum Kauf von Autobahn Raser 3.
+
+In dieser Datei werden die am häufigsten vorkommenden Probleme mit Autobahn Raser 3 behandelt. Wenn Sie hier keine Lösung für Ihr Problem finden, dann wenden Sie sich bitte an den Davilex-Helpdesk. 
+
+Darüber hinaus können Sie für die neuesten Produktinformationen unsere Website besuchen: 
+
+www.davilex.com
+
+.
+
+
+Microsoft DirectX 
+
+Autobahn Raser 3 ist für Microsoft DirectX 6.0 oder höher optimiert. 
+
+
+
+Für eine optimale Leistung von Autobahn Raser 3 empfehlen wir denn auch, die neuesten DirectX-Treiber zu installieren.
+
+
+
+
+
+
+===== TOPIC 2: Credits =====
+
+
+
+ 
+Credits
+
+
+
+
+
+MANAGER PRODUKTENTWICKLUNG
+
+Rudolf Wolterbeek-Muller
+
+
+PROJEKTLEITER
+
+Igor Frid 
+Michael Scholz
+
+
+PRODUKTDESIGN
+
+Byron Tik
+
+
+TECHNISCHE LEITUNG
+
+Jeroen Krebbers
+
+
+GRAFISCHE LEITUNG
+
+André van Rooyen 
+Bone Buddrus
+
+
+SPIELPROGRAMMIERUNG
+
+Cameron Rabelink
+Frits Broekhuis
+Jasja Glasbeek
+Jelle van der Beek
+Jeroen Krebbers
+Marcel Egtberts
+Mark van der Gugten
+
+
+REDAKTION
+
+Nineke van Lieren
+
+
+GRAFIKDESIGN
+
+
+
+Arne Goossens
+Bone Buddrus 
+Dirk Dobbert
+Gijs de Jong
+Hidde van Dijk 
+Jack Hageraats
+Kent Kuné 
+Marcel du Long
+Marco Kachel
+Pepijn Rijnders
+Ralf Schmäing
+
+
+
+Sandro Falcone
+ 
+
+
+
+MUSIK UND TON
+
+Mike van Dalm
+Nico Verrips
+
+
+QUALITÄTSKONTROLLE
+
+Didier Pippel
+Francois Rademakers
+Jan Molenaar
+
+
+PRODUKTMANAGER
+
+Marcus Keller
+
+
+
+ 
+
+
+
+
+
+
+
+===== TOPIC 3: Was soll ich tun, wenn ein Problem auftaucht? =====
+
+
+
+ 
+Was soll ich tun, wenn ein Problem auftaucht?
+
+
+
+Wenn es Probleme mit dem Programm gibt, dann sollten Sie zunächst mit Davi-Service nach einer Lösung suchen. Dieses Programm wurde speziell entwickelt, um maximale Hilfestellungen zu bieten und Fragen direkt zu beantworten. Wenn das Problem dann noch immer nicht zu lösen ist, können Sie mit Davi-Service einen Bericht erstellen, der dann an den Helpdesk gesandt werden kann. Der Helpdesk ist per E-Mail (wird vorrangig behandelt), per Post oder per Fax zu erreichen. Adresse und Faxnummer finden Sie in Davi-Service.
+
+
+
+Davi-Service starten
+
+
+
+Während der Installation wird Davi-Service automatisch auf der Festplatte Ihres PC installiert. Klicken Sie von Windows aus auf 
+Start
+ (links unten), wählen Sie anschließend 
+Programme
+, dann das Verzeichnis 
+Davilex 
+und schließlich das Symbol 
+Davi-Service
+.
+
+
+Achtung
+
+Nur Berichte, die aus Davi-Service stammen, werden vom Helpdesk behandelt!
+
+
+
+
+Verkauf und Informationen
+
+
+
+Zu allgemeinen Fragen über Davilex-Programme und für Bestellungen können Sie Informationen unter folgender Internetseite erhalten: 
+
+www.davilex.com 
+
+.
+
+
+
+
+
+
+===== TOPIC 4: Updates und Extras =====
+
+
+
+ 
+Updates und Extras
+
+
+
+
+Die letzten Neuigkeiten und eventuelle Updates von Autobahn Raser 3 befinden sich auf unserer Internetsite 
+
+www.davilex.de
+
+. Auch allgemeine Informationen über Davilex finden Sie hier.
+
+
+
+
+
+===== TOPIC 5: 3D-Karten =====
+
+
+
+ 
+3D-Karten
+
+
+
+
+Autobahn Raser 3 unterstützt die meisten 3D-Karten. Es gibt jedoch 3D-Karten, die nicht unterstützt werden.
+Die 3D-Karte muss folgenden Anforderungen entsprechen:
+
+
+
+
+·
+
+4 MB Speicherkapazität
+
+·
+
+DirectX Support
+
+
+
+
+Autobahn Raser 3 unterstützt unter anderem:
+
+
+
+·
+
+Voodoo-Serie
+
+·
+
+TNT-Serie
+
+
+
+
+Wenn Sie Schwierigkeiten mit Ihrer 3D-Karte haben, ist es ratsam, zuerst neue Treiberprogramme für die Karte zu installieren, siehe hierzu 
+
+Neue DirectX-Treiber
+
+.
+
+
+
+
+===== TOPIC 6: Spezielle PowerVR-Einstellungen =====
+
+
+
+ 
+Spezielle PowerVR-Einstellungen
+
+
+
+
+Um die PowerVR optimal zu nutzen, können spezielle Möglichkeiten eingestellt werden. Dabei sollten Sie folgendermaßen vorgehen.
+
+
+
+
+
+ACHTUNG! 
+Dies gilt nur für die PowerVR-Version 1.
+
+
+
+1.
+Nacheinander auf 
+Start/Einstellungen/Systemsteuerung
+ klicken.
+2.
+Anzeige doppelt anklicken.
+3.
+Registerblatt 
+PowerVR
+ anklicken.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       
+
+
+
+4.
+Erweitert anklicken.
+5.
+'Add Application Hints' anklicken.
+6.
+Eine Beschreibung der Anwendung eingeben, in diesem Fall Autobahn Raser 3.
+7.
+Mit Hilfe der Blättern-Schaltfläche (browse) die Datei 
+Autobahn Raser 3.exe 
+suchen. Sie befindet sich in der Mappe C:\Programme\Davilex\Autobahn Raser 3.
+8.
+
+Autobahn Raser 3.exe 
+anklicken und auf 
+Öffnen 
+klicken.
+9.
+Ein Häkchen bei folgenden Optionen setzen:
+
+
+
+§
+
+Enable PowerVR HAL
+
+§
+
+Dithering
+
+§
+
+Color Key
+
+
+
+Die folgende Option auf 
+None
+ stellen:
+
+
+
+§
+
+Override application sorting
+
+
+
+10.
+Auf 
+OK
+ klicken.
+11.
+Auf der Registerkarte 
+Bildschirm
+ noch einmal auf 
+OK
+ klicken.
+12.
+Jetzt kann Autobahn Raser 3 erneut gestartet werden. 
+
+
+
+
+===== TOPIC 7: CD nicht gefunden. Bitte CD ROM einlegen. =====
+
+
+
+ CD nicht gefunden. Bitte CD ROM einlegen.
+
+
+
+
+Diese Meldung kann in 2 verschiedenen Situationen erscheinen. Nachstehend werden die beiden Situationen beschrieben:
+
+
+Die Autobahn Raser 3-CD befindet sich nicht im CD-Player
+
+Bevor das Spiel gestartet wird, muss die CD von Autobahn Raser 3 im CD-Player eingelegt sein.
+
+
+Mehrere CD-Player
+
+Um Autobahn Raser 3 spielen zu können, muss die CD-ROM in den Master-CD-Player eingelegt sein. Wenn Sie nicht wissen, welcher Ihrer CD-Player der Master-Player ist, sollten Sie nacheinander die vorhandenen Player durchprobieren, bis Autobahn Raser 3 funktioniert.
+
+
+
+
+===== TOPIC 8: Error - ...Blt_surf_2_surf blitting error ( operation not supported) =====
+
+
+
+ 
+Error -  ...Blt_surf_2_surf blitting error 
+
+
+
+
+
+( operation not supported)
+
+
+
+Ihre Video-Treiber sind wahrscheinlich veraltet. Dieses Problem können Sie folgendermaßen lösen: 
+
+
+
+§
+
+Die Video-Treiber neu installieren.
+
+
+
+
+
+===== TOPIC 9: Allgemeines =====
+
+
+
+ 
+Allgemeines
+
+
+
+Autobahn Raser 3 verwendet DirectX von Microsoft. Damit das Programm optimal läuft, empfehlen wir, jeweils die neuesten Treiber für Video- oder Soundkarte zu benutzen.
+Wenn Sie glauben, dass Sie einen veralteten Treiber haben, dann lesen Sie auf der Homepage von Davilex den Abschnitt 'Treiber' Ihres Hardwarelieferanten.
+
+
+
+www.davilex.nl/de_nieuw/allgemein/drivers.htm
+
+ 
+
+
+Wenn die Treiber Ihrer Video- oder Soundkarte nicht dabei sind, dann gehen Sie direkt zur Homepage von DirectX unter 
+www.microsoft.com/directx
+. Dort finden Sie die neuesten Informationen über alle unterstützten Treiber.
+
+
+
+Videotreiber:
+
+
+www.microsoft.com/directx/pavilion/hardware/vidcardlist.htm
+
+ 
+
+Audiotreiber:
+
+
+www.microsoft.com/directx/pavilion/hardware/soundcardlist.htm
+
+ 
+
+
+
+
+===== TOPIC 10: Systemtipps: Einleitung =====
+
+
+
+
+ 
+Systemtipps
+
+
+
+
+Sie haben Probleme mit einem Davilex-Programm, die möglicherweise durch die sogenannte Fragmentierung der Festplatte und/oder bestimmte Einstellungen im PC verursacht werden.
+
+Bei der Benutzung des Computers wird die Festplatte immer in gewissem Maße ungewollt fragmentiert, das heisst, das Datenbestände weit verstreut auf der Festplatte gespeichert werden. Dadurch kann es vorkommen, dass Programme, die viele Daten von der Festplatte lesen oder schreiben, durch die dadurch auftretenden Leseverzögerungen nicht einwandfrei funktionieren. Durch eine regelmäßige Kontrolle der Festplatte des Computers können viele Probleme vermieden werden.
+
+
+
+
+
+
+1.
+
+
+Alle temporären Dateien aus dem Computer entfernen
+
+.
+
+
+2.
+
+
+Die Festplatte mit Hilfe des Programms Scandisk auf Fehler hin scannen.
+
+ 
+
+
+3.
+
+
+Die Festplatte defragmentieren
+
+.
+
+
+
+
+===== TOPIC 11: Alle temporären Dateien aus dem Computer entfernen =====
+
+
+
+ 
+Alle temporären Dateien aus dem Computer 
+
+
+
+entfernen
+
+
+
+1.
+Auf 
+Start/Beenden
+ gehen und  "Im MS-DOS-Modus neu starten" wählen.
+2.
+Folgenden Befehl eintippen:
+SET 
+auf 
+Enter
+ drücken.
+3.
+Es erscheint nun eine Liste mit den Einstellungen der PC-Konfiguration. Eine oder mehrere dieser Einstellungen geben die Verzeichnisse an, in denen die vorübergehenden Dateien gespeichert sind (z.B. C:\WINDOWS\TEMP).
+4.
+Zum richtigen Verzeichnis gehen, indem z.B.: 
+CD \WINDOWS\TEMP 
+eingetippt wird und auf 
+Enter
+ drücken.
+
+
+
+5.
+Alle überflüssigen temporären Dateien mit dem Befehl:
+DEL *.TMP 
+löschen und auf 
+Enter 
+drücken.
+6.
+Mit dem Befehl:
+EXIT 
+wieder zu Windows zurückkehren und auf 
+Enter 
+drücken.
+
+
+
+
+===== TOPIC 12: Die Festplatte mit Hilfe des Programms Scandisk auf Fehler hin scannen =====
+
+
+
+ 
+Die Festplatte mit Hilfe des Programms Scandisk auf Fehler hin scannen
+
+
+
+1.
+Start/Ausführen
+ 
+wählen und in der Befehlszeile:
+SCANDISK eingeben, auf 
+OK
+ drücken.
+2.
+Die Optionen "Intensiv" und "Fehler automatisch korrigieren", anschließend auf 
+Starten
+ drücken und die Anweisungen des Programms befolgen.
+
+
+
+
+===== TOPIC 13: Die Festplatte defragmentieren =====
+
+
+
+ 
+Die Festplatte defragmentieren
+
+
+
+1.
+Start
+ð
+Ausführen
+ wählen und 
+“
+DEFRAG
+”
+ 
+eingeben
+; 
+anschließend auf 
+OK
+ drücken. 
+
+
+
+
+Möglicherweise gibt das Programm an, dass Defragmentieren nicht notwendig ist, da nur ein kleiner Prozentsatz des Laufwerks (der Festplatte) defragmentiert ist. Wenn Sie die Festplatte jedoch nicht regelmäßig defragmentiert haben, empfiehlt es sich trotzdem, die Festplatte jetzt zu defragmentieren.
+Wenn mehrere Laufwerke in Ihrem Computer installiert sind, müssen Sie  
+DEFRAG
+ für jede dieser Festplatten durchführen.
+
+
+
+
+Achtung: 
+Sowohl die Überprüfung als auch die Defragmentierung können einige Zeit in Anspruch nehmen.
+
+
+
+
+Tipp:
+ Kontrollieren Sie die Anzahl der angegebenen Dateien unter 
+CONFIG.SYS:
+
+
+
+
+1.
+Start
+ð
+Ausführen
+ wählen und 
+“
+SYSEDIT
+”
+ eingeben. Anschließend mit 
+OK
+ bestätigen.
+
+
+
+2.
+Kontrollieren Sie die Anzahl der angegebenden DATEIEN in der Datei 
+CONFIG.SYS.
+ Wenn es weniger als 40 sind, empfehlen wir, diese Anzahl auf eine Zahl zwischen 40 und 80 zu erhöhen.
+
+
+
+
+===== TOPIC 14: Dein System erfüllt die minimalen Systemvoraussetzungen nicht =====
+
+
+
+ Dein System erfüllt die minimalen Systemvoraussetzungen nicht
+
+
+
+
+Kontrollieren Sie zuerst, ob das System den Mindest-Systemvoraussetzungen entspricht. Diese stehen unter anderem auf der Verpackung. 
+
+
+
+
+
+
+===== TOPIC 15: Es sind andere programme unter Windows aktiv =====
+
+
+
+ Es sind andere programme unter Windows aktiv
+
+
+
+
+Wenn gleichzeitig mit dem Spiel Autobahn Raser 3 andere Programme unter Windows laufen, wirkt sich dies negativ auf die (graphische) Leistung aus.
+
+
+
+
+
+===== TOPIC 16: Bildschirmauflösung ist nicht korrekt =====
+
+
+
+ 
+Bildschirmauflösung ist nicht korrekt
+
+
+
+
+Sie haben Probleme mit einem Produkt von Davilex Software, die wahrscheinlich auf die eingestellte Auflösung deines Bildschirms zurückzuführen sind. Das Problem ist wahrscheinlich behoben, wenn die Bildschirmeinstellung geändert wird. Dabei folgendermaßen vorgehen:
+
+
+
+1.
+Zu 
+Start/Einstellungen/Systemsteuerung/Anzeige
+ gehen und die Registerkarte 
+Einstellungen
+ wählen.
+2.
+Die Farbpalette auf "256 Farben", die Schriftart auf "kleine Schriftarten" und Auflösung auf "800 x 600 Pixel" einstellen.
+3.
+Auf 
+OK 
+klicken.
+
+
+
+
+===== TOPIC 17: Bildschirmeinstellungen sind nicht korrekt =====
+
+
+
+ 
+Bildschirmeinstellungen sind nicht korrekt
+
+
+
+
+Der Bildschirm kann folgendermaßen eingestellt werden:
+
+
+
+1.
+In der Task-Leiste auf die 
+Start
+-Schaltfläche klicken.
+2.
+Anschließend zu 
+Einstellungen/Systemsteuerung/Anzeige
+ gehen.
+3.
+Die Registerkarte 
+Einstellungen
+ wählen.
+4.
+Die Schaltfläche 
+Erweitert
+ wählen.
+5.
+Anschließend die Registerkarte 
+Bildschirm
+ wählen.
+6.
+Auf 
+Ändern
+ klicken.
+7.
+Den Typ Standardbildschirm und Super VGA 800 x 600 wählen.
+8.
+Auf 
+Übernehmen
+ und anschließend auf 
+OK
+ klicken.
+9.
+Den Computer neu starten.
+
+
+
+Achtung!
+ Wenn Sie den Bildschirm wie oben beschrieben einstellen, können Sie wahrscheinlich alle Möglichkeiten Ihres Bildschirms optimal ausnutzen. Lesen Sie für die richtigen Bildschirmeinstellungen die Gebrauchsanweisung des Bildschirms nach. Wichtig ist, dass der Bildschirm minimal auf SGVA 800 x 600 eingestellt wird.
+
+
+
+
+===== TOPIC 18: Bildschirmschoner ist nicht ausgeschaltet =====
+
+
+
+ 
+Bildschirmschoner ist nicht ausgeschaltet
+
+
+
+
+Wenn der Bildschirmschoner von Windows ausgeschaltet wird, lässt sich am besten untersuchen, ob die Probleme wirklich durch einen Konflikt zwischen der Software von Davilex und dem Bildschirmschoner verursacht werden.
+
+Zum Ausschalten des Bildschirmschoners folgendermaßen vorgehen:
+
+
+
+1.
+Auf 
+Start/Einstellungen/Systemsteuerung
+.
+2.
+Das Symbol 
+Anzeige
+ doppelt anklicken.
+3.
+Die Registerkarte 
+Bildschirmschoner
+ wählen.
+4.
+Anschließend im Fenster
+ 
+Bildschirmschoner 
+die Option 
+(Keinen)
+ 
+wählen.
+5.
+Auf die Schaltfläche 
+Übernehmen
+ und anschließend auf 
+OK
+ drücken.
+
+
+
+
+===== TOPIC 19: Das Bild flimmert =====
+
+
+
+ 
+Das Bild flimmert
+
+
+
+Wenn das Bild während des Spiels flimmert, können Sie das Problem folgendermaßen lösen:
+
+
+
+1.
+Gehen Sie zum Menü 
+Optionen
+ und klicken Sie unter 'Anzeige' auf 
+Einstellen
+.
+2.
+Wählen Sie anschließend die Registerkarte 
+Probleme
+.
+3.
+Schalten Sie die Option 'Bildwiederholungsfrequenz auf dem Bildschirm synchronisieren' ein, indem Sie mit der Maus auf das Kästchen vor dieser Zeile klicken.
+
+
+
+4.    Bestätigen Sie mit 
+OK
+.
+
+
+
+
+===== TOPIC 20: Die Raster sind nicht transparent =====
+
+
+
+ 
+Die Raster sind nicht transparent
+
+
+
+Manche 3D-Karten unterstützen keine transparenten Strukturen. Autobahn Raser 3 verwendet diese transparenten Strukturen unter anderem bei Bremsleuchten und Blaulicht. So können Sie die transparenten Strukturen ausschalten:
+
+
+
+1.
+Gehen Sie zum Menü 
+Optionen
+ und klicken Sie unter 'Anzeige' auf die Schaltfläche 
+Einstellen
+.
+2.
+Wählen Sie anschließend die Registerkarte 
+Probleme
+.
+3.
+Mit einem Mausklick auf das Kästchen vor dieser Zeile können Sie die Option 'Transparente Effekte an (nur 3D-Karte)' ausschalten. Das Häkchen verschwindet dann.
+4.
+Bestätigen Sie mit 
+OK
+.
+
+
+
+
+===== TOPIC 21: Video-einstellungen sind nicht korrekt =====
+
+
+
+ Video-einstellungen sind nicht korrekt
+
+
+
+Wenn das Spiel langsam ist, kann das auch ein einer zu hohen Videoeinstellung liegen. Sie haben im Menü O
+ptionen
+ unter 'Anzeige' die Auflösung 
+Hoch
+ oder 
+3D-Karte
+ gewählt. Für die Einstellung 
+Hoch
+ brauchen Sie einen sehr schnellen PC und für die Option 
+3D-Karte
+ benötigen Sie eine spezielle 3D-Karte. Versuchen Sie, mit einer niedrigeren Auflösung zu spielen. Stellen Sie dazu im Menü 
+Optionen
+ die Einstellung der Auflösung auf 
+Niedrig.
+
+
+
+
+
+===== TOPIC 22: Ändern der Einstellung Hardware-Beschleunigung des Bildschirms =====
+
+
+
+ 
+Ändern der Einstellung Hardware-Beschleunigung des Bildschirms
+
+
+
+
+Die Einstellung Hardware-Beschleunigung kann folgendermaßen geändert werden: 
+
+
+
+1.
+
+Start/Einstellungen/Systemsteuerung
+ wählen.
+2.
+Auf das Symbol 
+System
+ doppelklicken.
+3.
+Auf die Registerkarte 
+Leistungsmerkmale
+ klicken und anschließend 
+Grafik
+ wählen.
+4.
+Den Schieberegler Hardware-Beschleunigung verschieben, bis er sich rechts in der Position 
+Keine
+ befindet (das ist die Grundeinstellung der Beschleunigungsfunktion). 
+5.
+Auf 
+OK
+ klicken und 
+Beenden
+ wählen.
+6.
+Bei der Frage, ob der Computer neu gestartet werden soll, auf 
+Ja
+ klicken. 
+
+
+
+Nach dem Neustart des Computers kann das Programm ohne Probleme gestartet werden. 
+
+
+
+
+
+===== TOPIC 23: Warum habe ich nach der Einstellung von DirectX in Windows kein Bild mehr? =====
+
+
+
+ 
+Warum habe ich nach der Einstellung von DirectX in Windows kein Bild mehr?
+
+
+
+
+Wahrscheinlich sind die Treiberprogramme für die Videokarte veraltet und arbeiten nicht gut mit DirectX zusammen. Sie sollten neue Treiberprogramme installieren. Falls Sie diese Treiberprogramme nicht finden, können Sie die originalen Treiberprogramme für Ihre Videokarte wie folgt wiederherstellen:
+
+
+
+1.
+Die CD-ROM in den CD-Player einlegen.
+2.
+Zu 
+Start/Ausführen
+ gehen. 
+3.
+In der Befehlszeile: 
+X:\dxsetup\dxsetup.exe 
+eingeben. X: steht dabei für den Buchstaben, den der CD-Player in Ihrem System hat (z.B. C:). 
+4.
+Nun erscheint ein Fenster mit u.a. der Schaltfläche 
+Bildschirm-Treiberprogramm wiederherstellen. 
+Diese Schaltfläche anklicken und die weiteren Anweisungen des Programms befolgen.
+
+
+
+
+===== TOPIC 24: Warum sehe ich ein ruckelndes oder schwarzes Bild während des Spiels? =====
+
+
+
+ 
+Warum sehe ich ein ruckelndes oder schwarzes Bild während des Spiels?
+
+
+
+
+Nach dem Start des Davilex-Programms wird das Bild schwarz oder es ist nur ein Muster mit Wellenlinien auf einem schwarzen Hintergrund sichtbar. 
+
+
+
+
+Dieses Problem entsteht dadurch, dass das mit dem Programm mitgelieferte Windows-Treiberprogramm DirectX die Bildwiederholung des Bildschirms anpasst.
+
+Dieses Problem kann auf zwei verschiedene Arten gelöst werden:
+
+
+
+
+1.
+
+
+Ändern der Bildwiederholung.
+
+ 
+
+
+2.
+
+
+Ändern der Einstellung Hardware-Beschleunigung des Bildschirms
+
+.
+
+
+
+
+===== TOPIC 25: Änderung der Bildwiederholung =====
+
+
+
+ 
+Änderung der Bildwiederholung
+
+
+
+
+Die Bildwiederholung lässt sich nicht bei allen Video-Treiberprogrammen einstellen. Ist die Einstellung der Bildwiederholung beim Bildschirm nicht möglich, befolgen Sie die Anweisungen unter dem Punkt 
+
+„Ändern der Hardware-Beschleunigung"
+
+.
+
+Um festzustellen, ob Ihr Video-Treiberprogramm die Möglichkeit zur Einstellung der Bildwiederholfrequenz  bietet, gehen Sie wie folgt vor:
+
+
+
+1.
+
+Start/Einstellungen/Systemsteuerung
+ wählen.
+2.
+Auf das Symbol 
+Anzeige
+ doppelklicken und anschließend die Registerkarte 
+Einstellungen
+ wählen.
+3.
+Die Schaltfläche (Bildschirmtyp
+) Konfiguration andern
+ anklicken und die Registerkarte 
+Ändern
+ wählen.
+
+
+
+ANMERKUNG
+: Wenn Sie Microsoft Windows 95 OEM Service-Version 2 (OSR2) benutzen, auf 
+Erweitert 
+klicken, anschließend auf die Registerkarte 
+Grafikkarte
+. Wenn Sie Microsoft 98 verwenden, auf 
+Weitere Optionen
+ und anschließend auf die Registerkarte 
+Grafikkarte 
+klicken.
+
+
+
+
+Wenn keine Registerkarte 
+Grafikkarte
+ sichtbar ist, die Anweisungen 
+
+"Ändern der Hardware-Beschleunigung"
+
+ befolgen. Wenn eine Eingabezeile Bildfrequenz sichtbar ist, kann diese von Hand an den Bildschirm angepasst werden.
+
+Die Bildfrequenz kann folgendermaßen von Hand geändert werden:
+
+
+
+1.
+
+Start/Einstellungen/Systemsteuerung
+ wählen.
+2.
+Das Symbol 
+Anzeige
+ anklicken und die Registerkarte 
+Einstellungen
+ wählen.
+3.
+Auf die Schaltfläche (Bildschirmtyp)
+ Konfiguration ändern
+ klicken und anschließend die Registerkarte 
+Ändern
+ wählen.
+4.
+Auf der Registerkarte 
+Grafikkarte
+ in der Eingabezeile 
+‘
+Bildfrequenz
+’
+ für 
+Standardwerte Grafikkarte 
+wählen und auf 
+OK
+ klicken.
+5.
+Auf die Frage hin, ob die Einstellung getestet werden soll, auf 
+OK
+ klicken. 
+
+
+
+6.
+Wenn die Einstellung einwandfrei funktioniert, auf 
+Ja
+ klicken, um die Einstellung zu speichern. Wenn die Einstellung nicht einwandfrei funktioniert, auf 
+Nein
+ klicken und die Schritte in 
+
+"Ändern der Hardware-Beschleunigung"
+
+befolgen. 
+7.
+Auf 
+OK
+ klicken und die Maske Systemsteuerung schließen.
+
+
+
+
+===== TOPIC 26: Nach der Installation startet das Programm nicht richtig =====
+
+
+
+ 
+Nach der Installation startet das Programm nicht richtig
+
+
+
+Um dieses Problem zu lösen, muss DirectX erneut installiert werden. Dabei folgendermaßen vorgehen:
+
+
+
+1.
+Die  CD-ROM in den CD-Player einlegen.
+2.
+Zu 
+Start/Ausführen
+ gehen.
+3.
+In die Befehlszeile eingeben:
+X:\dxsetup\dxsetup.exe 
+(X steht für den Buchstaben des CD-Players) 
+und auf 
+OK
+ klicken.
+4.
+Das Setup-Programm von DirectX wird nun gestartet. 
+5.
+Die Option 
+DirectX erneut installieren
+ wählen.
+
+
+
+
+Achtung!
+ Während der Installation kann die Meldung erscheinen, dass ältere Treiberprogramme im System vorhanden sind. Auf die Frage, ob diese überschrieben werden sollen, mit 
+Ja
+ antworten. 
+
+
+
+
+6.
+Durch Anklicken von 
+OK
+ Windows neu starten.
+
+
+
+
+===== TOPIC 27: Welche Version der Treiberprogramme für die Videokarte ist installiert? =====
+
+
+
+ 
+Welche Version der Treiberprogramme für die Videokarte ist installiert?
+
+
+
+
+Um die richtigen Treiberprogramme für die Videokarte finden zu können, muss man wissen, welche Videokarte eingebaut ist und welche Version des Treiberprogramms installiert ist. Dies kann folgendermaßen kontrolliert werden: 
+
+
+
+1.
+Auf 
+Start/Einstellungen/Systemsteuerung
+ gehen.
+2.
+Auf das Symbol 
+System 
+doppelklicken.
+3.
+Auf die Registerkarte 
+Gerätemanager 
+klicken.
+4.
+Die Liste 
+Bildschirm 
+öffnen (auf 
+[+] 
+klicken).
+5.
+Den darunter angegebenen Bildschirm anklicken und auf 
+Eigenschaften 
+klicken.
+6.
+In der Registerkarte 
+Allgemein 
+stehen nun Marke und Typ der Videokarte. Notieren Sie diese.
+7.
+Auf die Registerkarte 
+Treiber 
+klicken.
+
+
+
+8.
+Hier Datum und Versionsnummer notieren.
+
+
+
+
+Nun verfügen Sie über alle erforderlichen Informationen, um neue Treiberprogramme finden zu können. Mit diesen Informationen können Sie sich mit dem Händler oder Hersteller der Videokarte in Verbindung setzen, um zu kontrollieren, ob Sie die neueste Version der Treiberprogramme besitzen. Die Treiberprogramme können meistens kostenlos von der Internetsite des Herstellers und/oder Händlers der Videokarte heruntergeladen werden.
+
+
+
+
+
+
+===== TOPIC 28: Während des Spiels treffe ich nur auf wenige andere Verkehrsteilnehmer =====
+
+
+
+ 
+Während des Spiels treffe ich nur auf wenige andere Verkehrsteilnehmer
+
+
+
+
+Die Zahl anderer Verkehrsteilnehmer, die im Spiel unterwegs sind, hängt von der Geschwindigkeit des PC, der Qualität der Grafikkarte und der freien Speicherkapazität ab.
+
+Wenn das Spiel in einer niedrigeren Auflösung gespielt wird, wird das System nicht so stark belastet.
+Die Auflösung kann folgendermaßen angepasst werden:
+
+
+
+1.
+Das Programm starten.
+2.
+Im Menü 
+Optionen
+ wählen.
+3.
+Unter den zu spielenden 
+Bildschirmeinstellung
+ eine niedrigere Auflösung wählen. Die Wahl mit 
+OK
+ bestätigen. 
+
+
+
+
+===== TOPIC 29: Während des Spielens des Programms gibt es Probleme mit der Tonwiedergabe =====
+
+
+
+ 
+Während des Spielens des Programms gibt es Probleme mit der Tonwiedergabe
+
+
+
+Während des Spielens des Programms gibt es Probleme mit der Tonwiedergabe. Installieren Sie den Treiber der Soundkarte neu.
+
+
+Version der DirectX Audio-Treiber
+
+Um die richtigen Treiberprogramme für die Soundkarte finden zu können, müssen Sie wissen, welche Soundkarte und welche Version der Treiberprogramme (Treiber) installiert ist.
+
+Um das herauszufinden, folgendermaßen vorgehen.
+
+
+
+1.
+Auf 
+Start/Einstellungen/Systemsteuerung 
+klicken.
+2.
+Auf 
+System 
+doppelklicken.
+3.
+Die Registerkarte 
+Gerätemanager 
+anklicken.
+4.
+Die Liste 'Audio-, Video- und Gamecontroller' öffnen (auf [+] klicken).
+5.
+Die darunter angegebene Soundkarte anklicken und auf 
+Eigenschaften
+ klicken.
+6.
+In der Registerkarte 
+Allgemein 
+stehen nun Marke und Typ der Soundkarte. Notieren Sie diese. 
+7.
+Auf die Registerkarte 
+Treiber 
+klicken.
+
+
+
+8.
+Das angegebene Datum und die Version notieren.
+
+
+
+
+Nun verfügen Sie über die erforderlichen Informationen, um neue Treiberprogramme finden zu können.
+
+
+
+
+
+===== TOPIC 30: Warum funktioniert nach der Installation von DirectX der Ton unter Windows 95/98 nicht mehr? =====
+
+
+
+ 
+Warum funktioniert nach der Installation von DirectX der Ton unter Windows 95/98 nicht mehr?
+
+
+
+Das Programm benutzt DirectX. Während der Installation des Programms wird auch DirectX installiert. Während des Installationsvorgangs von DirectX werden unter anderem neue (andere) Treiberprogramme für die Soundkarte installiert. Anscheinend arbeiten diese neuen Treiberprogramme nicht gut mit der Soundkarte des Computers zusammen.
+
+Die meisten Hersteller von Soundkarten halten neue Treiberprogramme (angepasst an die neueste Version von DirectX) auf dem Internet bereit. Auch Ihr Hardwarehändler kann Ihnen ein neues Treiberprogramm besorgen.
+
+
+
+Siehe auch:
+
+
+
+
+Während_des Spielens des Programms gibt es Probleme mit der Tonwiedergabe
+
+ 
+
+
+Neue DirectX-Treiber
+
+ 
+
+Wenn keine neuen Treiberprogramme erhältlich sind, können Sie die originalen Treiberprogramme für die Soundkarte wieder auf dem Computer installieren.
+Dabei gehen Sie folgendermaßen vor:
+
+
+
+1.
+Die CD-ROM in den CD-Player einlegen.
+2.
+Über 
+Start/Ausführen
+ das Fenster 
+Ausführen
+ öffnen.
+3.
+In der Befehlszeile eingeben: 
+X:\DXSETUP\DXSETUP
+(X steht hier für den Buchstaben des CD-Laufwerks)
+und auf 
+OK
+ klicken.
+4.
+Auf die Schaltfläche 
+Audiotreiber 
+wiederherstellen klicken und die Anweisungen des Setup-Programms befolgen.
+5.
+Nun erscheint ein Fenster mit u.a. der Schaltfläche 
+Bildschirm-Treiber
+ wiederherstellen. Diese Schaltfläche anklicken und die weieteren Anweisungen des Programms befolgen.
+
+
+
+
+Um die richtigen Treiberprogramme für die Soundkarte finden zu können, ist es wichtig zu wissen, welche Soundkarte eingebaut ist und welche Version des Soundkarten-Treiberprogramms (Treiber) installiert ist.
+
+
+
+
+Mit diesen Informationen können Sie sich mit dem Händler oder Hersteller der Soundkarte in Verbindung setzen, um zu kontrollieren, ob Sie die neueste Version der Treiberprogramme besitzen. Die Treiberprogramme können meistens kostenlos von der Internetsite des Herstellers und/oder Händlers der Soundkarte heruntergeladen werden. 
+
+
+
+
+
+===== TOPIC 31: Die Steuerung mit Hilfe eines Gamepad funktioniert nicht oder nicht gut =====
+
+
+
+ 
+Die Steuerung mit Hilfe eines Gamepad funktioniert nicht oder nicht gut
+
+
+
+
+Wahrscheinlich liegt die Ursache des Problems darin, dass das Gamepad nicht (korrekt) unter Windows 95 kalibriert wurde. Wenn dieser Schritt nachgeholt wird, lässt sich das Problem beheben.
+
+Dazu folgendermaßen vorgehen:
+
+
+
+1.
+Auf 
+Start/Einstellungen/Systemsteuerung
+ gehen und dort die Option Spielsteuerungen wählen. 
+2.
+Hier auf 
+Übernehmen
+ klicken (dabei darauf achten, dass das richtige Gamepad gewählt wird). 
+3.
+Das richtige Gamepad anklicken und auf 
+Eigenschaften
+ klicken. 
+4.
+Bei Einstellungen auf 
+Kalibrieren
+ klicken. 
+5.
+Die Anweisungen auf dem Bildschirm befolgen.
+
+
+
+
+===== TOPIC 32: Die Steuerung mit Hilfe eines Lenkrads funktioniert nicht oder nicht gut =====
+
+
+
+ 
+Die Steuerung mit Hilfe eines Lenkrads funktioniert nicht oder nicht gut
+
+
+
+
+Wenn das Lenkrad nicht oder nicht gut funktioniert, kann das 2 Ursachen haben.
+Das Lenkrad ist entweder nicht unter Windows kalibriert oder Sie haben das Lenkrad bewegt, nachdem Sie im Spielmenü auf Start gedrückt haben. Im folgenden ist beschrieben, wie sich dieses Problem lösen lässt.
+
+
+Lenkrad kalibrieren
+
+Das Lenkrad muss erst in Windows kalibriert werden, bevor es benutzt werden kann. Dazu folgendermaßen vorgehen:
+
+
+
+1.
+Auf 
+Start/Einstellungen/Systemsteuerung
+ klicken.
+
+2.
+Spielsteuerungen 
+wählen.
+3.
+Auf 
+Übernehmen
+ klicken und den richtigen Lenkradtyp wählen (achten Sie darauf, dass Sie den richtigen Lenkradtyp wählen) und auf 
+OK
+ klicken.
+4.
+Auf 
+Eigenschaften
+ klicken, in der Registerkarte 
+Einstellungen
+ kann das Lenkrad mit Hilfe der Schaltfläche 
+Kalibrieren 
+richtig eingestellt werden.
+5.
+Die Anweisungen auf dem Bildschirm befolgen. Mit Hilfe der Registerkarte 
+Testen
+ kann das Lenkrad nun getestet werden. 
+
+
+
+In diesem Zusammenhang sollte auch die Gebrauchsanweisung des Lenkrads hinzugezogen werden.
+
+
+
+
+
+===== TOPIC 33: Fehlermeldung: Die Bildschirmeinstellungen konnten nicht angepasst werden =====
+
+
+
+ 
+Fehlermeldung: Die Bildschirmeinstellungen konnten nicht angepasst werden
+
+
+
+
+Dieses Problem können Sie auf folgende Weise lösen:
+
+
+
+1.
+Start
+ð
+Einstellungen
+ð
+Systemsteuerung 
+wählen.
+
+2.
+Auf das Symbol 
+Bildschirm
+ doppelklicken und anschließend 
+Einstellungen
+ wählen.
+3.
+Die Bildschirmauflösung auf 
+800 x 600
+ einstellen, indem Sie mit dem Mauszeiger auf das Schiebeblöckchen in der Bildlaufleiste bei 'Auflösung' klicken und es anschließend nach links oder rechts schieben.
+4.
+Die 'Farbpalette' (neben dem Bereich 'Auflösung' auf 
+High Color (16 Bit)
+ einstellen.
+
+
+
+5.
+Auf 
+Übernehmen 
+klicken.
+6.
+Auf 
+OK
+ klicken, um die Änderung durchzuführen. Der Bildschirm wird kurzzeitig schwarz.
+7.
+Wenn die Einstellung korrekt ist, auf 
+OK
+ klicken, um die Einstellung zu speichern. Anschließend die Maske Systemsteuerung schließen. Wenn die Einstellung nicht korrekt funktioniert, auf 
+Abbrechen
+ klicken.
+
+
+
+
+===== TOPIC 34: Die Anzeige während des Spiels ist zu dunkel =====
+
+
+
+ 
+Die Anzeige während des Spiels ist zu dunkel
+
+
+
+
+Ein bekanntes Problem ist eine zu dunkle Anzeige auf mancher 3D-Hardware, wodurch das Spiel sich nicht mehr so leicht spielen lässt. Es gibt folgende Möglichkeiten, dieses Problem zu lösen:
+
+
+Helligkeit erhöhen über das Windows Start-Menü:
+
+
+
+1.
+Start
+ð
+Einstellungen
+ð
+Systemsteuerung
+ð
+Anzeige
+ wählen
+
+
+
+Wenn Ihr Computer mit 3D-Hardware ausgestattet ist, können Sie hier die Helligkeit einstellen. Meistens geschieht dies mit Hilfe von Schiebereglern. Wenn Sie im 3D-Modus ein helleres Bild haben möchten, müssen Sie alle drei Farben gleichmäßig anpassen. Je weiter der Farb-Schieberegler nach rechts bewegt wird, desto intensiver werden die Farben. 
+
+Für mehr Informationen lesen Sie in der PC-Dokumentation nach oder erkundigen Sie sich bei Ihrem PC-Lieferanten.
+
+
+Hellligkeit im Autobahn Raser 3 selbst erhöhen
+
+
+
+Dazu können Sie während des Spiels auf 
+[Esc] 
+drücken und anschließend bei 
+Anzeige
+ð
+Helligkeit 
+eine höhere Helligkeit einstellen.
+
+
+Achtung
+: Das Einstellen der Helligkeit nimmt einige Zeit in Anspruch.
+
+
+
+
+===== TOPIC 35: Error-…could not create surface (application out of free memory) =====
+
+
+
+ 
+Error-…could not create surface (application out of free memory)
+
+
+
+Diese Meldung kann zwei verschiedene Ursachen haben. Möglicherweise gibt es ein Problem mit dem virtuellen Arbeitsspeicher (
+Virtual Memory
+). Es kann auch sein, dass Sie keine 
+3D-Karte 
+installiert, aber im Menü 
+Optionen
+ diese Einstellung gewählt haben. Im folgenden sehen Sie, wie diese Probleme zu lösen sind.
+
+
+
+
+
+Virtual Memory
+
+Windows arbeitet mit einem virtuellen Arbeitsspeicher (Virtual Memory). Sobald Autobahn Raser 3 gestartet wird, wird alles, was in diesem Moment im Speicher des PC steht, in den virtuellen Arbeitsspeicher geschrieben. Wahrscheinlich ist die Festplatte, auf die diese Datei platziert wird, voll (meistens C:\). Es müssen mindestens 100 MB frei sein, um Autobahn Raser 3 spielen zu können. Ist das nicht der Fall, sollten Sie versuchen, ein wenig Platz auf der Festplatte frei zu machen.
+
+
+
+
+So können Sie kontrollieren, ob auf Ihrer Festplatte noch genügend Platz frei ist:
+
+
+
+1.
+Auf das Symbol 
+Arbeitsplatz
+ auf der Benutzeroberfläche klicken.
+2.
+Wählen Sie die Festplatte (meistens C:\).
+3.
+Gehen Sie zu 
+Datei
+ und wählen Sie 
+Eigenschaften
+ (oder klicken Sie auf die rechte Maustaste und wählen Sie 
+Eigenschaften
+).
+4.
+Hier können Sie sehen, wieviel freien Speicherplatz Sie noch haben.
+
+
+
+3D-Karte
+
+Sie haben im Menü 
+Optionen 
+die Einstellung 3D-Karte gewählt. Ihre 3D-Karte wird von DirectX nicht richtig unterstützt oder es ist in Ihrem System keine 3D-Karte installiert (dies ist ein zusätzliches 'Add-on' für Ihren PC). Schalten Sie im Menü 
+Optionen
+ die Einstellung 3D-Karte aus und wählen Sie statt dessen die Einstellung 
+Normal
+. Starten Sie jetzt Autobahn Raser 3 neu.
+
+
+
+
+===== TOPIC 36: Neue DirectX-Treiber =====
+
+
+
+ 
+Neue DirectX-Treiber
+
+
+
+
+Wir empfehlen, die neuesten Treiberprogramme des Herstellers Ihrer Grafik- oder Soundkarte zu verwenden. Im Verzeichnis ‚Helpdesk
+’
+ der Autobahn Raser 3-CD-ROM stehen einige Treiberprogramme für die am häufigsten verwendeten Video- und Soundkarten zur Verfügung.
+
+Sollten die Treiberprogramme Ihrer Video- oder Soundkarte nicht darunter sein, finden Sie auf der Internetseite 
+
+http://www.winfiles.com
+
+ mehr Informationen darüber, wo die neuesten Informationen zu allen bekannten Treiberprogrammen zu finden sind. 
+
+
+
+
+Bevor Sie sich auf die Suche nach neuen Treiberprogrammen begeben, müssen Sie jedoch wissen, welche Version Ihre bestehenden Treiberprogramme haben. Wie Sie das herausfinden, steht bei 
+
+
+Welche Version der Treiberprogramme für die Videokarte ist installiert?
+
+
+
+
+
+
+
+
+===== TOPIC 37:  =====
+
+
+
+===== TOPIC 38:  =====

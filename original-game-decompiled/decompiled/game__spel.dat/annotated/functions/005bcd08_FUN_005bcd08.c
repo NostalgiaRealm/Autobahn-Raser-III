@@ -1,0 +1,15 @@
+
+/* ==== FUN_005bcd08 @ 005bcd08 ==== 
+ * signature: undefined __cdecl FUN_005bcd08(PEXCEPTION_RECORD param_1, PVOID param_2, undefined4 param_3, undefined4 param_4)
+ * body: 005bcd08-005bcd11
+ */
+
+void __cdecl
+FUN_005bcd08(PEXCEPTION_RECORD param_1,PVOID param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  FUN_005a73ad(param_1,param_2,param_3,param_4);
+  return;
+}
+
+

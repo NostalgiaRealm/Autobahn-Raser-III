@@ -1,0 +1,22 @@
+
+/* ==== TfrmProblemSolver.btnEMailClick @ 004fd4fc ==== 
+ * signature: undefined TfrmProblemSolver.btnEMailClick(void)
+ * body: 004fd4fc-004fd521
+ * note: Name source: Delphi published method table
+ */
+
+/* Name source: Delphi published method table */
+
+void TfrmProblemSolver_btnEMailClick(int param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  char cVar1;
+  
+  cVar1 = FUN_004fd150(param_1,param_2,param_3,param_2);
+  if (cVar1 != '\0') {
+    *(undefined1 *)(param_1 + 0x588) = 1;
+  }
+  return;
+}
+
+

@@ -1,0 +1,40 @@
+
+/* ==== unit_165_finalization @ 004e7cac ==== 
+ * signature: undefined __register unit_165_finalization(void)
+ * body: 004e7cac-004e7d00
+ * note: Name source: Delphi unit init table
+ */
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+/* Name source: Delphi unit init table */
+
+void unit_165_finalization(void)
+
+{
+  undefined1 *puVar1;
+  undefined4 *in_FS_OFFSET;
+  undefined4 uStack_10;
+  code *pcStack_c;
+  undefined1 *puStack_8;
+  
+  puStack_8 = &stack0xfffffffc;
+  pcStack_c = thunk_FUN_0040391c;
+  uStack_10 = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_10;
+  _DAT_00525c40 = _DAT_00525c40 + 1;
+  if (_DAT_00525c40 == 0) {
+    puVar1 = &stack0xfffffffc;
+    if (DAT_00525c44 != (HWND)0x0) {
+      SendMessageA(DAT_00525c44,0x10,0,0);
+      puVar1 = puStack_8;
+    }
+    puStack_8 = puVar1;
+    if (DAT_00525c48 != (HMODULE)0x0) {
+      FreeLibrary(DAT_00525c48);
+    }
+  }
+  *in_FS_OFFSET = uStack_10;
+  return;
+}
+
+

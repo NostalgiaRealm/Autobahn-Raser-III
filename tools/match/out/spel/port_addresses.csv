@@ -1,0 +1,119 @@
+a2,ar3,kind,evidence,used_in
+00400000,,code,no function,source/host/win32.js
+0040e5a0,0040e5f0,code,"function start, exact",tools/recomp/replacements.py
+0040e7c0,0040e810,code,instruction 154 of 0040e5a0->0040e5f0 (exact),tools/recomp/replacements.py
+0040e838,0040e888,code,instruction 184 of 0040e5a0->0040e5f0 (exact),tools/recomp/replacements.py
+0040e841,0040e891,code,instruction 187 of 0040e5a0->0040e5f0 (exact),tools/recomp/replacements.py
+00416004,,code,not an instruction boundary,tools/recomp/replacements.py
+0041c150,0041c230,code,"function start, exact",source/host/race.js;tools/recomp/replacements.py
+0041f29a,0041f39a,code,instruction 162 of 0041f070->0041f170 (exact),tools/recomp/replacements.py
+00426f60,00427070,code,"function start, exact",tools/check-driving.mjs
+00428991,,code,not an instruction boundary,tools/recomp/replacements.py
+0042e440,0042e550,code,"function start, exact-ordered",source/host/race.js;tools/recomp/replacements.py
+0042e4a0,0042e5b0,code,"function start, exact-ordered",source/host/race.js;tools/recomp/replacements.py
+00438670,00438a60,code,"function start, exact",source/input/keyboard.js
+0043ac80,0043b070,code,"function start, exact",source/app.js;source/race-runner.js
+0043bc20,0043c010,code,"function start, exact",source/race-runner.js
+00443770,00443b70,code,"function start, exact",source/host/race.js;tools/recomp/replacements.py
+00448330,00448730,code,"function start, exact",source/host/race.js;tools/recomp/replacements.py
+004483a0,004487a0,code,"function start, exact",source/host/race.js;tools/recomp/replacements.py
+00448cd0,004490d0,code,"function start, exact",source/host/race.js;tools/recomp/replacements.py
+0044c990,0044ce70,code,"function start, exact",source/race-runner.js
+0044ca80,0044cf60,code,"function start, exact",source/race-runner.js;tools/recomp/replacements.py
+0044cb80,0044d060,code,"function start, exact",source/host/race.js;tools/recomp/replacements.py
+0044cda0,0044d280,code,"function start, exact",source/host/race.js;tools/recomp/replacements.py
+0044cf60,0044d440,code,"function start, exact",source/host/race.js;tools/recomp/replacements.py
+0044e180,0044e660,code,"function start, exact",source/host/race.js;tools/recomp/replacements.py
+004517f0,00451cd0,code,"function start, exact",source/host/race.js;tools/recomp/replacements.py
+00458020,00458500,code,"function start, exact",source/host/race.js;tools/recomp/replacements.py
+004580e0,004585c0,code,"function start, exact",source/host/race.js;tools/recomp/replacements.py
+004581aa,0045868a,code,instruction 57 of 004580e0->004585c0 (exact),source/host/race.js
+004581c1,004586a1,code,instruction 62 of 004580e0->004585c0 (exact),source/host/race.js
+00458210,004586f0,code,"function start, exact",source/host/race.js;tools/recomp/replacements.py
+00458270,00458750,code,"function start, exact",source/host/race.js;tools/recomp/replacements.py
+00458386,00458866,code,"function start, exact",source/input/keyboard.js
+00458400,004588e0,code,"function start, exact",tools/recomp/replacements.py
+00459280,004597b0,code,"function start, exact",tools/recomp/replacements.py
+0045a500,0045aa30,code,"function start, exact-ordered",tools/recomp/replacements.py
+0045ada0,0045b2d0,code,"function start, exact",tools/recomp/replacements.py
+0045c4a0,0045c9d0,code,"function start, exact-ordered",tools/recomp/replacements.py
+0045cd70,0045d2a0,code,"function start, exact-ordered",tools/recomp/replacements.py
+0045d170,0045d6a0,code,"function start, exact",tools/recomp/replacements.py
+0045dc00,0045e130,code,"function start, exact",tools/recomp/replacements.py
+0045dce0,0045e210,code,"function start, exact",tools/recomp/replacements.py
+0045de10,0045e340,code,"function start, exact",tools/recomp/replacements.py
+0045e780,0045ecb0,code,"function start, exact",tools/recomp/replacements.py
+0045f2f0,0045f820,code,"function start, exact-ordered",tools/recomp/replacements.py
+0045fd50,00460280,code,"function start, exact",tools/recomp/replacements.py
+00460070,004605a0,code,"function start, exact",tools/recomp/replacements.py
+00460f90,004614c0,code,"function start, exact-ordered",tools/recomp/replacements.py
+004618a0,00461dd0,code,"function start, exact-ordered",tools/recomp/replacements.py
+00462180,004626b0,code,"function start, exact-ordered",tools/recomp/replacements.py
+0046ced0,0046d560,code,"function start, exact",source/input/keyboard.js
+0046d8a0,0046df30,code,"function start, exact",source/input/gamepad.js
+0046e350,0046e9e0,code,"function start, exact",source/input/gamepad.js
+0046ee10,0046f4a0,code,"function start, exact",source/race-runner.js
+0046f530,0046fbc0,code,"function start, exact",source/input/keyboard.js
+0047fd20,00480b10,code,"function start, exact",source/host/hud-layout.js
+00484fc0,00485db0,code,"function start, exact",source/host/hud-layout.js;source/host/race.js;tools/recomp/replacements.py
+00487240,00488670,code,"function start, exact",source/host/hud-layout.js
+00492980,00494bb0,code,"function start, exact",source/host/hud-layout.js
+004976d0,00499c00,code,"function start, exact",source/race-runner.js
+0049e890,004a1370,code,"function start, exact",source/audio/game-audio.js
+004a6700,004aa0d0,code,"function start, exact",tools/recomp/replacements.py
+004a6840,004aa210,code,"function start, exact",source/host/race.js;tools/recomp/replacements.py
+004b3ea0,004bd8d0,code,"function start, exact",source/host/hud-layout.js
+004b5770,004c0f00,code,"function start, exact",source/host/hud-layout.js
+004c5e40,004dd120,code,"function start, exact",tools/recomp/replacements.py
+004cd478,004e9248,code,instruction 60 of 004cd3b0->004e9180 (exact),tools/recomp/replacements.py
+004ce030,004e9f30,code,"function start, call-position",source/host/race.js;tools/recomp/replacements.py
+004ce0d0,004e9fd0,code,"function start, call-position",source/host/race.js;tools/recomp/replacements.py
+004f0df0,00522f60,code,"function start, exact",source/input/keyboard.js
+0051e7a0,00565360,code,"function start, exact",source/host/hooks.js;tools/recomp/replacements.py
+0051e837,005653f7,code,instruction 51 of 0051e7a0->00565360 (exact),source/host/hooks.js;tools/recomp/replacements.py
+005251c0,0056e070,code,"function start, exact",source/host/hooks.js;tools/recomp/replacements.py
+005251dd,0056e08d,code,instruction 10 of 005251c0->0056e070 (exact),source/host/hooks.js;tools/recomp/replacements.py
+005580e0,005a7710,code,"function start, exact-ordered",tools/recomp/replacements.py
+00558524,005a7b64,code,"function start, exact",tools/recomp/replacements.py
+00558550,005a7b90,code,"function start, exact-ordered",tools/recomp/replacements.py
+005593c0,005a8c1f,code,"function start, exact",tools/recomp/replacements.py
+00559400,005a8c60,code,"function start, exact",tools/recomp/replacements.py
+00559650,005a8eb0,code,"function start, exact",tools/recomp/replacements.py
+00559960,005a91c0,code,"function start, exact",tools/recomp/replacements.py
+00559e50,005a96d0,code,"function start, exact-ordered",tools/recomp/replacements.py
+0055aaf8,005aa478,code,"function start, exact-ordered",tools/recomp/replacements.py
+0055ab02,005aa482,code,"function start, exact-ordered",tools/recomp/replacements.py
+0055ab09,005aa489,code,"function start, exact-ordered",tools/recomp/replacements.py
+0055b100,005aad80,code,"function start, exact",tools/recomp/replacements.py
+0055b39c,005ab01c,code,"function start, exact",tools/recomp/recompile.py;tools/recomp/replacements.py
+0055b3c0,005ab040,code,"function start, exact-ordered",tools/recomp/replacements.py
+0055b700,005ab380,code,"function start, exact",tools/recomp/replacements.py
+00575500,,code,inside unmatched or no function,tools/recomp/replacements.py
+00575bb9,,code,inside unmatched or no function,tools/recomp/replacements.py
+00575bf4,,code,inside unmatched or no function,tools/recomp/replacements.py
+00575c25,,code,inside unmatched or no function,tools/recomp/replacements.py
+00575c7a,,code,inside unmatched or no function,tools/recomp/replacements.py
+00575c8e,,code,inside unmatched or no function,tools/recomp/replacements.py
+00575ca5,,code,inside unmatched or no function,tools/recomp/replacements.py
+00575cd2,,code,inside unmatched or no function,tools/recomp/replacements.py
+00575da2,,code,inside unmatched or no function,tools/recomp/replacements.py
+00575db3,,code,inside unmatched or no function,tools/recomp/replacements.py
+00575ddb,,code,inside unmatched or no function,tools/recomp/replacements.py
+00575ed7,,code,inside unmatched or no function,tools/recomp/replacements.py
+00576000,005c9000,data,operand,tools/recomp/replacements.py
+00599c80,005ef8dc,data,operand,source/input/keyboard.js
+005b23bc,00608050,data,operand,source/host/hud-layout.js
+005d3118,0062dec8,data,operand,source/host/race.js
+005d3460,0062e210,data,operand,tools/check-driving.mjs
+006fa558,00755308,data,operand,source/host/race.js
+006fb89c,0075664c,data,operand,source/host/race.js
+006fb8d8,00756688,data,operand,source/host/race.js
+007126ec,0076d49c,data,operand 007126e8 + 4 (delta shared by 7 neighbours),source/host/hud-layout.js
+007126fc,0076d4ac,data,operand 007126e8 + 20 (delta shared by 7 neighbours),source/host/hud-layout.js
+0071277c,0076d52c,data,operand,source/host/hud-layout.js;source/host/race.js
+00712868,0076d618,data,operand,source/host/race.js
+007128b0,0076d660,data,operand,source/host/race.js
+007128c0,0076d670,data,operand,source/host/race.js
+0074c514,007a72c4,data,operand,source/host/hooks.js
+0074c57c,007a732c,data,operand,source/host/hooks.js
+00760000,,data,no mapped operand nearby,tools/recomp/recompile.py

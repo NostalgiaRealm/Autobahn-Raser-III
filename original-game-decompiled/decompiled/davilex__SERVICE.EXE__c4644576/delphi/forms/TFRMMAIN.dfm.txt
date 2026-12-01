@@ -1,0 +1,297 @@
+object frmMain: TfrmMain
+  Left = 305
+  Top = 163
+  Width = 528
+  Height = 281
+  Caption = 'Davilex Service'
+  Color = clAppWorkSpace
+  Font.Charset = DEFAULT_CHARSET
+  Font.Color = clWindowText
+  Font.Height = -11
+  Font.Name = 'MS Sans Serif'
+  Font.Style = []
+  Icon.Data = {binary 1078 bytes 000001000200101010000000000028010000260000002020100000000000e802}
+  Menu = mnuMain
+  OldCreateOrder = True
+  OnActivate = mnuBeeldVernieuwenClick
+  OnCreate = FormCreate
+  OnDestroy = FormDestroy
+  OnHide = FormHide
+  OnShow = FormShow
+  PixelsPerInch = 96
+  TextHeight = 13
+  object barStatus: TStatusBar
+    Left = 0
+    Top = 215
+    Width = 520
+    Height = 20
+    Panels = <
+      item
+        Bevel = pbNone
+        Width = 50
+      end
+    >
+    SimplePanel = False
+  end
+  object pnlCombo: TPanel
+    Left = 0
+    Top = 0
+    Width = 520
+    Height = 31
+    Align = alTop
+    BevelOuter = bvNone
+    TabOrder = 1
+    object btnGrotepictogrammen: TDaviSpeedButton
+      Left = 200
+      Top = 4
+      Width = 21
+      Height = 21
+      Hint = 'Grote pictogrammen'
+      GroupIndex = 1
+      Down = True
+      Kind = bkListLargeIcons
+      NumGlyphs = 2
+      ParentShowHint = False
+      ShowHint = True
+      OnClick = mnuBeeldGrotepictogrammenClick
+    end
+    object btnLijst: TDaviSpeedButton
+      Left = 221
+      Top = 4
+      Width = 21
+      Height = 21
+      Hint = 'Lijst'
+      GroupIndex = 1
+      Kind = bkListList
+      NumGlyphs = 2
+      ParentShowHint = False
+      ShowHint = True
+      OnClick = mnuBeeldLijstClick
+    end
+    object btnDetails: TDaviSpeedButton
+      Left = 242
+      Top = 4
+      Width = 21
+      Height = 21
+      Hint = 'Details'
+      GroupIndex = 1
+      Kind = bkListDetails
+      NumGlyphs = 2
+      ParentShowHint = False
+      ShowHint = True
+      OnClick = mnuBeeldDetailsClick
+    end
+    object Bevel1: TBevel
+      Left = 0
+      Top = 0
+      Width = 520
+      Height = 2
+      Align = alTop
+    end
+    object cboServiceItems: TServiceItemComboBox
+      Left = 8
+      Top = 6
+      Width = 185
+      Height = 21
+      Style = csDropDownList
+      ItemHeight = 13
+      TabOrder = 0
+      ListView = lstServices
+    end
+  end
+  object lstServices: TServiceItemListView
+    Left = 0
+    Top = 31
+    Width = 520
+    Height = 184
+    Align = alClient
+    Columns = <
+      item
+        Caption = 'Naam'
+        Width = 135
+      end
+      item
+        Caption = 'Omschrijving'
+        Width = 365
+      end
+    >
+    LargeImages = imgServicesLarge
+    SmallImages = imgServicesSmall
+    TabOrder = 2
+    OnChange = lstServicesChange
+    RebuildOnProvided = False
+  end
+  object mnuMain: TMainMenu
+    Left = 376
+    object mnuBestand: TMenuItem
+      Caption = '&Bestand'
+      OnClick = mnuBestandClick
+      object mnuBestandOpenen: TMenuItem
+        Caption = '&Openen'
+        OnClick = mnuBestandOpenenClick
+      end
+      object mnuBestandVerwijderen: TMenuItem
+        Caption = '&Verwijderen'
+        ShortCut = 46
+        OnClick = mnuBestandVerwijderenClick
+      end
+      object N1: TMenuItem
+        Caption = '-'
+      end
+      object mnuBestandPrinterinstellingen: TMenuItem
+        Caption = '&Printerinstellingen'
+        OnClick = mnuBestandPrinterinstellingenClick
+      end
+      object mnuBestandMailserverinstelling: TMenuItem
+        Caption = '&Mailserver-instelling'
+        OnClick = mnuBestandMailserverinstellingClick
+      end
+      object mnuBestandAfdrukken: TMenuItem
+        Caption = 'Afdruk&ken...'
+        ShortCut = 16464
+        OnClick = mnuBestandAfdrukkenClick
+      end
+      object N2: TMenuItem
+        Caption = '-'
+      end
+      object mnuBestandAfsluitenServiceprogramma: TMenuItem
+        Caption = '&Afsluiten Davi-Service'
+        OnClick = mnuBestandAfsluitenServiceprogrammaClick
+      end
+    end
+    object mnuBeeld: TMenuItem
+      Caption = 'Beel&d'
+      object mnuBeeldStatusbalk: TMenuItem
+        Caption = '&Statusbalk'
+        Checked = True
+        OnClick = mnuBeeldStatusbalkClick
+      end
+      object N3: TMenuItem
+        Caption = '-'
+      end
+      object mnuBeeldGrotepictogrammen: TMenuItem
+        Caption = '&Grote pictogrammen'
+        Checked = True
+        GroupIndex = 1
+        RadioItem = True
+        OnClick = mnuBeeldGrotepictogrammenClick
+      end
+      object mnuBeeldLijst: TMenuItem
+        Caption = '&Lijst'
+        GroupIndex = 1
+        RadioItem = True
+        OnClick = mnuBeeldLijstClick
+      end
+      object mnuBeeldDetails: TMenuItem
+        Caption = '&Details'
+        GroupIndex = 1
+        RadioItem = True
+        OnClick = mnuBeeldDetailsClick
+      end
+      object N6: TMenuItem
+        Caption = '-'
+        GroupIndex = 1
+      end
+      object mnuBeeldVernieuwen: TMenuItem
+        Caption = '&Vernieuwen'
+        GroupIndex = 1
+        ShortCut = 116
+        OnClick = mnuBeeldVernieuwenClick
+      end
+    end
+    object mnuHelp: TMenuItem
+      Caption = '&Help'
+      OnClick = mnuHelpClick
+      object mnuHelpHelponderwerpen: TMenuItem
+        Caption = '&Help-onderwerpen'
+        OnClick = mnuHelpHelponderwerpenClick
+      end
+      object N4: TMenuItem
+        Caption = '-'
+      end
+      object mnuHelpDavilexopinternet: TMenuItem
+        Caption = '&Davilex op Internet'
+        object mnuHelpDavilexOnlineHomepage: TMenuItem
+          Caption = 'Davilex &Online'
+          OnClick = mnuHelpDavilexOnlineHomepageClick
+        end
+        object mnuHelpDavilexOnlineHelpdesk: TMenuItem
+          Caption = 'Online &Service Center'
+          OnClick = mnuHelpDavilexOnlineHelpdeskClick
+        end
+      end
+      object N5: TMenuItem
+        Caption = '-'
+      end
+      object mnuHelpInfo: TMenuItem
+        Caption = '&Info'
+        OnClick = mnuHelpInfoClick
+      end
+    end
+  end
+  object mnuContextSelectie: TPopupMenu
+    OnPopup = mnuContextSelectiePopup
+    Left = 416
+    object mnuOpenen: TMenuItem
+      Caption = '&Openen'
+      OnClick = mnuBestandOpenenClick
+    end
+    object mnuVerwijderen: TMenuItem
+      Caption = '&Verwijderen'
+      OnClick = mnuBestandVerwijderenClick
+    end
+    object mnuAfdrukken: TMenuItem
+      Caption = 'Afdruk&ken...'
+      OnClick = mnuBestandAfdrukkenClick
+    end
+  end
+  object mnuContextGeenselectie: TPopupMenu
+    Left = 456
+    object mnuGrotepictogrammen: TMenuItem
+      Caption = '&Grote pictogrammen'
+      Checked = True
+      GroupIndex = 1
+      RadioItem = True
+      OnClick = mnuBeeldGrotepictogrammenClick
+    end
+    object mnuLijst: TMenuItem
+      Caption = '&Lijst'
+      GroupIndex = 1
+      RadioItem = True
+      OnClick = mnuBeeldLijstClick
+    end
+    object mnuDetails: TMenuItem
+      Caption = '&Details'
+      GroupIndex = 1
+      RadioItem = True
+      OnClick = mnuBeeldDetailsClick
+    end
+  end
+  object imgServicesLarge: TImageList
+    Height = 32
+    Width = 32
+    Left = 16
+    Top = 176
+    Bitmap = {binary 34982 bytes 494c01010b000f00040020002000ffffffffff10ffffffffffffffff424d3600}
+  end
+  object imgServicesSmall: TImageList
+    Left = 56
+    Top = 176
+    Bitmap = {binary 8870 bytes 494c01010b000f00040010001000ffffffffff10ffffffffffffffff424d3600}
+  end
+  object dlgPrinterSetup: TPrinterSetupDialog
+    Left = 96
+    Top = 176
+  end
+  object dlgPrintSetup: TPrintDialog
+    Collate = True
+    Options = [poWarning, poHelp]
+    Left = 176
+    Top = 176
+  end
+  object timSplash: TTimer
+    Enabled = False
+    OnTimer = timSplashTimer
+    Left = 336
+  end
+end

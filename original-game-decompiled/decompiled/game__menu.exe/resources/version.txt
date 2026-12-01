@@ -1,0 +1,9 @@
+CompanyName: Davilex
+FileDescription: Race Menu
+FileVersion: 1.0.0.63
+InternalName: 
+LegalCopyright: 
+LegalTrademarks: 
+OriginalFilename: 
+ProductName: 
+ProductVersion: 1.0.0.0

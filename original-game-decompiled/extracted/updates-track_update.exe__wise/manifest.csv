@@ -1,0 +1,30 @@
+index,overlay_offset,compressed,size,crc32,script_destination,all_script_destinations,written_to,name_source
+0,0x3051,3236,8433,f42973a2,,,WiseScript.bin,installer script (largest early stream containing %MAINDIR%)
+1,0x3cf9,80955,155136,bc59814d,,,_unnamed/stream_001_00003cf9.exe,no script record: installer-internal stream
+2,0x17938,13094,26624,0b269048,,,_unnamed/stream_002_00017938.exe,no script record: installer-internal stream
+3,0x1ac62,13208,27136,28a66c20,,,_unnamed/stream_003_0001ac62.exe,no script record: installer-internal stream
+4,0x1dffe,3763,5607,2d0cba84,,,_unnamed/stream_004_0001dffe.exe,no script record: installer-internal stream
+5,0x1eeb5,600,2560,c53ca2f5,,,_unnamed/stream_005_0001eeb5.exe,no script record: installer-internal stream
+6,0x1f111,307,505,17d60449,,,_unnamed/stream_006_0001f111.bin,no script record: installer-internal stream
+7,0x1f248,157605,308272,69a7680a,,,_unnamed/stream_007_0001f248.bin,no script record: installer-internal stream
+8,0x459f1,157605,308272,69a7680a,,,_unnamed/stream_008_000459f1.bin,no script record: installer-internal stream
+9,0x6c19a,10342,36050,8fe849f3,,,_unnamed/stream_009_0006c19a.bin,no script record: installer-internal stream
+10,0x6ea04,10436,35906,7d3d88a3,,,_unnamed/stream_010_0006ea04.bin,no script record: installer-internal stream
+11,0x712cc,8111,36598,fee378a9,,,_unnamed/stream_011_000712cc.bin,no script record: installer-internal stream
+12,0x7327f,8111,36598,fee378a9,,,_unnamed/stream_012_0007327f.bin,no script record: installer-internal stream
+13,0x75232,10397,36254,6d919eef,,,_unnamed/stream_013_00075232.bin,no script record: installer-internal stream
+14,0x77ad3,40514,104368,de15bae5,%MAINDIR%\Trkuinst.exe,%MAINDIR%\Trkuinst.exe,MAINDIR/Trkuinst.exe,WiseScript record matched by CRC-32
+15,0x81919,1917,6020,f237fced,%MAINDIR%\trkuinst.ini,%MAINDIR%\trkuinst.ini,MAINDIR/trkuinst.ini,WiseScript record matched by CRC-32
+16,0x8209a,1667,4837,4a36e774,%MAINDIR%\trkuinst.ini,%MAINDIR%\trkuinst.ini,MAINDIR/trkuinst__variant_016.ini,WiseScript record matched by CRC-32
+17,0x82721,1795,5462,078768ff,%MAINDIR%\trkuinst.ini,%MAINDIR%\trkuinst.ini,MAINDIR/trkuinst__variant_017.ini,WiseScript record matched by CRC-32
+18,0x82e28,14198,20572,0840641d,%MAINDIR%\etappe9.cmp,%MAINDIR%\etappe9.cmp,MAINDIR/etappe9.cmp,WiseScript record matched by CRC-32
+19,0x865a2,27204,57172,1da7e08f,%MAINDIR%\etappe9.dmp,%MAINDIR%\etappe9.dmp,MAINDIR/etappe9.dmp,WiseScript record matched by CRC-32
+20,0x8cfea,7005,34303,ba3cd22e,%MAINDIR%\etappe9.ini,%MAINDIR%\etappe9.ini,MAINDIR/etappe9.ini,WiseScript record matched by CRC-32
+21,0x8eb4b,15041,52908,d854af2f,%MAINDIR%\etappe9.omp,%MAINDIR%\etappe9.omp,MAINDIR/etappe9.omp,WiseScript record matched by CRC-32
+22,0x92610,9414,22616,fdbcc493,%MAINDIR%\etappe9.pmp,%MAINDIR%\etappe9.pmp,MAINDIR/etappe9.pmp,WiseScript record matched by CRC-32
+23,0x94ada,315,480,54a752e1,%MAINDIR%\etappe9.pth,%MAINDIR%\etappe9.pth,MAINDIR/etappe9.pth,WiseScript record matched by CRC-32
+24,0x94c19,219622,969308,0f233808,%MAINDIR%\etappe9.rmp,%MAINDIR%\etappe9.rmp,MAINDIR/etappe9.rmp,WiseScript record matched by CRC-32
+25,0xca603,526,2200,3bc83416,%MAINDIR%\e09_anim.ini,%MAINDIR%\e09_anim.ini,MAINDIR/e09_anim.ini,WiseScript record matched by CRC-32
+26,0xca815,246,470,4a106036,%MAINDIR%\trackupd.txt,%MAINDIR%\trackupd.txt,MAINDIR/trackupd.txt,WiseScript record matched by CRC-32
+27,0xca90f,10468,35264,e8ce1379,,,_unnamed/stream_027_000ca90f.bin,no script record: installer-internal stream
+28,0xcd1f7,7755,35014,801bf45f,,,_unnamed/stream_028_000cd1f7.bin,no script record: installer-internal stream

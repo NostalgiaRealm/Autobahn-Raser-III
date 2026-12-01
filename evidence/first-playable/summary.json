@@ -1,0 +1,112 @@
+{
+ "date": "2026-12-01T00:20:43.743Z",
+ "input": {
+  "spelDatSha256": "b44ca812adbf73213bf6e022af4a5e3fc938377ea6a8e8b736ffe2ede6dc9915",
+  "build": "Autobahn Raser III 1.01 (German), spel.dat linked 2000-10-20 07:59:10 UTC",
+  "config": {
+   "file": "tools/recomp/config/autobahn-1.01-de.json",
+   "sha256": "7204a090d304274673dff138da5d0be9951f592128b5d8ed2f816447f6693ebe",
+   "functionsCsvSha256": "890a7f97383d5c66efe267983d876d2e7f5449328a26072cdaec445bc5504c0a"
+  }
+ },
+ "wasm": {
+  "traceBuild": {
+   "path": "work/proof-wasm/spel.wasm",
+   "sha256": "c276cb1e7989521cd061db1fe6078793a9370fa976abd5ea70d98d50c0b37853",
+   "traced": [
+    "0x0046F930 gas/brake step",
+    "0x0046FBC0 steering ramp"
+   ]
+  },
+  "shipped": {
+   "path": "public/game/spel.wasm",
+   "sha256": "0934b4518cbe003ebf41ced8d13fecec49f9cb3984a44f3c18a509e41b5b1d6d"
+  }
+ },
+ "route": "German menu by clicks: intro, new player, Quick Race, etappe 0 (Amsterdam), keyboard start screen; keyboard device",
+ "phases": [
+  {
+   "phase": "gas",
+   "ticks": 240,
+   "keysSeen": [
+    "Up"
+   ],
+   "gasStepCalls": 240,
+   "steerRampCalls": 240,
+   "gasEnd": 100,
+   "brakeEnd": 0,
+   "steerEnd": 0,
+   "forwardStart": 0.05375729501247406,
+   "forwardEnd": 32.60675048828125,
+   "hudStart": 0,
+   "hudEnd": 116
+  },
+  {
+   "phase": "gas and steer left",
+   "ticks": 97,
+   "keysSeen": [
+    "Up",
+    "Left"
+   ],
+   "gasStepCalls": 97,
+   "steerRampCalls": 97,
+   "gasEnd": 100,
+   "brakeEnd": 0,
+   "steerEnd": -100,
+   "forwardStart": 33.43010330200195,
+   "forwardEnd": 25.07947540283203,
+   "hudStart": 119,
+   "hudEnd": 94
+  },
+  {
+   "phase": "released",
+   "ticks": 61,
+   "keysSeen": [
+    "Up",
+    "Left"
+   ],
+   "gasStepCalls": 61,
+   "steerRampCalls": 61,
+   "gasEnd": 0,
+   "brakeEnd": 0,
+   "steerEnd": 0,
+   "forwardStart": 24.893903732299805,
+   "forwardEnd": -0.7445785403251648,
+   "hudStart": 90,
+   "hudEnd": -1
+  },
+  {
+   "phase": "brake into reverse",
+   "ticks": 300,
+   "keysSeen": [
+    "Down"
+   ],
+   "gasStepCalls": 300,
+   "steerRampCalls": 300,
+   "gasEnd": 0,
+   "brakeEnd": 100,
+   "steerEnd": 0,
+   "forwardStart": -1.1345337629318237,
+   "forwardEnd": 2.366971015930176,
+   "hudStart": -2,
+   "hudEnd": 7
+  },
+  {
+   "phase": "released",
+   "ticks": 30,
+   "keysSeen": [
+    "Down"
+   ],
+   "gasStepCalls": 30,
+   "steerRampCalls": 30,
+   "gasEnd": 0,
+   "brakeEnd": 0,
+   "steerEnd": 0,
+   "forwardStart": 3.0626487731933594,
+   "forwardEnd": -1.9801571369171143,
+   "hudStart": 11,
+   "hudEnd": -6
+  }
+ ],
+ "consoleErrors": []
+}

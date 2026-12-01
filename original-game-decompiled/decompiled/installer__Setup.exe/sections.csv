@@ -1,0 +1,6 @@
+name,start,end,size,read,write,execute,initialized
+Code1,1000:0000,1000:2a2d,10798,true,false,true,true
+Data2,1008:0000,1008:0445,1094,true,true,false,true
+Rsrc0,1010:0000,1010:001f,32,true,false,false,true
+Rsrc1,1018:0000,1018:02ef,752,true,false,false,true
+EXTERNAL,1020:0000,1020:00fb,252,true,false,false,false

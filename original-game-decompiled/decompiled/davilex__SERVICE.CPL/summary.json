@@ -1,0 +1,23 @@
+{
+ "program": "SERVICE.CPL",
+ "language": "x86:LE:32:default",
+ "compiler_spec": "borlanddelphi",
+ "image_base": "00400000",
+ "ghidra_version": "12.1.4",
+ "functions": 682,
+ "decompiled": 682,
+ "assembly_only": 0,
+ "retried": 0,
+ "decompiled_with_fallback_style": 0,
+ "strings": 266,
+ "instructions": 12750,
+ "executable_bytes": 45568,
+ "executable_bytes_without_instructions": 11175,
+ "gap_padding_bytes": 85,
+ "gap_defined_data_bytes": 116,
+ "gap_ambiguous_bytes": 7363,
+ "instruction_bytes_outside_functions": 1,
+ "unreachable_after_noreturn_regions": 1,
+ "unreachable_after_noreturn_bytes": 1,
+ "error_bookmarks": 1
+}

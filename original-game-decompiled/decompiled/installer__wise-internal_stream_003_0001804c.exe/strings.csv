@@ -1,0 +1,16 @@
+address,length,type,value,referenced_from_functions
+0040206a,12,TerminatedCString,ExitProcess,
+00402078,12,TerminatedCString,FreeLibrary,
+00402086,15,TerminatedCString,GetProcAddress,
+00402098,15,TerminatedCString,LoadLibraryExA,
+004020aa,21,TerminatedCString,SetCurrentDirectoryA,
+004020c2,9,TerminatedCString,lstrcpyA,
+004020ce,16,TerminatedCString,GetCommandLineA,
+004020de,13,TerminatedCString,KERNEL32.dll,
+00402118,13,TerminatedCString,OCXREG32.EXE,004020fc;0040210c;00402110;00402114
+00403000,16,string,OleUninitialize,00400204;00401000
+00403010,18,string,DllRegisterServer,00401000
+00403024,14,string,OleInitialize,00401000
+00403034,10,string,OLE32.DLL,00401000
+ffdff1ac,36,uchar[36],,
+ffdffc00,522,wchar16[261],,

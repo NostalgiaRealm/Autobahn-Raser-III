@@ -1,0 +1,17 @@
+{
+ "functions_a": 5723,
+ "functions_b": 5724,
+ "matched": 5719,
+ "by_method": {
+  "exact": 4024,
+  "exact-ordered": 1614,
+  "call-position": 15,
+  "fuzzy": 5,
+  "gap-exact": 53,
+  "gap": 8
+ },
+ "unmatched_a": 4,
+ "unmatched_b": 5,
+ "data_addresses": 5354,
+ "data_agree": 5354
+}

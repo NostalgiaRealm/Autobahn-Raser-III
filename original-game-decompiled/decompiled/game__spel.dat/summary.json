@@ -1,0 +1,23 @@
+{
+ "program": "spel.dat",
+ "language": "x86:LE:32:default",
+ "compiler_spec": "windows",
+ "image_base": "00400000",
+ "ghidra_version": "12.1.4",
+ "functions": 17656,
+ "decompiled": 17654,
+ "assembly_only": 2,
+ "retried": 2,
+ "decompiled_with_fallback_style": 0,
+ "strings": 7736,
+ "instructions": 573421,
+ "executable_bytes": 1867776,
+ "executable_bytes_without_instructions": 85322,
+ "gap_padding_bytes": 70220,
+ "gap_defined_data_bytes": 2224,
+ "gap_ambiguous_bytes": 6576,
+ "instruction_bytes_outside_functions": 12707,
+ "unreachable_after_noreturn_regions": 2318,
+ "unreachable_after_noreturn_bytes": 12514,
+ "error_bookmarks": 94
+}

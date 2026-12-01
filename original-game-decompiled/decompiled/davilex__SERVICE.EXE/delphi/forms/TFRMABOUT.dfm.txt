@@ -1,0 +1,128 @@
+object frmAbout: TfrmAbout
+  Left = 288
+  Top = 146
+  BorderIcons = []
+  BorderStyle = bsNone
+  Caption = 'Info'
+  ClientHeight = 300
+  ClientWidth = 400
+  Color = clBtnFace
+  Font.Charset = DEFAULT_CHARSET
+  Font.Color = clWindowText
+  Font.Height = -11
+  Font.Name = 'MS Sans Serif'
+  Font.Style = []
+  KeyPreview = True
+  OldCreateOrder = True
+  Position = poScreenCenter
+  OnClick = FormClick
+  OnKeyPress = FormKeyPress
+  OnShow = FormShow
+  PixelsPerInch = 96
+  TextHeight = 13
+  object imgService: TImage
+    Left = 0
+    Top = 0
+    Width = 400
+    Height = 300
+    Align = alClient
+    Picture.Data = {binary 121090 bytes 07544269746d6170f6d80100424df6d801000000000036040000280000009001}
+    Stretch = True
+    OnClick = FormClick
+    IsControl = True
+  end
+  object lblUsername: TLabel
+    Left = 99
+    Top = 136
+    Width = 77
+    Height = 13
+    Caption = 'Gebruikersnaam'
+    Font.Charset = DEFAULT_CHARSET
+    Font.Color = clWhite
+    Font.Height = -12
+    Font.Name = 'MS Sans Serif'
+    Font.Style = []
+    ParentFont = False
+    Transparent = True
+    OnClick = FormClick
+  end
+  object lblVersion: TLabel
+    Left = 99
+    Top = 200
+    Width = 29
+    Height = 13
+    Caption = 'Versie'
+    Font.Charset = DEFAULT_CHARSET
+    Font.Color = clWhite
+    Font.Height = -12
+    Font.Name = 'MS Sans Serif'
+    Font.Style = []
+    ParentFont = False
+    Transparent = True
+    OnClick = FormClick
+  end
+  object lblResources: TLabel
+    Left = 99
+    Top = 168
+    Width = 56
+    Height = 13
+    Caption = 'Bronnen vrij'
+    Font.Charset = DEFAULT_CHARSET
+    Font.Color = clWhite
+    Font.Height = -12
+    Font.Name = 'MS Sans Serif'
+    Font.Style = []
+    ParentFont = False
+    Transparent = True
+    OnClick = FormClick
+  end
+  object dvlVersion: TDaviVersionLabel
+    Left = 183
+    Top = 200
+    Width = 119
+    Height = 13
+    VersionResource = VR_FILE_VERSION
+    VersionResourceKey = 'FileVersion'
+    InfoPrefix = 'Versie:'
+    ShowInfoPrefix = False
+    LangCharset = '-1'
+    Font.Charset = DEFAULT_CHARSET
+    Font.Color = clWhite
+    Font.Height = -12
+    Font.Name = 'MS Sans Serif'
+    Font.Style = [fsBold]
+    AutoSize = False
+    ParentFont = False
+    Transparent = True
+  end
+  object lblUsernameData: TLabel
+    Left = 183
+    Top = 136
+    Width = 119
+    Height = 13
+    AutoSize = False
+    Font.Charset = DEFAULT_CHARSET
+    Font.Color = clWhite
+    Font.Height = -12
+    Font.Name = 'MS Sans Serif'
+    Font.Style = [fsBold]
+    ParentFont = False
+    Transparent = True
+    OnClick = FormClick
+  end
+  object lblResourcesData: TLabel
+    Left = 183
+    Top = 168
+    Width = 119
+    Height = 13
+    AutoSize = False
+    Font.Charset = DEFAULT_CHARSET
+    Font.Color = clWhite
+    Font.Height = -12
+    Font.Name = 'MS Sans Serif'
+    Font.Style = [fsBold]
+    ParentFont = False
+    Transparent = True
+    OnClick = FormClick
+  end
+end

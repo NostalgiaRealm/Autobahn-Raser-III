@@ -1,0 +1,2 @@
+--type=2 --name=26567 [type=bitmap offset=0x5e00 size=1520]
+--type=16 --name=1 [type=version offset=0x63f0 size=416]

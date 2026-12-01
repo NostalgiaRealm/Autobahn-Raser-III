@@ -1,0 +1,85 @@
+rows 76 duplicates 0 malformed 0
+openjdk version "25.0.5" 2026-10-20
+OpenJDK Runtime Environment (Red_Hat-25.0.5.0.8-3) (build 25.0.5+8)
+OpenJDK 64-Bit Server VM (Red_Hat-25.0.5.0.8-3) (build 25.0.5+8, mixed mode)
+INFO  Using log config file: jar:file:/home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: /home/rick/.config/ghidra/ghidra_12.1.4_PUBLIC/application.log (LoggingInitialization)  
+INFO  Loading user preferences: /home/rick/.config/ghidra/ghidra_12.1.4_PUBLIC/preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (758 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: NativePRNGNonBlocking (SecureRandomFactory)  
+INFO  Trust manager disabled, cacerts have not been set (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (1493 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 59 extension points (20 false positives) (ClassSearcher)  
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::staticFieldOffset has been called by org.apache.felix.framework.util.SecureAction (file:/home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/lib/org.apache.felix.framework-7.0.5.jar)
+WARNING: Please consider reporting this to the maintainers of class org.apache.felix.framework.util.SecureAction
+WARNING: sun.misc.Unsafe::staticFieldOffset will be removed in a future release
+INFO  HEADLESS Script Paths:
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/SwiftDemangler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/VersionTracking/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/DATA/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/JVM/ghidra_scripts
+    /home/rick/Documents/Rebuilds/Autobahn Raser III/original-game-decompiled/scripts/ghidra
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/8051/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/Atmel/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/FileFormats/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/PyGhidra/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Debug/Debugger/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/PDB/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/PIC/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Decompiler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/BytePatterns/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/FunctionID/ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Opening existing project: /home/rick/Documents/Rebuilds/Autobahn Raser III/original-game-decompiled/analysis-projects/game__spel.dat__annotated/analysis (HeadlessAnalyzer)  
+INFO  Opening project: /home/rick/Documents/Rebuilds/Autobahn Raser III/original-game-decompiled/analysis-projects/game__spel.dat__annotated/analysis (HeadlessProject)  
+INFO  REPORT: Processing project file: /spel.dat (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: ApplyAnnotations.java '/home/rick/Documents/Rebuilds/Autobahn Raser III/original-game-decompiled/decompiled/game__spel.dat/annotated/annotations_applied.csv'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /home/rick/Documents/Rebuilds/Autobahn Raser III/original-game-decompiled/scripts/ghidra/ApplyAnnotations.java (HeadlessAnalyzer)  
+INFO  ApplyAnnotations.java> ANNOTATIONS functions=76 globals=0 comments=0 missing=0 rejected=0 (GhidraScript)  
+INFO  REPORT: Execute script: ExportModule.java '/home/rick/Documents/Rebuilds/Autobahn Raser III/original-game-decompiled/decompiled/game__spel.dat/annotated' '1' '3'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /home/rick/Documents/Rebuilds/Autobahn Raser III/original-game-decompiled/scripts/ghidra/ExportModule.java (HeadlessAnalyzer)  
+INFO  ExportModule.java> exported 1000/17656 (GhidraScript)  
+WARN  Decompiling 00432935, pcode error at 00432953: Unable to resolve constructor at 00432953 (DecompileCallback)  
+WARN  Decompiling 00432c5e, pcode error at 00432c73: Unable to resolve constructor at 00432c73 (DecompileCallback)  
+WARN  Decompiling 00432c5e, pcode error at 00432c68: Unable to resolve constructor at 00432c68 (DecompileCallback)  
+INFO  ExportModule.java> exported 2000/17656 (GhidraScript)  
+INFO  ExportModule.java> exported 3000/17656 (GhidraScript)  
+INFO  ExportModule.java> exported 4000/17656 (GhidraScript)  
+INFO  ExportModule.java> exported 5000/17656 (GhidraScript)  
+INFO  ExportModule.java> exported 6000/17656 (GhidraScript)  
+INFO  ExportModule.java> exported 7000/17656 (GhidraScript)  
+WARN  Decompiling 0050e786, pcode error at 0050e7e7: Unable to resolve constructor at 0050e7e7 (DecompileCallback)  
+WARN  Decompiling 00513cea, pcode error at 00513d28: Unable to resolve constructor at 00513d28 (DecompileCallback)  
+INFO  ExportModule.java> exported 8000/17656 (GhidraScript)  
+WARN  Decompiling 00514a10: Unable to read bytes at ram:03020100 (DecompileCallback)  
+INFO  ExportModule.java> exported 9000/17656 (GhidraScript)  
+INFO  ExportModule.java> exported 10000/17656 (GhidraScript)  
+WARN  Decompiling 00563612, pcode error at 0056361c: Unable to resolve constructor at 0056361c (DecompileCallback)  
+INFO  ExportModule.java> exported 11000/17656 (GhidraScript)  
+WARN  Decompiling 005a7856, pcode error at 043cfbc0: Could not follow disassembly flow into non-existing memory at 043cfbc0 (DecompileCallback)  
+WARN  Decompiling 005a77e9, pcode error at 005a7812: Unable to resolve constructor at 005a7812 (DecompileCallback)  
+WARN  Decompiling 005a78d9, pcode error at 90005a79: Could not follow disassembly flow into non-existing memory at 90005a79 (DecompileCallback)  
+WARN  Decompiling 005a7981, pcode error at 005a79aa: Unable to resolve constructor at 005a79aa (DecompileCallback)  
+WARN  Decompiling 005ab119, pcode error at 005ab142: Unable to resolve constructor at 005ab142 (DecompileCallback)  
+WARN  Decompiling 005ab209, pcode error at 90005ab3: Could not follow disassembly flow into non-existing memory at 90005ab3 (DecompileCallback)  
+WARN  Decompiling 005ab2b1, pcode error at 005ab2da: Unable to resolve constructor at 005ab2da (DecompileCallback)  
+INFO  ExportModule.java> exported 12000/17656 (GhidraScript)  
+INFO  ExportModule.java> exported 13000/17656 (GhidraScript)  
+INFO  ExportModule.java> exported 14000/17656 (GhidraScript)  
+INFO  ExportModule.java> exported 15000/17656 (GhidraScript)  
+INFO  ExportModule.java> exported 16000/17656 (GhidraScript)  
+INFO  ExportModule.java> exported 17000/17656 (GhidraScript)  
+INFO  ExportModule.java> EXPORT COMPLETE functions=17656 decompiled=17654 assembly_only=2 out=/home/rick/Documents/Rebuilds/Autobahn Raser III/original-game-decompiled/decompiled/game__spel.dat/annotated (GhidraScript)  
+INFO  REPORT: Save succeeded for processed file: /spel.dat (HeadlessAnalyzer)  

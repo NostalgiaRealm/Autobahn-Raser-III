@@ -1,0 +1,23 @@
+{
+ "program": "stream_001_00004c4a.exe",
+ "language": "x86:LE:32:default",
+ "compiler_spec": "windows",
+ "image_base": "10000000",
+ "ghidra_version": "12.1.4",
+ "functions": 432,
+ "decompiled": 432,
+ "assembly_only": 0,
+ "retried": 0,
+ "decompiled_with_fallback_style": 0,
+ "strings": 660,
+ "instructions": 37060,
+ "executable_bytes": 110080,
+ "executable_bytes_without_instructions": 1571,
+ "gap_padding_bytes": 793,
+ "gap_defined_data_bytes": 686,
+ "gap_ambiguous_bytes": 5,
+ "instruction_bytes_outside_functions": 35,
+ "unreachable_after_noreturn_regions": 2,
+ "unreachable_after_noreturn_bytes": 8,
+ "error_bookmarks": 9
+}

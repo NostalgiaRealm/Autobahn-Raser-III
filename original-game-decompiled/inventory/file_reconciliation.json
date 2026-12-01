@@ -1,0 +1,26 @@
+{
+ "install": {
+  "fingerprint_files": 131,
+  "copied_files": 131,
+  "missing": [],
+  "hash_mismatch": [],
+  "extra": []
+ },
+ "iso_copy": {
+  "sha256_at_extraction": "d8170461af3ae78b98945de6b791b5b5b14be447aedc70546b3b3e836ead7bd4",
+  "sha256_now": "d8170461af3ae78b98945de6b791b5b5b14be447aedc70546b3b3e836ead7bd4",
+  "unchanged": true
+ },
+ "disc": {
+  "iso_records": 204,
+  "extracted_files": 204,
+  "missing": [],
+  "mismatched": [],
+  "unreferenced_nonzero_bytes": 0,
+  "bytes_past_volume": -4096
+ },
+ "install_log": {
+  "logged_file_operations": 37,
+  "not_collected": []
+ }
+}

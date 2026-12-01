@@ -1,0 +1,317 @@
+openjdk version "25.0.5" 2026-10-20
+OpenJDK Runtime Environment (Red_Hat-25.0.5.0.8-3) (build 25.0.5+8)
+OpenJDK 64-Bit Server VM (Red_Hat-25.0.5.0.8-3) (build 25.0.5+8, mixed mode)
+INFO  Using log config file: jar:file:/home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: /home/rick/.config/ghidra/ghidra_12.1.4_PUBLIC/application.log (LoggingInitialization)  
+INFO  Loading user preferences: /home/rick/.config/ghidra/ghidra_12.1.4_PUBLIC/preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (826 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: NativePRNGNonBlocking (SecureRandomFactory)  
+INFO  Trust manager disabled, cacerts have not been set (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (1736 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 59 extension points (20 false positives) (ClassSearcher)  
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::staticFieldOffset has been called by org.apache.felix.framework.util.SecureAction (file:/home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/lib/org.apache.felix.framework-7.0.5.jar)
+WARNING: Please consider reporting this to the maintainers of class org.apache.felix.framework.util.SecureAction
+WARNING: sun.misc.Unsafe::staticFieldOffset will be removed in a future release
+INFO  HEADLESS Script Paths:
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/SwiftDemangler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/VersionTracking/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/DATA/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/JVM/ghidra_scripts
+    /home/rick/Documents/Rebuilds/Autobahn Raser III/original-game-decompiled/scripts/ghidra
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/8051/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/Atmel/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/FileFormats/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/PyGhidra/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Debug/Debugger/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/PDB/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/PIC/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Decompiler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/BytePatterns/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/FunctionID/ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Creating project: /home/rick/Documents/Rebuilds/Autobahn Raser III/original-game-decompiled/analysis-projects/game__spel.dat/analysis (HeadlessAnalyzer)  
+INFO  Creating project: /home/rick/Documents/Rebuilds/Autobahn Raser III/original-game-decompiled/analysis-projects/game__spel.dat/analysis (DefaultProject)  
+INFO  REPORT: Processing input files:  (HeadlessAnalyzer)  
+INFO       project: /home/rick/Documents/Rebuilds/Autobahn Raser III/original-game-decompiled/analysis-projects/game__spel.dat/analysis (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///home/rick/Documents/Rebuilds/Autobahn Raser III/original-game-decompiled/original/install/spel.dat (HeadlessAnalyzer)  
+INFO  Using Loader: Portable Executable (PE) (ProgramLoader)  
+INFO  Using Language/Compiler: x86:LE:32:default:windows (ProgramLoader)  
+INFO  Using Library Search Path: [., /bin, /lib, /lib64, /lib/x86_64-linux-gnu, /lib/aarch64-linux-gnu, /usr/bin, /usr/lib, /usr/X11R6/bin, /usr/X11R6/lib, /usr/java/packages/lib, /usr/lib64] (ProgramLoader)  
+INFO  Additional info:
+Loading file:///home/rick/Documents/Rebuilds/Autobahn Raser III/original-game-decompiled/original/install/spel.dat?MD5=15615b362a3a11e9fd24036aa71f4f2a...
+------------------------------------------------
+
+Searching 7 paths for library ADVAPI32.DLL...
+Library not found.
+------------------------------------------------
+
+Searching 7 paths for library DDRAW.DLL...
+Library not found.
+------------------------------------------------
+
+Searching 7 paths for library DINPUT.DLL...
+Library not found.
+------------------------------------------------
+
+Searching 7 paths for library DSOUND.DLL...
+Library not found.
+------------------------------------------------
+
+Searching 7 paths for library GDI32.DLL...
+Library not found.
+------------------------------------------------
+
+Searching 7 paths for library KERNEL32.DLL...
+Library not found.
+------------------------------------------------
+
+Searching 7 paths for library SHELL32.DLL...
+Library not found.
+------------------------------------------------
+
+Searching 7 paths for library USER32.DLL...
+Library not found.
+------------------------------------------------
+
+Searching 7 paths for library WINMM.DLL...
+Library not found.
+------------------------------------------------
+
+Applying /home/rick/.config/ghidra/ghidra_12.1.4_PUBLIC/symbols/win32/ddraw.exports
+Applying /home/rick/.config/ghidra/ghidra_12.1.4_PUBLIC/symbols/win32/dinput.exports
+Applying /home/rick/.config/ghidra/ghidra_12.1.4_PUBLIC/symbols/win32/dsound.exports
+Linking the External Programs of 'spel.dat' to imported libraries...
+  [USER32.DLL] -> not found in project
+  [DDRAW.DLL] -> not found in project
+  [DINPUT.DLL] -> not found in project
+  [DSOUND.DLL] -> not found in project
+  [SHELL32.DLL] -> not found in project
+  [KERNEL32.DLL] -> not found in project
+  [ADVAPI32.DLL] -> not found in project
+  [GDI32.DLL] -> not found in project
+  [WINMM.DLL] -> not found in project
+------------------------------------------------
+
+ (ProgramLoader)  
+INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: ConfigureAnalysis.java 'deep'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /home/rick/Documents/Rebuilds/Autobahn Raser III/original-game-decompiled/scripts/ghidra/ConfigureAnalysis.java (HeadlessAnalyzer)  
+INFO  ConfigureAnalysis.java> CONFIGURED analysis mode=deep (GhidraScript)  
+INFO  ANALYZING all memory and code: file:///home/rick/Documents/Rebuilds/Autobahn Raser III/original-game-decompiled/original/install/spel.dat (HeadlessAnalyzer)  
+WARN  Ignoring leading '_' chars on no-return name '___raise_securityfailure' specified in file: /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/PEFunctionsThatDoNotReturn (NoReturnFunctionAnalyzer)  
+WARN  Ignoring leading '_' chars on no-return name '___report_rangecheckfailure' specified in file: /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/PEFunctionsThatDoNotReturn (NoReturnFunctionAnalyzer)  
+INFO  Skipping PDB processing: failed to locate PDB file in configured locations (PdbUniversalAnalyzer)  
+INFO  Use a script to set the PDB file location. I.e.,
+    PdbAnalyzer.setPdbFileOption(currentProgram, new File("/path/to/pdb/file.pdb")); or
+    PdbUniversalAnalyzer.setPdbFileOption(currentProgram, new File("/path/to/pdb/file.pdb"));
+Or set the symbol server search configuration using:    PdbPlugin.saveSymbolServerServiceConfig(...);
+ This must be done using a pre-script (prior to analysis). (PdbUniversalAnalyzer)  
+INFO  Packed database cache: /var/tmp/rick-ghidra/packed-db-cache (PackedDatabaseCache)  
+INFO  Unprocessed TypeDescriptor: char * (TypeDescriptorModel)  
+INFO  Unprocessed TypeDescriptor: char * (TypeDescriptorModel)  
+INFO  Unprocessed TypeDescriptor: char * (TypeDescriptorModel)  
+INFO  Unprocessed TypeDescriptor: char * (TypeDescriptorModel)  
+INFO  Unprocessed TypeDescriptor: char * (TypeDescriptorModel)  
+INFO  Unprocessed TypeDescriptor: char * (TypeDescriptorModel)  
+INFO  Unprocessed TypeDescriptor: char * (TypeDescriptorModel)  
+INFO  Unprocessed TypeDescriptor: char * (TypeDescriptorModel)  
+INFO  Unprocessed TypeDescriptor: char * (TypeDescriptorModel)  
+INFO  Unprocessed TypeDescriptor: char * (TypeDescriptorModel)  
+INFO  Unprocessed TypeDescriptor: char * (TypeDescriptorModel)  
+INFO  Unprocessed TypeDescriptor: char * (TypeDescriptorModel)  
+INFO  Unprocessed TypeDescriptor: char * (TypeDescriptorModel)  
+INFO  Unprocessed TypeDescriptor: char * (TypeDescriptorModel)  
+INFO  Unprocessed TypeDescriptor: char * (TypeDescriptorModel)  
+INFO  Unprocessed TypeDescriptor: char * (TypeDescriptorModel)  
+INFO  Unprocessed TypeDescriptor: char * (TypeDescriptorModel)  
+INFO  Unprocessed TypeDescriptor: char * (TypeDescriptorModel)  
+INFO  Unprocessed TypeDescriptor: char * (TypeDescriptorModel)  
+INFO  Unprocessed TypeDescriptor: char * (TypeDescriptorModel)  
+INFO  Unprocessed TypeDescriptor: char * (TypeDescriptorModel)  
+INFO  Unprocessed TypeDescriptor: char * (TypeDescriptorModel)  
+INFO  Unprocessed TypeDescriptor: char * (TypeDescriptorModel)  
+INFO  Unprocessed TypeDescriptor: char * (TypeDescriptorModel)  
+INFO  Unprocessed TypeDescriptor: char * (TypeDescriptorModel)  
+INFO  Unprocessed TypeDescriptor: char * (TypeDescriptorModel)  
+INFO  Unprocessed TypeDescriptor: char * (TypeDescriptorModel)  
+INFO  Unprocessed TypeDescriptor: char * (TypeDescriptorModel)  
+INFO  Unprocessed TypeDescriptor: int (TypeDescriptorModel)  
+INFO  Unprocessed TypeDescriptor: int (TypeDescriptorModel)  
+INFO  Unprocessed TypeDescriptor: int (TypeDescriptorModel)  
+INFO  Unprocessed TypeDescriptor: int (TypeDescriptorModel)  
+WARN  Decompiling 00514a10: Unable to read bytes at ram:03020100 (DecompileCallback)  
+INFO  Unprocessed TypeDescriptor: char * (TypeDescriptorModel)  
+INFO  Unprocessed TypeDescriptor: char * (TypeDescriptorModel)  
+INFO  Unprocessed TypeDescriptor: void * (TypeDescriptorModel)  
+INFO  Unprocessed TypeDescriptor: void * (TypeDescriptorModel)  
+INFO  Unprocessed TypeDescriptor: int (TypeDescriptorModel)  
+INFO  Unprocessed TypeDescriptor: int (TypeDescriptorModel)  
+INFO  Unprocessed TypeDescriptor: char * (TypeDescriptorModel)  
+INFO  Unprocessed TypeDescriptor: char * (TypeDescriptorModel)  
+INFO  Unprocessed TypeDescriptor: char * (TypeDescriptorModel)  
+INFO  Unprocessed TypeDescriptor: char * (TypeDescriptorModel)  
+INFO  Unprocessed TypeDescriptor: char * (TypeDescriptorModel)  
+INFO  Unprocessed TypeDescriptor: char * (TypeDescriptorModel)  
+INFO  Unprocessed TypeDescriptor: char * (TypeDescriptorModel)  
+INFO  Unprocessed TypeDescriptor: char * (TypeDescriptorModel)  
+INFO  Unprocessed TypeDescriptor: void * (TypeDescriptorModel)  
+INFO  Unprocessed TypeDescriptor: void * (TypeDescriptorModel)  
+INFO  Unprocessed TypeDescriptor: char * (TypeDescriptorModel)  
+INFO  Unprocessed TypeDescriptor: char * (TypeDescriptorModel)  
+INFO  Unprocessed TypeDescriptor: char * (TypeDescriptorModel)  
+INFO  Unprocessed TypeDescriptor: char * (TypeDescriptorModel)  
+INFO  Unprocessed TypeDescriptor: char * (TypeDescriptorModel)  
+INFO  Unprocessed TypeDescriptor: char * (TypeDescriptorModel)  
+INFO  Unprocessed TypeDescriptor: char * (TypeDescriptorModel)  
+INFO  Unprocessed TypeDescriptor: char * (TypeDescriptorModel)  
+INFO  Unprocessed TypeDescriptor: char * (TypeDescriptorModel)  
+INFO  Unprocessed TypeDescriptor: char * (TypeDescriptorModel)  
+INFO  Unprocessed TypeDescriptor: char * (TypeDescriptorModel)  
+INFO  Unprocessed TypeDescriptor: char * (TypeDescriptorModel)  
+INFO  Unprocessed TypeDescriptor: char * (TypeDescriptorModel)  
+INFO  Unprocessed TypeDescriptor: char * (TypeDescriptorModel)  
+INFO  Unprocessed TypeDescriptor: char * (TypeDescriptorModel)  
+INFO  Unprocessed TypeDescriptor: char * (TypeDescriptorModel)  
+INFO  Unprocessed TypeDescriptor: char * (TypeDescriptorModel)  
+INFO  Unprocessed TypeDescriptor: char * (TypeDescriptorModel)  
+INFO  Unprocessed TypeDescriptor: char * (TypeDescriptorModel)  
+INFO  Unprocessed TypeDescriptor: char * (TypeDescriptorModel)  
+INFO  Unprocessed TypeDescriptor: char * (TypeDescriptorModel)  
+INFO  Unprocessed TypeDescriptor: char * (TypeDescriptorModel)  
+INFO  Unprocessed TypeDescriptor: int (TypeDescriptorModel)  
+INFO  Unprocessed TypeDescriptor: int (TypeDescriptorModel)  
+INFO  Unprocessed TypeDescriptor: int (TypeDescriptorModel)  
+INFO  Unprocessed TypeDescriptor: int (TypeDescriptorModel)  
+INFO  Applied data type archive: windows_vs12_32 (ApplyDataArchiveAnalyzer)  
+INFO  Applied data type archive: windows_vs12_32 (ApplyDataArchiveAnalyzer)  
+WARN  Decompiling 00514a10: Unable to read bytes at ram:03020100 (DecompileCallback)  
+INFO  -----------------------------------------------------
+    ASCII Strings                              0.453 secs
+    Apply Data Archives                        0.152 secs
+    Call Convention ID                         0.031 secs
+    Call-Fixup Installer                       0.226 secs
+    Create Address Tables                      0.203 secs
+    Create Address Tables - One Time           1.038 secs
+    Create Function                            0.936 secs
+    Data Reference                             0.692 secs
+    Decompiler Parameter ID                   12.250 secs
+    Decompiler Switch Analysis                14.061 secs
+    Demangler Microsoft                        0.173 secs
+    Disassemble                                1.496 secs
+    Disassemble Entry Points                   1.356 secs
+    Embedded Media                             0.017 secs
+    External Entry References                  0.001 secs
+    Function ID                                1.809 secs
+    Function Start Pre Search                  0.021 secs
+    Function Start Search                      0.151 secs
+    Function Start Search After Code           0.081 secs
+    Function Start Search After Data           0.094 secs
+    Function Start Search delayed - One Time   0.007 secs
+    Non-Returning Functions - Discovered       1.210 secs
+    Non-Returning Functions - Known            0.002 secs
+    PDB Universal                              0.008 secs
+    Reference                                  0.874 secs
+    Scalar Operand References                  1.261 secs
+    Shared Return Calls                        0.580 secs
+    Stack                                      7.367 secs
+    Subroutine References                      0.853 secs
+    Subroutine References - One Time           0.007 secs
+    Windows x86 PE Exception Handling          3.358 secs
+    Windows x86 PE RTTI Analyzer               0.225 secs
+    Windows x86 Thread Environment Block (TEB) Analyzer     0.010 secs
+    WindowsResourceReference                   0.336 secs
+    X86 Function Callee Purge                  3.360 secs
+    x86 Constant Reference Analyzer            6.597 secs
+-----------------------------------------------------
+     Total Time   61 secs
+-----------------------------------------------------
+ (AutoAnalysisManager)  
+INFO  REPORT: Analysis succeeded for file: file:///home/rick/Documents/Rebuilds/Autobahn Raser III/original-game-decompiled/original/install/spel.dat (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: RecoverGaps.java '/home/rick/Documents/Rebuilds/Autobahn Raser III/original-game-decompiled/decompiled/game__spel.dat' '1'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /home/rick/Documents/Rebuilds/Autobahn Raser III/original-game-decompiled/scripts/ghidra/RecoverGaps.java (HeadlessAnalyzer)  
+INFO  RecoverGaps.java> RECOVERGAPS prepass removed_padding=0 switch_parents_fixed=0 unreachable_regions=33 (GhidraScript)  
+WARN  Decompiling 00432c5e, pcode error at 00432c73: Unable to resolve constructor at 00432c73 (DecompileCallback)  
+WARN  Decompiling 00432c5e, pcode error at 00432c68: Unable to resolve constructor at 00432c68 (DecompileCallback)  
+WARN  Decompiling 00432935, pcode error at 00432953: Unable to resolve constructor at 00432953 (DecompileCallback)  
+WARN  Decompiling 0050e786, pcode error at 0050e7e7: Unable to resolve constructor at 0050e7e7 (DecompileCallback)  
+WARN  Decompiling 00513cea, pcode error at 00513d28: Unable to resolve constructor at 00513d28 (DecompileCallback)  
+WARN  Decompiling 00563612, pcode error at 0056361c: Unable to resolve constructor at 0056361c (DecompileCallback)  
+WARN  Decompiling 005a7981, pcode error at 005a79aa: Unable to resolve constructor at 005a79aa (DecompileCallback)  
+WARN  Decompiling 005a77e9, pcode error at 005a7812: Unable to resolve constructor at 005a7812 (DecompileCallback)  
+WARN  Decompiling 005a7856, pcode error at 043cfbc0: Could not follow disassembly flow into non-existing memory at 043cfbc0 (DecompileCallback)  
+WARN  Decompiling 005a78d9, pcode error at 90005a79: Could not follow disassembly flow into non-existing memory at 90005a79 (DecompileCallback)  
+WARN  Decompiling 005ab2b1, pcode error at 005ab2da: Unable to resolve constructor at 005ab2da (DecompileCallback)  
+WARN  Decompiling 005ab209, pcode error at 90005ab3: Could not follow disassembly flow into non-existing memory at 90005ab3 (DecompileCallback)  
+WARN  Decompiling 005ab119, pcode error at 005ab142: Unable to resolve constructor at 005ab142 (DecompileCallback)  
+INFO  RecoverGaps.java> RECOVERGAPS seeds=0 orphan=5310 prologue=306 fragment=591 (GhidraScript)  
+INFO  REPORT: Execute script: ExportModule.java '/home/rick/Documents/Rebuilds/Autobahn Raser III/original-game-decompiled/decompiled/game__spel.dat' '1' '3'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /home/rick/Documents/Rebuilds/Autobahn Raser III/original-game-decompiled/scripts/ghidra/ExportModule.java (HeadlessAnalyzer)  
+INFO  ExportModule.java> exported 1000/17656 (GhidraScript)  
+WARN  Decompiling 00432935, pcode error at 00432953: Unable to resolve constructor at 00432953 (DecompileCallback)  
+WARN  Decompiling 00432c5e, pcode error at 00432c73: Unable to resolve constructor at 00432c73 (DecompileCallback)  
+WARN  Decompiling 00432c5e, pcode error at 00432c68: Unable to resolve constructor at 00432c68 (DecompileCallback)  
+INFO  ExportModule.java> exported 2000/17656 (GhidraScript)  
+INFO  ExportModule.java> exported 3000/17656 (GhidraScript)  
+INFO  ExportModule.java> exported 4000/17656 (GhidraScript)  
+INFO  ExportModule.java> exported 5000/17656 (GhidraScript)  
+INFO  ExportModule.java> exported 6000/17656 (GhidraScript)  
+INFO  ExportModule.java> exported 7000/17656 (GhidraScript)  
+WARN  Decompiling 0050e786, pcode error at 0050e7e7: Unable to resolve constructor at 0050e7e7 (DecompileCallback)  
+WARN  Decompiling 00513cea, pcode error at 00513d28: Unable to resolve constructor at 00513d28 (DecompileCallback)  
+INFO  ExportModule.java> exported 8000/17656 (GhidraScript)  
+WARN  Decompiling 00514a10: Unable to read bytes at ram:03020100 (DecompileCallback)  
+INFO  ExportModule.java> exported 9000/17656 (GhidraScript)  
+INFO  ExportModule.java> exported 10000/17656 (GhidraScript)  
+WARN  Decompiling 00563612, pcode error at 0056361c: Unable to resolve constructor at 0056361c (DecompileCallback)  
+INFO  ExportModule.java> exported 11000/17656 (GhidraScript)  
+WARN  Decompiling 005a77e9, pcode error at 005a7812: Unable to resolve constructor at 005a7812 (DecompileCallback)  
+WARN  Decompiling 005a7856, pcode error at 043cfbc0: Could not follow disassembly flow into non-existing memory at 043cfbc0 (DecompileCallback)  
+WARN  Decompiling 005a78d9, pcode error at 90005a79: Could not follow disassembly flow into non-existing memory at 90005a79 (DecompileCallback)  
+WARN  Decompiling 005a7981, pcode error at 005a79aa: Unable to resolve constructor at 005a79aa (DecompileCallback)  
+WARN  Decompiling 005ab119, pcode error at 005ab142: Unable to resolve constructor at 005ab142 (DecompileCallback)  
+WARN  Decompiling 005ab209, pcode error at 90005ab3: Could not follow disassembly flow into non-existing memory at 90005ab3 (DecompileCallback)  
+WARN  Decompiling 005ab2b1, pcode error at 005ab2da: Unable to resolve constructor at 005ab2da (DecompileCallback)  
+INFO  ExportModule.java> exported 12000/17656 (GhidraScript)  
+INFO  ExportModule.java> exported 13000/17656 (GhidraScript)  
+INFO  ExportModule.java> exported 14000/17656 (GhidraScript)  
+INFO  ExportModule.java> exported 15000/17656 (GhidraScript)  
+INFO  ExportModule.java> exported 16000/17656 (GhidraScript)  
+INFO  ExportModule.java> exported 17000/17656 (GhidraScript)  
+INFO  ExportModule.java> EXPORT COMPLETE functions=17656 decompiled=17654 assembly_only=2 out=/home/rick/Documents/Rebuilds/Autobahn Raser III/original-game-decompiled/decompiled/game__spel.dat (GhidraScript)  
+INFO  ANALYZING changes made by post scripts: file:///home/rick/Documents/Rebuilds/Autobahn Raser III/original-game-decompiled/original/install/spel.dat (HeadlessAnalyzer)  
+INFO  -----------------------------------------------------
+    Call Convention ID                         0.000 secs
+    Call-Fixup Installer                       0.000 secs
+    Decompiler Parameter ID                    1.057 secs
+    Decompiler Switch Analysis                 0.000 secs
+    Function Start Search                      0.001 secs
+    Function Start Search After Code           0.000 secs
+    Non-Returning Functions - Discovered       0.000 secs
+    Reference                                  0.000 secs
+    Scalar Operand References                  0.000 secs
+    Shared Return Calls                        0.000 secs
+    Stack                                      0.003 secs
+    Subroutine References                      0.000 secs
+    WindowsResourceReference                   0.215 secs
+    X86 Function Callee Purge                  0.000 secs
+    x86 Constant Reference Analyzer            0.001 secs
+-----------------------------------------------------
+     Total Time   1 secs
+-----------------------------------------------------
+ (AutoAnalysisManager)  
+INFO  REPORT: Post-analysis succeeded for file: file:///home/rick/Documents/Rebuilds/Autobahn Raser III/original-game-decompiled/original/install/spel.dat (HeadlessAnalyzer)  
+INFO  /spel.dat: file created (rick) (LocalFileSystem)  
+INFO  REPORT: Save succeeded for: /spel.dat (analysis:/spel.dat) (HeadlessAnalyzer)  
+INFO  REPORT: Import succeeded (HeadlessAnalyzer)  

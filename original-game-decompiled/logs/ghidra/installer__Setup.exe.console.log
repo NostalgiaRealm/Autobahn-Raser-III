@@ -1,0 +1,191 @@
+openjdk version "25.0.5" 2026-10-20
+OpenJDK Runtime Environment (Red_Hat-25.0.5.0.8-3) (build 25.0.5+8)
+OpenJDK 64-Bit Server VM (Red_Hat-25.0.5.0.8-3) (build 25.0.5+8, mixed mode)
+INFO  Using log config file: jar:file:/home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: /home/rick/.config/ghidra/ghidra_12.1.4_PUBLIC/application.log (LoggingInitialization)  
+INFO  Loading user preferences: /home/rick/.config/ghidra/ghidra_12.1.4_PUBLIC/preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (755 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: NativePRNGNonBlocking (SecureRandomFactory)  
+INFO  Trust manager disabled, cacerts have not been set (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (1517 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 59 extension points (20 false positives) (ClassSearcher)  
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::staticFieldOffset has been called by org.apache.felix.framework.util.SecureAction (file:/home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/lib/org.apache.felix.framework-7.0.5.jar)
+WARNING: Please consider reporting this to the maintainers of class org.apache.felix.framework.util.SecureAction
+WARNING: sun.misc.Unsafe::staticFieldOffset will be removed in a future release
+INFO  HEADLESS Script Paths:
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/SwiftDemangler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/VersionTracking/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/DATA/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/JVM/ghidra_scripts
+    /home/rick/Documents/Rebuilds/Autobahn Raser III/original-game-decompiled/scripts/ghidra
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/8051/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/Atmel/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/FileFormats/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/PyGhidra/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Debug/Debugger/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/PDB/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/PIC/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Decompiler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/BytePatterns/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/FunctionID/ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Creating project: /home/rick/Documents/Rebuilds/Autobahn Raser III/original-game-decompiled/analysis-projects/installer__Setup.exe/analysis (HeadlessAnalyzer)  
+INFO  Creating project: /home/rick/Documents/Rebuilds/Autobahn Raser III/original-game-decompiled/analysis-projects/installer__Setup.exe/analysis (DefaultProject)  
+INFO  REPORT: Processing input files:  (HeadlessAnalyzer)  
+INFO       project: /home/rick/Documents/Rebuilds/Autobahn Raser III/original-game-decompiled/analysis-projects/installer__Setup.exe/analysis (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///home/rick/Documents/Rebuilds/Autobahn Raser III/original-game-decompiled/original/disc/service/Setup.exe (HeadlessAnalyzer)  
+INFO  Using Loader: New Executable (NE) (ProgramLoader)  
+INFO  Using Language/Compiler: x86:LE:16:Protected Mode:default (ProgramLoader)  
+INFO  Using Library Search Path: [., /bin, /lib, /lib64, /lib/x86_64-linux-gnu, /lib/aarch64-linux-gnu, /usr/bin, /usr/lib, /usr/X11R6/bin, /usr/X11R6/lib, /usr/java/packages/lib, /usr/lib64] (ProgramLoader)  
+INFO  Additional info:
+Loading file:///home/rick/Documents/Rebuilds/Autobahn Raser III/original-game-decompiled/original/disc/service/Setup.exe?MD5=8e663ec2986b32d673689a635d0447a4...
+------------------------------------------------
+
+Searching 7 paths for library GDI...
+Library not found.
+------------------------------------------------
+
+Searching 7 paths for library KERNEL...
+Library not found.
+------------------------------------------------
+
+Searching 7 paths for library USER...
+Library not found.
+------------------------------------------------
+
+Applying /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/symbols/win16/kernel.exports
+Applying /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/symbols/win16/gdi.exports
+Applying /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/symbols/win16/user.exports
+Linking the External Programs of 'Setup.exe' to imported libraries...
+  [KERNEL] -> not found in project
+  [GDI] -> not found in project
+  [USER] -> not found in project
+------------------------------------------------
+
+ (ProgramLoader)  
+INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: ConfigureAnalysis.java 'deep'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /home/rick/Documents/Rebuilds/Autobahn Raser III/original-game-decompiled/scripts/ghidra/ConfigureAnalysis.java (HeadlessAnalyzer)  
+INFO  ConfigureAnalysis.java> CONFIGURED analysis mode=deep (GhidraScript)  
+INFO  ANALYZING all memory and code: file:///home/rick/Documents/Rebuilds/Autobahn Raser III/original-game-decompiled/original/disc/service/Setup.exe (HeadlessAnalyzer)  
+INFO  Packed database cache: /var/tmp/rick-ghidra/packed-db-cache (PackedDatabaseCache)  
+INFO  Applied data type archive: generic_clib (ApplyDataArchiveAnalyzer)  
+INFO  -----------------------------------------------------
+    ASCII Strings                              0.222 secs
+    Apply Data Archives                        0.537 secs
+    Call Convention ID                         0.002 secs
+    Call-Fixup Installer                       0.002 secs
+    Create Address Tables                      0.007 secs
+    Create Function                            0.028 secs
+    Data Reference                             0.000 secs
+    Decompiler Parameter ID                    1.308 secs
+    Decompiler Switch Analysis                 0.312 secs
+    Demangler GNU                              0.007 secs
+    Disassemble                                0.005 secs
+    Disassemble Entry Points                   0.203 secs
+    Embedded Media                             0.006 secs
+    External Entry References                  0.000 secs
+    Function ID                                0.013 secs
+    Function Start Search                      0.004 secs
+    Non-Returning Functions - Discovered       0.030 secs
+    Reference                                  0.007 secs
+    Scalar Operand References                  0.037 secs
+    Segmented X86 Calling Conventions          0.008 secs
+    Shared Return Calls                        0.011 secs
+    Stack                                      0.137 secs
+    Subroutine References                      0.009 secs
+    Subroutine References - One Time           0.000 secs
+    X86 Function Callee Purge                  0.013 secs
+    x86 Constant Reference Analyzer            0.172 secs
+-----------------------------------------------------
+     Total Time   3 secs
+-----------------------------------------------------
+ (AutoAnalysisManager)  
+INFO  REPORT: Analysis succeeded for file: file:///home/rick/Documents/Rebuilds/Autobahn Raser III/original-game-decompiled/original/disc/service/Setup.exe (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: RecoverGaps.java '/home/rick/Documents/Rebuilds/Autobahn Raser III/original-game-decompiled/decompiled/installer__Setup.exe' '1'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /home/rick/Documents/Rebuilds/Autobahn Raser III/original-game-decompiled/scripts/ghidra/RecoverGaps.java (HeadlessAnalyzer)  
+INFO  RecoverGaps.java> RECOVERGAPS prepass removed_padding=0 switch_parents_fixed=0 unreachable_regions=0 (GhidraScript)  
+INFO  RecoverGaps.java> RECOVERGAPS seeds=0 orphan=0 prologue=1 fragment=2 (GhidraScript)  
+INFO  REPORT: Execute script: ExportModule.java '/home/rick/Documents/Rebuilds/Autobahn Raser III/original-game-decompiled/decompiled/installer__Setup.exe' '1' '3'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /home/rick/Documents/Rebuilds/Autobahn Raser III/original-game-decompiled/scripts/ghidra/ExportModule.java (HeadlessAnalyzer)  
+WARN  Decompiling 1020:0004, pcode error at 1020:0004: Unable to disassemble EXTERNAL block location: 1020:0004 (DecompileCallback)  
+WARN  Decompiling 1020:0000, pcode error at 1020:0000: Unable to disassemble EXTERNAL block location: 1020:0000 (DecompileCallback)  
+WARN  Decompiling 1020:0008, pcode error at 1020:0008: Unable to disassemble EXTERNAL block location: 1020:0008 (DecompileCallback)  
+WARN  Decompiling 1020:000c, pcode error at 1020:000c: Unable to disassemble EXTERNAL block location: 1020:000c (DecompileCallback)  
+WARN  Decompiling 1020:0010, pcode error at 1020:0010: Unable to disassemble EXTERNAL block location: 1020:0010 (DecompileCallback)  
+WARN  Decompiling 1020:0014, pcode error at 1020:0014: Unable to disassemble EXTERNAL block location: 1020:0014 (DecompileCallback)  
+WARN  Decompiling 1020:0018, pcode error at 1020:0018: Unable to disassemble EXTERNAL block location: 1020:0018 (DecompileCallback)  
+WARN  Decompiling 1020:001c, pcode error at 1020:001c: Unable to disassemble EXTERNAL block location: 1020:001c (DecompileCallback)  
+WARN  Decompiling 1020:0020, pcode error at 1020:0020: Unable to disassemble EXTERNAL block location: 1020:0020 (DecompileCallback)  
+WARN  Decompiling 1020:0028, pcode error at 1020:0028: Unable to disassemble EXTERNAL block location: 1020:0028 (DecompileCallback)  
+WARN  Decompiling 1020:0024, pcode error at 1020:0024: Unable to disassemble EXTERNAL block location: 1020:0024 (DecompileCallback)  
+WARN  Decompiling 1020:002c, pcode error at 1020:002c: Unable to disassemble EXTERNAL block location: 1020:002c (DecompileCallback)  
+WARN  Decompiling 1020:0034, pcode error at 1020:0034: Unable to disassemble EXTERNAL block location: 1020:0034 (DecompileCallback)  
+WARN  Decompiling 1020:0030, pcode error at 1020:0030: Unable to disassemble EXTERNAL block location: 1020:0030 (DecompileCallback)  
+WARN  Decompiling 1020:0038, pcode error at 1020:0038: Unable to disassemble EXTERNAL block location: 1020:0038 (DecompileCallback)  
+WARN  Decompiling 1020:003c, pcode error at 1020:003c: Unable to disassemble EXTERNAL block location: 1020:003c (DecompileCallback)  
+WARN  Decompiling 1020:0040, pcode error at 1020:0040: Unable to disassemble EXTERNAL block location: 1020:0040 (DecompileCallback)  
+WARN  Decompiling 1020:0044, pcode error at 1020:0044: Unable to disassemble EXTERNAL block location: 1020:0044 (DecompileCallback)  
+WARN  Decompiling 1020:0048, pcode error at 1020:0048: Unable to disassemble EXTERNAL block location: 1020:0048 (DecompileCallback)  
+WARN  Decompiling 1020:004c, pcode error at 1020:004c: Unable to disassemble EXTERNAL block location: 1020:004c (DecompileCallback)  
+WARN  Decompiling 1020:0050, pcode error at 1020:0050: Unable to disassemble EXTERNAL block location: 1020:0050 (DecompileCallback)  
+WARN  Decompiling 1020:0054, pcode error at 1020:0054: Unable to disassemble EXTERNAL block location: 1020:0054 (DecompileCallback)  
+WARN  Decompiling 1020:005c, pcode error at 1020:005c: Unable to disassemble EXTERNAL block location: 1020:005c (DecompileCallback)  
+WARN  Decompiling 1020:0058, pcode error at 1020:0058: Unable to disassemble EXTERNAL block location: 1020:0058 (DecompileCallback)  
+WARN  Decompiling 1020:0060, pcode error at 1020:0060: Unable to disassemble EXTERNAL block location: 1020:0060 (DecompileCallback)  
+WARN  Decompiling 1020:0064, pcode error at 1020:0064: Unable to disassemble EXTERNAL block location: 1020:0064 (DecompileCallback)  
+WARN  Decompiling 1020:0068, pcode error at 1020:0068: Unable to disassemble EXTERNAL block location: 1020:0068 (DecompileCallback)  
+WARN  Decompiling 1020:006c, pcode error at 1020:006c: Unable to disassemble EXTERNAL block location: 1020:006c (DecompileCallback)  
+WARN  Decompiling 1020:0070, pcode error at 1020:0070: Unable to disassemble EXTERNAL block location: 1020:0070 (DecompileCallback)  
+WARN  Decompiling 1020:0074, pcode error at 1020:0074: Unable to disassemble EXTERNAL block location: 1020:0074 (DecompileCallback)  
+WARN  Decompiling 1020:0078, pcode error at 1020:0078: Unable to disassemble EXTERNAL block location: 1020:0078 (DecompileCallback)  
+WARN  Decompiling 1020:007c, pcode error at 1020:007c: Unable to disassemble EXTERNAL block location: 1020:007c (DecompileCallback)  
+WARN  Decompiling 1020:0080, pcode error at 1020:0080: Unable to disassemble EXTERNAL block location: 1020:0080 (DecompileCallback)  
+WARN  Decompiling 1020:0084, pcode error at 1020:0084: Unable to disassemble EXTERNAL block location: 1020:0084 (DecompileCallback)  
+WARN  Decompiling 1020:0090, pcode error at 1020:0090: Unable to disassemble EXTERNAL block location: 1020:0090 (DecompileCallback)  
+WARN  Decompiling 1020:0088, pcode error at 1020:0088: Unable to disassemble EXTERNAL block location: 1020:0088 (DecompileCallback)  
+WARN  Decompiling 1020:008c, pcode error at 1020:008c: Unable to disassemble EXTERNAL block location: 1020:008c (DecompileCallback)  
+WARN  Decompiling 1020:0094, pcode error at 1020:0094: Unable to disassemble EXTERNAL block location: 1020:0094 (DecompileCallback)  
+WARN  Decompiling 1020:0098, pcode error at 1020:0098: Unable to disassemble EXTERNAL block location: 1020:0098 (DecompileCallback)  
+WARN  Decompiling 1020:009c, pcode error at 1020:009c: Unable to disassemble EXTERNAL block location: 1020:009c (DecompileCallback)  
+WARN  Decompiling 1020:00a0, pcode error at 1020:00a0: Unable to disassemble EXTERNAL block location: 1020:00a0 (DecompileCallback)  
+WARN  Decompiling 1020:00a4, pcode error at 1020:00a4: Unable to disassemble EXTERNAL block location: 1020:00a4 (DecompileCallback)  
+WARN  Decompiling 1020:00a8, pcode error at 1020:00a8: Unable to disassemble EXTERNAL block location: 1020:00a8 (DecompileCallback)  
+WARN  Decompiling 1020:00ac, pcode error at 1020:00ac: Unable to disassemble EXTERNAL block location: 1020:00ac (DecompileCallback)  
+WARN  Decompiling 1020:00b0, pcode error at 1020:00b0: Unable to disassemble EXTERNAL block location: 1020:00b0 (DecompileCallback)  
+WARN  Decompiling 1020:00b8, pcode error at 1020:00b8: Unable to disassemble EXTERNAL block location: 1020:00b8 (DecompileCallback)  
+WARN  Decompiling 1020:00b4, pcode error at 1020:00b4: Unable to disassemble EXTERNAL block location: 1020:00b4 (DecompileCallback)  
+WARN  Decompiling 1020:00bc, pcode error at 1020:00bc: Unable to disassemble EXTERNAL block location: 1020:00bc (DecompileCallback)  
+WARN  Decompiling 1020:00c0, pcode error at 1020:00c0: Unable to disassemble EXTERNAL block location: 1020:00c0 (DecompileCallback)  
+WARN  Decompiling 1020:00c4, pcode error at 1020:00c4: Unable to disassemble EXTERNAL block location: 1020:00c4 (DecompileCallback)  
+WARN  Decompiling 1020:00c8, pcode error at 1020:00c8: Unable to disassemble EXTERNAL block location: 1020:00c8 (DecompileCallback)  
+WARN  Decompiling 1020:00d0, pcode error at 1020:00d0: Unable to disassemble EXTERNAL block location: 1020:00d0 (DecompileCallback)  
+WARN  Decompiling 1020:00cc, pcode error at 1020:00cc: Unable to disassemble EXTERNAL block location: 1020:00cc (DecompileCallback)  
+WARN  Decompiling 1020:00d4, pcode error at 1020:00d4: Unable to disassemble EXTERNAL block location: 1020:00d4 (DecompileCallback)  
+WARN  Decompiling 1020:00d8, pcode error at 1020:00d8: Unable to disassemble EXTERNAL block location: 1020:00d8 (DecompileCallback)  
+WARN  Decompiling 1020:00dc, pcode error at 1020:00dc: Unable to disassemble EXTERNAL block location: 1020:00dc (DecompileCallback)  
+WARN  Decompiling 1020:00e0, pcode error at 1020:00e0: Unable to disassemble EXTERNAL block location: 1020:00e0 (DecompileCallback)  
+WARN  Decompiling 1020:00e4, pcode error at 1020:00e4: Unable to disassemble EXTERNAL block location: 1020:00e4 (DecompileCallback)  
+WARN  Decompiling 1020:00f0, pcode error at 1020:00f0: Unable to disassemble EXTERNAL block location: 1020:00f0 (DecompileCallback)  
+WARN  Decompiling 1020:00e8, pcode error at 1020:00e8: Unable to disassemble EXTERNAL block location: 1020:00e8 (DecompileCallback)  
+WARN  Decompiling 1020:00ec, pcode error at 1020:00ec: Unable to disassemble EXTERNAL block location: 1020:00ec (DecompileCallback)  
+WARN  Decompiling 1020:00f4, pcode error at 1020:00f4: Unable to disassemble EXTERNAL block location: 1020:00f4 (DecompileCallback)  
+WARN  Decompiling 1020:00f8, pcode error at 1020:00f8: Unable to disassemble EXTERNAL block location: 1020:00f8 (DecompileCallback)  
+INFO  ExportModule.java> EXPORT COMPLETE functions=124 decompiled=124 assembly_only=0 out=/home/rick/Documents/Rebuilds/Autobahn Raser III/original-game-decompiled/decompiled/installer__Setup.exe (GhidraScript)  
+INFO  ANALYZING changes made by post scripts: file:///home/rick/Documents/Rebuilds/Autobahn Raser III/original-game-decompiled/original/disc/service/Setup.exe (HeadlessAnalyzer)  
+INFO  REPORT: Post-analysis succeeded for file: file:///home/rick/Documents/Rebuilds/Autobahn Raser III/original-game-decompiled/original/disc/service/Setup.exe (HeadlessAnalyzer)  
+INFO  /Setup.exe: file created (rick) (LocalFileSystem)  
+INFO  REPORT: Save succeeded for: /Setup.exe (analysis:/Setup.exe) (HeadlessAnalyzer)  
+INFO  REPORT: Import succeeded (HeadlessAnalyzer)  

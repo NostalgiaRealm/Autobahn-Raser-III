@@ -1,0 +1,12 @@
+[autorun]
+open=autorun.exe
+icon=data\ARaser3.exe,0 
+[Application Info]
+Appname=Autobahn Raser 3
+AppVersion=1
+AppLanguage=DE
+Execute=setup.exe
+AppWindowName=Autobahn Raser
+
+
+

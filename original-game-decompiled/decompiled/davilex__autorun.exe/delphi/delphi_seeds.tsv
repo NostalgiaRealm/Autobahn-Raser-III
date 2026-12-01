@@ -1,0 +1,119 @@
+address	name	method
+004026a4	TStrings.vmt_00c	Delphi VMT slot
+00402938	TObject.NewInstance	Delphi VMT standard slot
+0040294c	TObject.FreeInstance	Delphi VMT standard slot
+00402994	TObject.Destroy	Delphi VMT standard slot
+00402a68	TObject.SafeCallException	Delphi VMT standard slot
+00402a70	TObject.DefaultHandler	Delphi VMT standard slot
+00402a74	TObject.AfterConstruction	Delphi VMT standard slot
+00402a78	TObject.BeforeDestruction	Delphi VMT standard slot
+00402a7c	TObject.Dispatch	Delphi VMT standard slot
+004051d0	unit_001_finalization	Delphi unit init table
+00405238	unit_001_initialization	Delphi unit init table
+0040546c	unit_000_finalization	Delphi unit init table
+0040549c	unit_000_initialization	Delphi unit init table
+0040560c	unit_002_finalization	Delphi unit init table
+0040563c	unit_002_initialization	Delphi unit init table
+004058e4	unit_003_finalization	Delphi unit init table
+00405914	unit_003_initialization	Delphi unit init table
+00408fc8	EHeapException.FreeInstance	Delphi VMT standard slot
+0040a064	TMultiReadExclusiveWriteSynchronizer.Destroy	Delphi VMT standard slot
+0040ac9c	unit_004_finalization	Delphi unit init table
+0040ade8	unit_004_initialization	Delphi unit init table
+0040ae70	unit_005_finalization	Delphi unit init table
+0040aea0	unit_005_initialization	Delphi unit init table
+0040aea8	unit_006_finalization	Delphi unit init table
+0040aed8	unit_006_initialization	Delphi unit init table
+0040aee0	unit_007_finalization	Delphi unit init table
+0040af10	unit_007_initialization	Delphi unit init table
+0040af88	unit_009_finalization	Delphi unit init table
+0040afb8	unit_009_initialization	Delphi unit init table
+0040afec	unit_008_finalization	Delphi unit init table
+0040b03c	unit_008_initialization	Delphi unit init table
+0040b8c0	TList.Destroy	Delphi VMT standard slot
+0040b8ec	TList.dyn_ffff	Delphi dynamic method table
+0040b988	TList.vmt_004	Delphi VMT slot
+0040ba24	TList.vmt_000	Delphi VMT slot
+0040bbac	TThreadList.Destroy	Delphi VMT standard slot
+0040bc48	TPersistent.Destroy	Delphi VMT standard slot
+0040bc74	TPersistent.vmt_008	Delphi VMT slot
+0040bd78	TPersistent.vmt_000	Delphi VMT slot
+0040bd80	TPersistent.vmt_004	Delphi VMT slot
+0040bd84	TPersistent.dyn_fffe	Delphi dynamic method table
+0040be34	TPersistent.dyn_ffff	Delphi dynamic method table
+0040be38	TStrings.Destroy	Delphi VMT standard slot
+0040be68	TStrings.vmt_034	Delphi VMT slot
+0040be8c	TStrings.vmt_038	Delphi VMT slot
+0040beb0	TStrings.vmt_03c	Delphi VMT slot
+0040bf68	TStrings.vmt_008	Delphi VMT slot
+0040c048	TStrings.vmt_004	Delphi VMT slot
+0040c18c	TStrings.vmt_048	Delphi VMT slot
+0040c274	TStrings.vmt_010	Delphi VMT slot
+0040c27c	TStrings.vmt_018	Delphi VMT slot
+0040c280	TStrings.vmt_04c	Delphi VMT slot
+0040c2d4	TStrings.vmt_01c	Delphi VMT slot
+0040c3bc	TStrings.vmt_050	Delphi VMT slot
+0040c530	TStrings.vmt_058	Delphi VMT slot
+0040c584	TStrings.vmt_05c	Delphi VMT slot
+0040c630	TStrings.vmt_060	Delphi VMT slot
+0040c6e0	TStrings.vmt_020	Delphi VMT slot
+0040c710	TStrings.vmt_024	Delphi VMT slot
+0040c7c4	TStrings.vmt_064	Delphi VMT slot
+0040c81c	TStrings.vmt_068	Delphi VMT slot
+0040c878	TStrings.vmt_028	Delphi VMT slot
+0040c8b0	TStrings.vmt_06c	Delphi VMT slot
+0040c900	TStrings.vmt_02c	Delphi VMT slot
+0040c9c0	TStrings.vmt_030	Delphi VMT slot
+0040caec	TStringList.Destroy	Delphi VMT standard slot
+0040cb48	TStringList.vmt_034	Delphi VMT slot
+0040cbe0	TStringList.vmt_070	Delphi VMT slot
+0040cbfc	TStringList.vmt_074	Delphi VMT slot
+0040cc18	TStringList.vmt_040	Delphi VMT slot
+0040cc50	TStringList.vmt_044	Delphi VMT slot
+0040ccf0	TStringList.vmt_048	Delphi VMT slot
+0040cdb0	TStringList.vmt_078	Delphi VMT slot
+0040ce18	TStringList.vmt_00c	Delphi VMT slot
+0040ce88	TStringList.vmt_010	Delphi VMT slot
+0040ce8c	TStringList.vmt_014	Delphi VMT slot
+0040ce90	TStringList.vmt_018	Delphi VMT slot
+0040cf2c	TStringList.vmt_050	Delphi VMT slot
+0040cf64	TStringList.vmt_054	Delphi VMT slot
+0040d058	TStringList.vmt_020	Delphi VMT slot
+0040d0f4	TStringList.vmt_024	Delphi VMT slot
+0040d228	TStringList.vmt_028	Delphi VMT slot
+0040d244	TStringList.vmt_030	Delphi VMT slot
+0040d254	TStringList.vmt_07c	Delphi VMT slot
+0040d2c4	TStream.vmt_000	Delphi VMT slot
+0040d344	THandleStream.vmt_004	Delphi VMT slot
+0040d354	THandleStream.vmt_008	Delphi VMT slot
+0040d364	THandleStream.vmt_00c	Delphi VMT slot
+0040d370	THandleStream.vmt_000	Delphi VMT slot
+0040d48c	TFileStream.Destroy	Delphi VMT standard slot
+0040dc18	unit_010_finalization	Delphi unit init table
+0040dcc4	unit_010_initialization	Delphi unit init table
+0040ded4	TCustomIniFile.vmt_008	Delphi VMT slot
+0040df98	TCustomIniFile.vmt_00c	Delphi VMT slot
+0040dff4	TCustomIniFile.vmt_010	Delphi VMT slot
+0040e020	TCustomIniFile.vmt_018	Delphi VMT slot
+0040e0d8	TCustomIniFile.vmt_01c	Delphi VMT slot
+0040e190	TCustomIniFile.vmt_020	Delphi VMT slot
+0040e248	TCustomIniFile.vmt_024	Delphi VMT slot
+0040e300	TCustomIniFile.vmt_028	Delphi VMT slot
+0040e360	TCustomIniFile.vmt_02c	Delphi VMT slot
+0040e3c0	TCustomIniFile.vmt_030	Delphi VMT slot
+0040e424	TCustomIniFile.vmt_034	Delphi VMT slot
+0040e49c	TCustomIniFile.vmt_014	Delphi VMT slot
+0040e4b8	TIniFile.vmt_000	Delphi VMT slot
+0040e518	TIniFile.vmt_004	Delphi VMT slot
+0040e5bc	TIniFile.vmt_03c	Delphi VMT slot
+0040e6bc	TIniFile.vmt_038	Delphi VMT slot
+0040e7c4	TIniFile.vmt_040	Delphi VMT slot
+0040e8e4	TIniFile.vmt_044	Delphi VMT slot
+0040e978	TIniFile.vmt_048	Delphi VMT slot
+0040e9a8	TIniFile.vmt_04c	Delphi VMT slot
+0040e9c4	unit_011_finalization	Delphi unit init table
+0040ea0c	unit_011_initialization	Delphi unit init table
+0040ebc0	TRegistry.Destroy	Delphi VMT standard slot
+0040ef18	unit_012_finalization	Delphi unit init table
+0040ef60	unit_012_initialization	Delphi unit init table
+0040f780	unit_013_finalization	Delphi unit init table

@@ -1,0 +1,13 @@
+module,address,name,body_bytes,error
+installer__wise-internal_stream_001_0000458a.exe,1010:b81e,FUN_1010_b81e,2,Low-level Error: Unable to force merge of op at 0x1010bad5:4ebd
+installer__wise-internal_stream_001_0000458a.exe,1010:b82c,FUN_1010_b82c,6,Low-level Error: Cannot properly adjust input varnodes
+davilex__SERVICE.EXE,0043ec4c,FUN_0043ec4c,113,Low-level Error: Cannot properly adjust input varnodes
+davilex__SERVICE.EXE,004b54fc,FUN_004b54fc,325,Low-level Error: Overlapping input varnodes
+davilex__SERVICE.EXE,004d7758,FUN_004d7758,690,Low-level Error: Cannot properly adjust input varnodes
+game__menu.exe,0045af10,FUN_0045af10,24,Low-level Error: Cannot properly adjust input varnodes
+game__spel.dat,004545b6,FUN_004545b6,2,Low-level Error: Overlapping input varnodes
+game__spel.dat,005a91e2,FUN_005a91e2,467,Low-level Error: Overlapping input varnodes
+updater__UnWise.exe,1000:bbb0,FUN_1000_bbb0,22,Exception while decompiling 1000:bbb0: process: timeout
+updater__UnWise.exe,1000:bd1a,FUN_1000_bd1a,8,Low-level Error: Cannot properly adjust input varnodes
+davilex__SERVICE.EXE__c4644576,004679dc,FUN_004679dc,36,Low-level Error: Cannot properly adjust input varnodes
+davilex__SERVICE.EXE__c4644576,004d0dd4,FUN_004d0dd4,344,Low-level Error: Overlapping input varnodes

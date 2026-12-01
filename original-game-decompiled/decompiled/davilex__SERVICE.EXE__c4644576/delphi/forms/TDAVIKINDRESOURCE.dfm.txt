@@ -1,0 +1,254 @@
+object : TDaviKindResource
+  DaviKinds = <
+    item
+      Caption = 'OK'
+      DaviKind = 'DK_OK'
+      Glyph.Data = {binary 482 bytes de010000424dde01000000000000760000002800000024000000120000000100}
+      Hint = 'OK'
+    end
+    item
+      Caption = 'Annuleren'
+      DaviKind = 'DK_CANCEL'
+      Glyph.Data = {binary 482 bytes de010000424dde01000000000000760000002800000024000000120000000100}
+      Hint = 'Annuleren'
+    end
+    item
+      Caption = 'Help'
+      DaviKind = 'DK_HELP'
+      Glyph.Data = {binary 482 bytes de010000424dde01000000000000760000002800000024000000120000000100}
+      Hint = 'Help'
+    end
+    item
+      Caption = 'Alles &Markeren'
+      DaviKind = 'DK_SELECTALL'
+      Glyph.Data = {binary 482 bytes de010000424dde01000000000000760000002800000024000000120000000100}
+      Hint = 'Alles Markeren'
+    end
+    item
+      Caption = 'Alles &Demarkeren'
+      DaviKind = 'DK_UNSELECTALL'
+      Glyph.Data = {binary 482 bytes de010000424dde01000000000000760000002800000024000000120000000100}
+      Hint = 'Alles Demarkeren'
+    end
+    item
+      Caption = '&Acties'
+      DaviKind = 'DK_LISTACTIONS'
+      Glyph.Data = {binary 482 bytes de010000424dde01000000000000760000002800000024000000120000000100}
+      Hint = 'Acties'
+    end
+    item
+      Caption = '&Eigenschappen'
+      DaviKind = 'DK_LISTPROPERTIES'
+      Glyph.Data = {binary 482 bytes de010000424dde01000000000000760000002800000024000000120000000100}
+      Hint = 'Eigenschappen'
+    end
+    item
+      Caption = 'Sluiten'
+      DaviKind = 'DK_LISTCLOSE'
+      Glyph.Data = {binary 482 bytes de010000424dde01000000000000760000002800000024000000120000000100}
+      Hint = 'Sluiten'
+    end
+    item
+      Caption = 'Help'
+      DaviKind = 'DK_LISTHELP'
+      Glyph.Data = {binary 482 bytes de010000424dde01000000000000760000002800000024000000120000000100}
+      Hint = 'Help'
+    end
+    item
+      Caption = 'Toevoegen'
+      DaviKind = 'DK_LISTADD'
+      Glyph.Data = {binary 482 bytes de010000424dde01000000000000760000002800000024000000120000000100}
+      Hint = 'Toevoegen (Ins)'
+    end
+    item
+      Caption = 'Wijzigen'
+      DaviKind = 'DK_LISTEDIT'
+      Glyph.Data = {binary 482 bytes de010000424dde01000000000000760000002800000024000000120000000100}
+      Hint = 'Wijzigen (F2)'
+    end
+    item
+      Caption = 'Verwijderen'
+      DaviKind = 'DK_LISTDELETE'
+      Glyph.Data = {binary 482 bytes de010000424dde01000000000000760000002800000024000000120000000100}
+      Hint = 'Verwijderen (Del)'
+    end
+    item
+      Caption = 'Vorige'
+      DaviKind = 'DK_LEFT'
+      Glyph.Data = {binary 482 bytes de010000424dde01000000000000760000002800000024000000120000000100}
+      Hint = 'Vorige'
+    end
+    item
+      Caption = 'Volgende'
+      DaviKind = 'DK_RIGHT'
+      Glyph.Data = {binary 482 bytes de010000424dde01000000000000760000002800000024000000120000000100}
+      Hint = 'Volgende'
+    end
+    item
+      Caption = 'Vorige'
+      DaviKind = 'DK_PRIOR'
+      Glyph.Data = {binary 482 bytes de010000424dde01000000000000760000002800000024000000120000000100}
+      Hint = 'Vorige'
+    end
+    item
+      Caption = 'Volgende'
+      DaviKind = 'DK_NEXT'
+      Glyph.Data = {binary 482 bytes de010000424dde01000000000000760000002800000024000000120000000100}
+      Hint = 'Volgende'
+    end
+    item
+      Caption = 'Openen'
+      DaviKind = 'DK_OPEN'
+      Glyph.Data = {binary 482 bytes de010000424dde01000000000000760000002800000024000000120000000100}
+      Hint = 'Openen... (Ctrl+O)'
+    end
+    item
+      Caption = 'Opslaan'
+      DaviKind = 'DK_SAVE'
+      Glyph.Data = {binary 482 bytes de010000424dde01000000000000760000002800000024000000120000000100}
+      Hint = 'Opslaan (Ctrl+S)'
+    end
+    item
+      Caption = 'Printer instellingen'
+      DaviKind = 'DK_PRINTERSETUP'
+      Glyph.Data = {binary 482 bytes de010000424dde01000000000000760000002800000024000000120000000100}
+      Hint = 'Printer instellingen'
+    end
+    item
+      DaviKind = 'DK_CALCULATOR'
+      Glyph.Data = {binary 330 bytes 46010000424d460100000000000076000000280000001a0000000d0000000100}
+    end
+    item
+      DaviKind = 'DK_CALENDAR'
+      Glyph.Data = {binary 330 bytes 46010000424d460100000000000076000000280000001a0000000d0000000100}
+    end
+    item
+      DaviKind = 'DK_DIRECTORY'
+      Glyph.Data = {binary 330 bytes 46010000424d460100000000000076000000280000001a0000000d0000000100}
+    end
+    item
+      DaviKind = 'DK_FONT'
+      Glyph.Data = {binary 330 bytes 46010000424d460100000000000076000000280000001a0000000d0000000100}
+    end
+    item
+      DaviKind = 'DK_COLOR'
+      Glyph.Data = {binary 330 bytes 46010000424d460100000000000076000000280000001a0000000d0000000100}
+    end
+    item
+      Caption = 'Standaard'
+      DaviKind = 'DK_DEFAULT'
+      Glyph.Data = {binary 482 bytes de010000424dde01000000000000760000002800000024000000120000000100}
+      Hint = 'Standaard'
+    end
+    item
+      Caption = 'Zoeken'
+      DaviKind = 'DK_SEARCH'
+      Glyph.Data = {binary 482 bytes de010000424dde01000000000000760000002800000024000000120000000100}
+      Hint = 'Zoeken... (Ctrl+F3)'
+    end
+    item
+      Caption = 'Af&drukken'
+      DaviKind = 'DK_PRINT'
+      Glyph.Data = {binary 482 bytes de010000424dde01000000000000760000002800000024000000120000000100}
+      Hint = 'Afdrukken... (Ctrl+P)'
+    end
+    item
+      Caption = 'Sluiten'
+      DaviKind = 'DK_CLOSE'
+      Glyph.Data = {binary 482 bytes de010000424dde01000000000000760000002800000024000000120000000100}
+      Hint = 'Sluiten'
+    end
+    item
+      DaviKind = 'DK_LISTLARGEICONS'
+      Glyph.Data = {binary 482 bytes de010000424dde01000000000000760000002800000024000000120000000100}
+      Hint = 'Grote pictogrammen'
+    end
+    item
+      DaviKind = 'DK_LISTSMALLICONS'
+      Glyph.Data = {binary 482 bytes de010000424dde01000000000000760000002800000024000000120000000100}
+      Hint = 'Kleine pictogrammen'
+    end
+    item
+      DaviKind = 'DK_LISTLIST'
+      Glyph.Data = {binary 482 bytes de010000424dde01000000000000760000002800000024000000120000000100}
+      Hint = 'Lijst'
+    end
+    item
+      DaviKind = 'DK_LISTDETAILS'
+      Glyph.Data = {binary 482 bytes de010000424dde01000000000000760000002800000024000000120000000100}
+      Hint = 'Details'
+    end
+    item
+      Caption = 'Zoek eerste'
+      DaviKind = 'DK_SEARCHFIRST'
+      Glyph.Data = {binary 482 bytes de010000424dde01000000000000760000002800000024000000120000000100}
+      Hint = 'Zoeken... (Ctrl+F3)'
+    end
+    item
+      Caption = 'Zoek volgende'
+      DaviKind = 'DK_SEARCHNEXT'
+      Glyph.Data = {binary 482 bytes de010000424dde01000000000000760000002800000024000000120000000100}
+      Hint = 'Volgende zoeken (F3)'
+    end
+    item
+      Caption = 'Zoek vorige'
+      DaviKind = 'DK_SEARCHPRIOR'
+      Glyph.Data = {binary 482 bytes de010000424dde01000000000000760000002800000024000000120000000100}
+      Hint = 'Vorige zoeken (Shift+F3)'
+    end
+    item
+      Caption = 'Knippen'
+      DaviKind = 'DK_CUT'
+      Glyph.Data = {binary 482 bytes de010000424dde01000000000000760000002800000024000000120000000100}
+      Hint = 'Knippen (Ctrl+X)'
+    end
+    item
+      Caption = 'Kopiëren'
+      DaviKind = 'DK_COPY'
+      Glyph.Data = {binary 482 bytes de010000424dde01000000000000760000002800000024000000120000000100}
+      Hint = 'Kopiëren Ctrl+C)'
+    end
+    item
+      Caption = 'Plakken'
+      DaviKind = 'DK_PASTE'
+      Glyph.Data = {binary 482 bytes de010000424dde01000000000000760000002800000024000000120000000100}
+      Hint = 'Plakken (Ctrl+V)'
+    end
+    item
+      Caption = 'Toevoegen'
+      DaviKind = 'DK_LISTADDMENU'
+      Glyph.Data = {binary 482 bytes de010000424dde01000000000000760000002800000024000000120000000100}
+      Hint = 'Toevoegen'
+    end
+    item
+      Caption = 'Negatief'
+      DaviKind = 'DK_NEGATIVE'
+      Glyph.Data = {binary 482 bytes de010000424dde01000000000000760000002800000024000000120000000100}
+      Hint = 'Negatieve beoordeling'
+    end
+    item
+      Caption = 'Neutraal'
+      DaviKind = 'DK_NEUTRAL'
+      Glyph.Data = {binary 482 bytes de010000424dde01000000000000760000002800000024000000120000000100}
+      Hint = 'Neutrale beoordeling'
+    end
+    item
+      Caption = 'Positief'
+      DaviKind = 'DK_POSITIVE'
+      Glyph.Data = {binary 482 bytes de010000424dde01000000000000760000002800000024000000120000000100}
+      Hint = 'Positieve beoordeling'
+    end
+    item
+      Caption = 'Vervang'
+      DaviKind = 'DK_REPLACE'
+      Glyph.Data = {binary 482 bytes de010000424dde01000000000000760000002800000024000000120000000100}
+      Hint = 'Vervangen'
+    end
+    item
+      Caption = 'Vervang alles'
+      DaviKind = 'DK_REPLACEALL'
+      Glyph.Data = {binary 482 bytes de010000424dde01000000000000760000002800000024000000120000000100}
+      Hint = 'Alles vervangen'
+    end
+  >
+end

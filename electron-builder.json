@@ -1,0 +1,34 @@
+{
+  "$schema": "https://raw.githubusercontent.com/electron-userland/electron-builder/master/packages/app-builder-lib/scheme.json",
+  "appId": "com.nostalgiarealm.autobahnraser3.port",
+  "productName": "Autobahn Raser III",
+  "directories": { "output": "release", "buildResources": "desktop" },
+  "artifactName": "Autobahn-Raser-III-${version}-${os}-${arch}.${ext}",
+  "asar": true,
+  "npmRebuild": false,
+  "afterPack": "tools/verify-desktop-package.mjs",
+  "files": ["electron/**/*", "desktop/icons/icon.png", "package.json", "!node_modules/**"],
+  "extraResources": [
+    { "from": "dist", "to": "game", "filter": ["**/*"] }
+  ],
+  "linux": {
+    "executableName": "autobahnraser3",
+    "target": ["AppImage", "tar.gz"],
+    "icon": "desktop/icons/icon.png",
+    "category": "Game",
+    "syncDesktopName": true,
+    "desktop": { "entry": { "Categories": "Game;ArcadeGame;" } }
+  },
+  "win": { "target": ["nsis"], "icon": "desktop/icons/icon.ico", "executableName": "autobahnraser3" },
+  "nsis": { "oneClick": false, "allowToChangeInstallationDirectory": true, "perMachine": false },
+  "mac": {
+    "target": ["dmg"],
+    "icon": "desktop/icons/icon.icns",
+    "category": "public.app-category.racing-games",
+    "identity": "-",
+    "hardenedRuntime": true,
+    "entitlements": "desktop/entitlements.mac.plist",
+    "entitlementsInherit": "desktop/entitlements.mac.plist",
+    "notarize": false
+  }
+}

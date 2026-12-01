@@ -1,0 +1,21 @@
+
+/* ==== KERNEL32.DLL::ReadFile @ 004055a4 ==== 
+ * signature: BOOL __stdcall ReadFile(HANDLE hFile, LPVOID lpBuffer, DWORD nNumberOfBytesToRead, LPDWORD lpNumberOfBytesRead, LPOVERLAPPED lpOverlapped)
+ * body: 004055a4-004055a9
+ * thunk to: KERNEL32.DLL::ReadFile
+ */
+
+BOOL __stdcall
+ReadFile(HANDLE hFile,LPVOID lpBuffer,DWORD nNumberOfBytesToRead,LPDWORD lpNumberOfBytesRead,
+        LPOVERLAPPED lpOverlapped)
+
+{
+  BOOL BVar1;
+  
+                    /* WARNING: Could not recover jumptable at 0x004055a4. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  BVar1 = ReadFile(hFile,lpBuffer,nNumberOfBytesToRead,lpNumberOfBytesRead,lpOverlapped);
+  return BVar1;
+}
+
+

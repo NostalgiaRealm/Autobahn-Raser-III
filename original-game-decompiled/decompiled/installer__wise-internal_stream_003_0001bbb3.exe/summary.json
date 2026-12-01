@@ -1,0 +1,23 @@
+{
+ "program": "stream_003_0001bbb3.exe",
+ "language": "x86:LE:32:default",
+ "compiler_spec": "windows",
+ "image_base": "00400000",
+ "ghidra_version": "12.1.4",
+ "functions": 1,
+ "decompiled": 1,
+ "assembly_only": 0,
+ "retried": 0,
+ "decompiled_with_fallback_style": 0,
+ "strings": 15,
+ "instructions": 110,
+ "executable_bytes": 512,
+ "executable_bytes_without_instructions": 221,
+ "gap_padding_bytes": 221,
+ "gap_defined_data_bytes": 0,
+ "gap_ambiguous_bytes": 0,
+ "instruction_bytes_outside_functions": 9,
+ "unreachable_after_noreturn_regions": 1,
+ "unreachable_after_noreturn_bytes": 9,
+ "error_bookmarks": 0
+}

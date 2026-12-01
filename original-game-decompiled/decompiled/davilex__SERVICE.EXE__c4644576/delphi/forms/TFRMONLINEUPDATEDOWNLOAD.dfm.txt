@@ -1,0 +1,58 @@
+object frmOnlineUpdateDownload: TfrmOnlineUpdateDownload
+  Left = 251
+  Top = 214
+  BorderIcons = [biSystemMenu]
+  BorderStyle = bsDialog
+  Caption = 'Online update'
+  ClientHeight = 145
+  ClientWidth = 395
+  Font.Charset = DEFAULT_CHARSET
+  Font.Color = clWindowText
+  Font.Height = -14
+  Font.Name = 'MS Sans Serif'
+  Font.Style = []
+  Position = poScreenCenter
+  OnShow = FormShow
+  PixelsPerInch = 120
+  TextHeight = 16
+  object lblFilename: TLabel
+    Left = 20
+    Top = 30
+    Width = 357
+    Height = 16
+    AutoSize = False
+    Caption = 'c:\\windows\\temp\\update.txt'
+  end
+  object Label1: TLabel
+    Left = 20
+    Top = 10
+    Width = 131
+    Height = 16
+    Caption = 'Downloaden bestand:'
+  end
+  object barProgress: TProgressBar
+    Left = 20
+    Top = 59
+    Width = 357
+    Height = 31
+    Min = 0
+    Max = 100
+    TabOrder = 1
+  end
+  object btnCancel: TDaviButton
+    Left = 133
+    Top = 108
+    Width = 128
+    Height = 30
+    Font.Charset = DEFAULT_CHARSET
+    Font.Color = clBtnText
+    Font.Height = -13
+    Font.Name = 'MS Sans Serif'
+    Font.Style = []
+    ParentFont = False
+    TabOrder = 0
+    OnClick = btnCancelClick
+    Kind = bkCancel
+    Margin = 4
+  end
+end

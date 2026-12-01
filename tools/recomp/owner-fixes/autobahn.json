@@ -1,0 +1,703 @@
+{
+ "code_va": "0x00400400",
+ "code_end": "0x00400F00",
+ "data_va": "0x00400DD7",
+ "vars_va": "0x007ACF00",
+ "fpu_args": {
+  "0x00400AB9": 1,
+  "0x00400B25": 1,
+  "0x00400BD2": 1,
+  "0x00400CB3": 1,
+  "0x00400CDB": 1
+ },
+ "splices": {
+  "0x0040E810": [
+   "0x00400AF4",
+   "0x00400B25"
+  ],
+  "0x0040E888": [
+   "0x00400B7A",
+   "0x00400B8E"
+  ],
+  "0x0040E891": [
+   "0x00400B8E",
+   "0x00400BA5"
+  ],
+  "0x0041F39A": [
+   "0x00400CA2",
+   "0x00400CB3"
+  ]
+ },
+ "ret_store_targets": [
+  "0x0040E5F0"
+ ],
+ "labels": [
+  "Supercop patrol",
+  "Supercop pedal",
+  "animation",
+  "camera damping",
+  "car lighting",
+  "contact check",
+  "debris spin",
+  "frame limit",
+  "hung car",
+  "mail drift",
+  "mud spray",
+  "object move",
+  "pickup fade",
+  "pickup spin",
+  "police brake",
+  "portrait outline",
+  "reset height",
+  "reset next section",
+  "reset previous section",
+  "reset time and rotation",
+  "reset waypoint",
+  "skid mark fade",
+  "skid mark length",
+  "smoke drift",
+  "smoke fade",
+  "smoke rise",
+  "speed camera flash",
+  "turbo tank",
+  "water spray"
+ ],
+ "sites": 60,
+ "version": "1.5.4",
+ "commit": "6c46de2",
+ "bin_sha256": "8fba331b308fe316f2d7252f98801d0d4ea7aae2779ce93b4de15f5ceaacbd49",
+ "asm": [
+  [
+   "asm",
+   27,
+   "0073b4b4",
+   "00796264",
+   "operand"
+  ],
+  [
+   "asm",
+   28,
+   "0073b82e",
+   "007965de",
+   "operand"
+  ],
+  [
+   "asm",
+   29,
+   "0073b826",
+   "007965d6",
+   "operand"
+  ],
+  [
+   "asm",
+   30,
+   "0073b7d8",
+   "00796588",
+   "operand"
+  ],
+  [
+   "asm",
+   31,
+   "007409a8",
+   "0079b758",
+   "operand"
+  ],
+  [
+   "asm",
+   32,
+   "0073b505",
+   "007962b5",
+   "operand"
+  ],
+  [
+   "asm",
+   34,
+   "005b3798",
+   "006096c0",
+   "operand"
+  ],
+  [
+   "asm",
+   35,
+   "005b379c",
+   "006096c4",
+   "operand"
+  ],
+  [
+   "asm",
+   36,
+   "005b37a0",
+   "006096c8",
+   "operand"
+  ],
+  [
+   "asm",
+   39,
+   "004c2b90",
+   "004d68c0",
+   "function start, exact"
+  ],
+  [
+   "asm",
+   40,
+   "004580e0",
+   "004585c0",
+   "function start, exact"
+  ],
+  [
+   "asm",
+   41,
+   "00480f70",
+   "00481d60",
+   "function start, exact"
+  ],
+  [
+   "asm",
+   42,
+   "004c3d10",
+   "004d90d0",
+   "function start, exact"
+  ],
+  [
+   "asm",
+   43,
+   "005aa034",
+   "005ff768",
+   "operand 005aa004 + 48 (delta shared by 3 neighbours)"
+  ],
+  [
+   "asm",
+   45,
+   "005760a0",
+   "005c90cc",
+   "import KERNEL32.DLL!GetModuleHandleA"
+  ],
+  [
+   "asm",
+   46,
+   "005760fc",
+   "005c9128",
+   "import KERNEL32.DLL!GetProcAddress"
+  ],
+  [
+   "asm",
+   47,
+   "005761f4",
+   "005c9258",
+   "import USER32.DLL!GetSystemMetrics"
+  ],
+  [
+   "asm",
+   48,
+   "005760ac",
+   "005c90d8",
+   "import KERNEL32.DLL!GetVersion"
+  ],
+  [
+   "asm",
+   49,
+   "00576198",
+   "005c91cc",
+   "import KERNEL32.DLL!GetTickCount"
+  ],
+  [
+   "asm",
+   50,
+   "00576058",
+   "005c9078",
+   "import KERNEL32.DLL!QueryPerformanceCounter"
+  ],
+  [
+   "asm",
+   51,
+   "00576250",
+   "005c92fc",
+   "import WINMM.DLL!timeGetTime"
+  ],
+  [
+   "asm",
+   53,
+   "004a6700",
+   "004aa0d0",
+   "function start, exact"
+  ],
+  [
+   "asm",
+   54,
+   "007128b0",
+   "0076d660",
+   "operand"
+  ],
+  [
+   "asm",
+   55,
+   "004a6800",
+   "004aa1d0",
+   "function start, exact"
+  ],
+  [
+   "asm",
+   60,
+   "00558524",
+   "005a7b64",
+   "function start, exact"
+  ],
+  [
+   "asm",
+   61,
+   "004c81b0",
+   "004e11a0",
+   "function start, exact"
+  ],
+  [
+   "asm",
+   62,
+   "004c7ee0",
+   "004e0ed0",
+   "function start, exact"
+  ],
+  [
+   "asm",
+   63,
+   "004f8380",
+   "0052ca50",
+   "function start, exact"
+  ],
+  [
+   "asm",
+   64,
+   "004f9680",
+   "0052f650",
+   "function start, exact"
+  ],
+  [
+   "asm",
+   65,
+   "00576318",
+   "005c93e4",
+   "operand"
+  ],
+  [
+   "asm",
+   66,
+   "004a5cbe",
+   "004a95ae",
+   "instruction 24 of 004a5c70->004a9560 (exact)"
+  ],
+  [
+   "asm",
+   67,
+   "004a97f6",
+   "004ad896",
+   "instruction 3 of 004a97f0->004ad890 (exact)"
+  ],
+  [
+   "asm",
+   70,
+   "00403170",
+   "004031c0",
+   "function start, exact"
+  ],
+  [
+   "asm",
+   71,
+   "0040e5a0",
+   "0040e5f0",
+   "function start, exact"
+  ],
+  [
+   "asm",
+   72,
+   "005cea7c",
+   "0062982c",
+   "operand"
+  ],
+  [
+   "asm",
+   74,
+   "00715e50",
+   "00770c00",
+   "operand"
+  ],
+  [
+   "asm",
+   75,
+   "0073b0d0",
+   "00795e80",
+   "operand"
+  ],
+  [
+   "asm",
+   77,
+   "00505ccc",
+   "00540e0c",
+   "instruction 4 of 00505cc0->00540e00 (exact)"
+  ],
+  [
+   "asm",
+   78,
+   "004f2910",
+   "00525390",
+   "function start, exact"
+  ],
+  [
+   "asm",
+   79,
+   "004f3136",
+   "00526096",
+   "instruction 1 of 004f3130->00526090 (exact)"
+  ],
+  [
+   "asm",
+   80,
+   "004a7020",
+   "004aac70",
+   "function start, exact"
+  ],
+  [
+   "asm",
+   81,
+   "00715eb8",
+   "00770c68",
+   "operand"
+  ],
+  [
+   "asm",
+   82,
+   "00715ebc",
+   "00770c6c",
+   "operand"
+  ],
+  [
+   "asm",
+   83,
+   "00576310",
+   "005c93dc",
+   "operand"
+  ],
+  [
+   "asm",
+   84,
+   "00715f04",
+   "00770cb4",
+   "operand"
+  ],
+  [
+   "asm",
+   85,
+   "005d1b00",
+   "0062c8b0",
+   "operand"
+  ],
+  [
+   "asm",
+   86,
+   "0044d70a",
+   "0044dbea",
+   "instruction 549 of 0044cf90->0044d470 (exact)"
+  ],
+  [
+   "asm",
+   87,
+   "00576308",
+   "005c93d4",
+   "operand"
+  ],
+  [
+   "asm",
+   88,
+   "00576358",
+   "005c9424",
+   "operand"
+  ],
+  [
+   "asm",
+   89,
+   "00444d20",
+   "00445120",
+   "function start, exact"
+  ],
+  [
+   "asm",
+   90,
+   "00444f80",
+   "00445380",
+   "function start, exact"
+  ],
+  [
+   "asm",
+   91,
+   "00446730",
+   "00446b30",
+   "function start, exact"
+  ],
+  [
+   "asm",
+   92,
+   "0043d8f0",
+   "0043dce0",
+   "function start, exact"
+  ],
+  [
+   "asm",
+   93,
+   "0045b670",
+   "0045bba0",
+   "function start, exact"
+  ],
+  [
+   "asm",
+   94,
+   "0045b9d0",
+   "0045bf00",
+   "function start, call-position-exact"
+  ],
+  [
+   "asm",
+   95,
+   "00469c60",
+   "0046a290",
+   "function start, call-position-exact"
+  ],
+  [
+   "asm",
+   96,
+   "00478010",
+   "00478890",
+   "function start, exact-ordered"
+  ],
+  [
+   "asm",
+   97,
+   "004602e0",
+   "00460810",
+   "function start, exact"
+  ],
+  [
+   "asm",
+   98,
+   "00402e80",
+   "00402ed0",
+   "function start, exact"
+  ],
+  [
+   "asm",
+   99,
+   "006fba40",
+   "007567f0",
+   "operand"
+  ],
+  [
+   "asm",
+   102,
+   "00751f00",
+   "007acf00",
+   "owner's variable, last .data page"
+  ],
+  [
+   "asm",
+   103,
+   "00751f10",
+   "007acf10",
+   "owner's variable, last .data page"
+  ],
+  [
+   "asm",
+   104,
+   "00751f18",
+   "007acf18",
+   "owner's variable, last .data page"
+  ],
+  [
+   "asm",
+   105,
+   "00751f20",
+   "007acf20",
+   "owner's variable, last .data page"
+  ],
+  [
+   "asm",
+   106,
+   "00751f28",
+   "007acf28",
+   "owner's variable, last .data page"
+  ],
+  [
+   "asm",
+   107,
+   "00751f30",
+   "007acf30",
+   "owner's variable, last .data page"
+  ],
+  [
+   "asm",
+   108,
+   "00751f34",
+   "007acf34",
+   "owner's variable, last .data page"
+  ],
+  [
+   "asm",
+   109,
+   "00751f38",
+   "007acf38",
+   "owner's variable, last .data page"
+  ],
+  [
+   "asm",
+   110,
+   "00751f3c",
+   "007acf3c",
+   "owner's variable, last .data page"
+  ],
+  [
+   "asm",
+   111,
+   "00751f40",
+   "007acf40",
+   "owner's variable, last .data page"
+  ],
+  [
+   "asm",
+   113,
+   "00751f90",
+   "007acf90",
+   "owner's variable, last .data page"
+  ],
+  [
+   "asm",
+   114,
+   "00751f94",
+   "007acf94",
+   "owner's variable, last .data page"
+  ],
+  [
+   "asm",
+   115,
+   "00751f98",
+   "007acf98",
+   "owner's variable, last .data page"
+  ],
+  [
+   "asm",
+   116,
+   "00751fa4",
+   "007acfa4",
+   "owner's variable, last .data page"
+  ],
+  [
+   "asm",
+   117,
+   "00751fa8",
+   "007acfa8",
+   "owner's variable, last .data page"
+  ],
+  [
+   "asm",
+   118,
+   "00751fac",
+   "007acfac",
+   "owner's variable, last .data page"
+  ],
+  [
+   "asm",
+   1288,
+   "005b3798",
+   "006096c0",
+   "operand"
+  ],
+  [
+   "asm",
+   1288,
+   "005b37ec",
+   "00609714",
+   "operand 005b37c0 + 44 (delta shared by 5 neighbours)"
+  ],
+  [
+   "asm",
+   1288,
+   "005b3800",
+   "00609728",
+   "operand 005b37c0 + 64 (delta shared by 5 neighbours)"
+  ],
+  [
+   "asm",
+   1288,
+   "005b3814",
+   "0060973c",
+   "operand 005b37c0 + 84 (delta shared by 5 neighbours)"
+  ],
+  [
+   "asm",
+   1288,
+   "005b3864",
+   "0060978c",
+   "operand 005b37c0 + 164 (delta shared by 5 neighbours)"
+  ],
+  [
+   "asm",
+   1288,
+   "005b3878",
+   "006097a0",
+   "operand 005b37c0 + 184 (delta shared by 5 neighbours)"
+  ],
+  [
+   "asm",
+   1289,
+   "005b388c",
+   "006097b4",
+   "operand 005b37c0 + 204 (delta shared by 5 neighbours)"
+  ],
+  [
+   "asm",
+   1289,
+   "005b38a0",
+   "006097c8",
+   "operand 005b37c0 + 224 (delta shared by 5 neighbours)"
+  ],
+  [
+   "asm",
+   1289,
+   "005b38b4",
+   "006097dc",
+   "operand 005b37c0 + 244 (delta shared by 5 neighbours)"
+  ],
+  [
+   "asm",
+   1289,
+   "005b3904",
+   "0060982c",
+   "operand 005b37c0 + 324 (delta shared by 5 neighbours)"
+  ],
+  [
+   "asm",
+   1289,
+   "005b3918",
+   "00609840",
+   "operand 005b37c0 + 344 (delta shared by 5 neighbours)"
+  ],
+  [
+   "asm",
+   1289,
+   "005b392c",
+   "00609854",
+   "operand 005b37c0 + 364 (delta shared by 5 neighbours)"
+  ]
+ ],
+ "traffic_mass": [
+  {
+   "a2": "0x00416004",
+   "addr": "0x004160D4",
+   "original": "e4935c00",
+   "note": "FDIVR operand: the 1.0 at 0x005C93E4 becomes the host cell TRAFFIC_SHARE",
+   "match": "instruction 122 of 00415e40->00415f10 (exact)"
+  },
+  {
+   "a2": "0x00428991",
+   "addr": "0x00428AA1",
+   "original": "e4935c00",
+   "note": "FDIVR operand: the 1.0 at 0x005C93E4 becomes the host cell TRAFFIC_SHARE",
+   "match": "instruction 14 of 00428950->00428a60 (exact)"
+  }
+ ]
+}

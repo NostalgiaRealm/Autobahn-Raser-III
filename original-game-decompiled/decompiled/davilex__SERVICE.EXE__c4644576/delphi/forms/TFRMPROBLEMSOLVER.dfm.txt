@@ -1,0 +1,1436 @@
+object frmProblemSolver: TfrmProblemSolver
+  Left = 417
+  Top = 119
+  BorderStyle = bsDialog
+  Caption = 'Probleemoplosser'
+  ClientHeight = 349
+  ClientWidth = 590
+  Color = clBtnFace
+  Font.Charset = DEFAULT_CHARSET
+  Font.Color = clWindowText
+  Font.Height = -11
+  Font.Name = 'MS Sans Serif'
+  Font.Style = []
+  KeyPreview = True
+  OldCreateOrder = True
+  Position = poScreenCenter
+  OnClose = FormClose
+  OnCreate = FormCreate
+  OnDestroy = FormDestroy
+  OnKeyDown = FormKeyDown
+  OnShow = FormShow
+  OnCancelClick = FormCancelClick
+  OnEnterPage = FormEnterPage
+  OnExitPage = FormExitPage
+  Pages = pageProblemSolver
+  PixelsPerInch = 96
+  TextHeight = 13
+  object pageProblemSolver: TPageControl
+    Left = 0
+    Top = 0
+    Width = 590
+    Height = 349
+    ActivePage = TabContactHelpdesk
+    Align = alClient
+    Font.Charset = DEFAULT_CHARSET
+    Font.Color = clWindowText
+    Font.Height = -12
+    Font.Name = 'MS Sans Serif'
+    Font.Style = []
+    MultiLine = True
+    ParentFont = False
+    TabOrder = 0
+    object TabIntro: TTabSheet
+      Caption = 'Inleiding'
+      object lblIntro1: TLabel
+        Left = 12
+        Top = 8
+        Width = 385
+        Height = 41
+        AutoSize = False
+        Caption = 'De Probleemoplosser loodst u langs de meest efficiënte manier om een oplossing te vinden voor uw probleem.'
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clWindowText
+        Font.Height = -12
+        Font.Name = 'MS Sans Serif'
+        Font.Style = [fsBold]
+        ParentFont = False
+        WordWrap = True
+      end
+      object lblIntro6: TLabel
+        Left = 168
+        Top = 128
+        Width = 324
+        Height = 13
+        Caption = 'Kies uit onderstaande lijst het programma waar het probleem optreedt'
+      end
+      object lblIntro7: TLabel
+        Left = 168
+        Top = 150
+        Width = 53
+        Height = 13
+        Caption = '&Programma'
+      end
+      object lblIntro8: TLabel
+        Left = 168
+        Top = 180
+        Width = 245
+        Height = 13
+        Caption = 'Geef aan of u over een Internet-aansluiting beschikt'
+      end
+      object lblIntroNext: TLabel
+        Left = 168
+        Top = 232
+        Width = 329
+        Height = 13
+        Caption = "Kik op 'Volgende' om te beginnen met het zoeken naar een oplossing."
+      end
+      object imgIntro1: TImage
+        Left = 144
+        Top = 128
+        Width = 21
+        Height = 17
+        Picture.Data = {binary 258 bytes 07544269746d6170f6000000424df60000000000000076000000280000001000}
+        Transparent = True
+      end
+      object imgIntro2: TImage
+        Left = 144
+        Top = 180
+        Width = 21
+        Height = 17
+        Picture.Data = {binary 258 bytes 07544269746d6170f6000000424df60000000000000076000000280000001000}
+        Transparent = True
+      end
+      object pnlIntro: TPanel
+        Left = 12
+        Top = 40
+        Width = 561
+        Height = 73
+        BevelOuter = bvNone
+        Color = clWindow
+        TabOrder = 0
+        object lblIntro2: TLabel
+          Left = 8
+          Top = 4
+          Width = 151
+          Height = 13
+          Caption = 'De Probleemoplosser helpt u bij:'
+        end
+        object lblIntro3: TLabel
+          Left = 8
+          Top = 20
+          Width = 250
+          Height = 13
+          Caption = '1. het raadplegen van de beschikbare documentatie.'
+        end
+        object lblIntro4: TLabel
+          Left = 8
+          Top = 36
+          Width = 275
+          Height = 13
+          Caption = '2. het downloaden van de laatste update van het Internet.'
+        end
+        object lblIntro5: TLabel
+          Left = 8
+          Top = 52
+          Width = 497
+          Height = 13
+          Caption = '3. het maken van een Service rapport, dat u nodig heeft om contact op te nemen met het Service Center.'
+        end
+      end
+      object chkIntroInternet: TOACheckBox
+        Left = 168
+        Top = 198
+        Width = 265
+        Height = 17
+        DisplayKind = CK_LABELDESCRIPTION
+        FireOnChangeEvents = False
+        ChangeErrorBehavior = SV_IGNORE
+        ExitErrorBehavior = SV_IGNORE
+        ValidateErrorBehavior = SV_IGNORE
+        Caption = '&Ik beschik over een Internetaansluiting'
+        Checked = True
+        State = cbChecked
+        TabOrder = 2
+      end
+      object cboServiceItems: TServiceItemComboBox
+        Left = 232
+        Top = 146
+        Width = 177
+        Height = 21
+        Style = csDropDownList
+        ItemHeight = 0
+        TabOrder = 1
+        OnChange = cboServiceItemsChange
+      end
+    end
+    object TabDocumentation: TTabSheet
+      Caption = 'Raadpleeg de Documentatie'
+      Font.Charset = DEFAULT_CHARSET
+      Font.Color = clWindowText
+      Font.Height = -12
+      Font.Name = 'MS Sans Serif'
+      Font.Style = [fsBold]
+      ParentFont = False
+      object lblDoc1: TLabel
+        Left = 12
+        Top = 8
+        Width = 467
+        Height = 13
+        Caption = 'Controleer of de beschikbare documentatie een oplossing biedt voor uw probleem.'
+      end
+      object lblDocNext: TLabel
+        Left = 12
+        Top = 216
+        Width = 260
+        Height = 13
+        Caption = "Klik op 'Volgende' als uw probleem nog niet is opgelost."
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clWindowText
+        Font.Height = -12
+        Font.Name = 'MS Sans Serif'
+        Font.Style = []
+        ParentFont = False
+      end
+      object lblDocClose: TLabel
+        Left = 12
+        Top = 232
+        Width = 261
+        Height = 13
+        Caption = "Klik op 'Annuleren' om de Probleemoplosser te verlaten."
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clWindowText
+        Font.Height = -12
+        Font.Name = 'MS Sans Serif'
+        Font.Style = []
+        ParentFont = False
+      end
+      object imgDocHelp: TImage
+        Left = 488
+        Top = 57
+        Width = 26
+        Height = 44
+        Transparent = True
+      end
+      object imgDocReadme: TImage
+        Left = 488
+        Top = 113
+        Width = 26
+        Height = 44
+        Transparent = True
+      end
+      object imgDocInternet: TImage
+        Left = 488
+        Top = 161
+        Width = 26
+        Height = 44
+        Transparent = True
+      end
+      object lblDocTry: TLabel
+        Left = 12
+        Top = 21
+        Width = 558
+        Height = 36
+        AutoSize = False
+        Caption = 'Probeer daarna in %s of de gevonden oplossing werkt. Het is daarvoor niet nodig om Davilex Service af te sluiten.'
+        WordWrap = True
+      end
+      object pnlDocHelp: TPanel
+        Left = 12
+        Top = 56
+        Width = 477
+        Height = 45
+        BevelOuter = bvNone
+        Color = clWindow
+        TabOrder = 3
+        object lblDoc2: TLabel
+          Left = 8
+          Top = 4
+          Width = 383
+          Height = 13
+          Caption = 'Het helpbestand bevat uitleg over alle functies van het programma.'
+        end
+        object lblDoc3: TLabel
+          Left = 8
+          Top = 24
+          Width = 293
+          Height = 13
+          Caption = 'Klik op naaststaande knop om het helpbestand te raadplegen.'
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clWindowText
+          Font.Height = -12
+          Font.Name = 'MS Sans Serif'
+          Font.Style = []
+          ParentFont = False
+        end
+      end
+      object pnlDocReadme: TPanel
+        Left = 12
+        Top = 104
+        Width = 477
+        Height = 53
+        BevelOuter = bvNone
+        Color = clWindow
+        TabOrder = 4
+        object lblDoc4: TLabel
+          Left = 8
+          Top = 4
+          Width = 376
+          Height = 13
+          Caption = "In het 'leesmij'-bestand worden de laatste wijzigingen beschreven."
+        end
+        object lblDoc5: TLabel
+          Left = 8
+          Top = 20
+          Width = 412
+          Height = 13
+          Caption = 'Deze wijzigingen konden niet in de handleiding of het helpbestand worden opgenomen.'
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clWindowText
+          Font.Height = -12
+          Font.Name = 'MS Sans Serif'
+          Font.Style = []
+          ParentFont = False
+        end
+        object lblDoc6: TLabel
+          Left = 8
+          Top = 36
+          Width = 305
+          Height = 13
+          Caption = "Klik op de knop hiernaast om het 'leesmij'-bestand te raadplegen."
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clWindowText
+          Font.Height = -12
+          Font.Name = 'MS Sans Serif'
+          Font.Style = []
+          ParentFont = False
+        end
+      end
+      object pnlDocInternet: TPanel
+        Left = 12
+        Top = 160
+        Width = 477
+        Height = 45
+        BevelOuter = bvNone
+        Color = clWindow
+        TabOrder = 5
+        object lblDoc7: TLabel
+          Left = 8
+          Top = 4
+          Width = 422
+          Height = 13
+          Caption = 'Van veelgestelde vragen worden de antwoorden op Internet gepubliceerd.'
+        end
+        object lblDoc8: TLabel
+          Left = 8
+          Top = 24
+          Width = 393
+          Height = 13
+          Caption = 'Klik op naaststaande knop om met uw Internetbrowser naar Davilex Online te gaan.'
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clWindowText
+          Font.Height = -12
+          Font.Name = 'MS Sans Serif'
+          Font.Style = []
+          ParentFont = False
+        end
+      end
+      object btnDocHelp: TDaviButton
+        Left = 520
+        Top = 60
+        Width = 39
+        Height = 39
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clBtnText
+        Font.Height = -11
+        Font.Name = 'MS Sans Serif'
+        Font.Style = []
+        ParentFont = False
+        TabOrder = 0
+        OnClick = btnServiceClick
+        Glyph.Data = {binary 634 bytes 76020000424d7602000000000000760000002800000020000000200000000100}
+        Margin = 4
+      end
+      object btnDocReadme: TDaviButton
+        Left = 520
+        Top = 116
+        Width = 39
+        Height = 39
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clBtnText
+        Font.Height = -11
+        Font.Name = 'MS Sans Serif'
+        Font.Style = []
+        ParentFont = False
+        TabOrder = 1
+        OnClick = btnServiceClick
+        Glyph.Data = {binary 634 bytes 76020000424d7602000000000000760000002800000020000000200000000100}
+        Margin = 4
+      end
+      object btnDocInternet: TDaviButton
+        Left = 520
+        Top = 164
+        Width = 39
+        Height = 39
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clBtnText
+        Font.Height = -11
+        Font.Name = 'MS Sans Serif'
+        Font.Style = []
+        ParentFont = False
+        TabOrder = 2
+        OnClick = btnServiceClick
+        Glyph.Data = {binary 634 bytes 76020000424d7602000000000000760000002800000020000000200000000100}
+        Margin = 4
+      end
+    end
+    object TabOnlineupdate: TTabSheet
+      Caption = 'Online Update'
+      object lblUpdate1: TLabel
+        Left = 12
+        Top = 8
+        Width = 391
+        Height = 13
+        Caption = 'Controleer of u de meest recente versie van het programma gebruikt.'
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clWindowText
+        Font.Height = -12
+        Font.Name = 'MS Sans Serif'
+        Font.Style = [fsBold]
+        ParentFont = False
+      end
+      object lblUpdate2: TLabel
+        Left = 12
+        Top = 26
+        Width = 379
+        Height = 13
+        Caption = 'Mogelijk is in de meest recente versie van het programma uw probleem opgelost.'
+      end
+      object lblUpdateNext: TLabel
+        Left = 12
+        Top = 216
+        Width = 275
+        Height = 13
+        Caption = "Klik op 'Volgende' indien uw probleem nog niet is opgelost."
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clWindowText
+        Font.Height = -12
+        Font.Name = 'MS Sans Serif'
+        Font.Style = []
+        ParentFont = False
+      end
+      object lblUpdateClose: TLabel
+        Left = 12
+        Top = 232
+        Width = 261
+        Height = 13
+        Caption = "Klik op 'Annuleren' om de Probleemoplosser te verlaten."
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clWindowText
+        Font.Height = -12
+        Font.Name = 'MS Sans Serif'
+        Font.Style = []
+        ParentFont = False
+      end
+      object imgUpdate: TImage
+        Left = 488
+        Top = 85
+        Width = 26
+        Height = 44
+        Transparent = True
+      end
+      object lblUpdate6: TLabel
+        Left = 12
+        Top = 140
+        Width = 324
+        Height = 13
+        Caption = 'Probeer na het installeren van de update of het probleem is opgelost.'
+      end
+      object pnlUpdate: TPanel
+        Left = 12
+        Top = 52
+        Width = 477
+        Height = 77
+        BevelOuter = bvNone
+        Color = clWindow
+        TabOrder = 0
+        object lblUpdate3: TLabel
+          Left = 4
+          Top = 4
+          Width = 457
+          Height = 37
+          AutoSize = False
+          Caption = 'Online Update maakt verbinding met het Internet om te controleren of er een nieuwere versie is van %s.'
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clWindowText
+          Font.Height = -12
+          Font.Name = 'MS Sans Serif'
+          Font.Style = [fsBold]
+          ParentFont = False
+          WordWrap = True
+        end
+        object lblUpdate4: TLabel
+          Left = 4
+          Top = 40
+          Width = 405
+          Height = 13
+          Caption = 'Online Update geeft u dan de mogelijkheid de update te downloaden en te installeren.'
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clWindowText
+          Font.Height = -12
+          Font.Name = 'MS Sans Serif'
+          Font.Style = []
+          ParentFont = False
+        end
+        object lblUpdate5: TLabel
+          Left = 4
+          Top = 56
+          Width = 438
+          Height = 13
+          Caption = 'Klik op naaststaande knop om te controleren of er een update beschikbaar is op het Internet.'
+        end
+      end
+      object btnUpdateOnline: TDaviButton
+        Left = 520
+        Top = 88
+        Width = 39
+        Height = 39
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clBtnText
+        Font.Height = -11
+        Font.Name = 'MS Sans Serif'
+        Font.Style = []
+        ParentFont = False
+        TabOrder = 1
+        OnClick = btnServiceClick
+        Glyph.Data = {binary 634 bytes 76020000424d7602000000000000760000002800000020000000200000000100}
+        Margin = 4
+      end
+    end
+    object TabContactHelpdesk: TTabSheet
+      Caption = 'Contact opnemen met het Service Center'
+      object lblHelpdesk1: TLabel
+        Left = 12
+        Top = 8
+        Width = 509
+        Height = 37
+        AutoSize = False
+        Caption = 'Als u een geregistreerde gebruiker bent van het programma, kunt u contact opnemen met het Service Center.'
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clWindowText
+        Font.Height = -12
+        Font.Name = 'MS Sans Serif'
+        Font.Style = [fsBold]
+        ParentFont = False
+        WordWrap = True
+      end
+      object lblHelpdesk2: TLabel
+        Left = 32
+        Top = 96
+        Width = 410
+        Height = 13
+        Caption = 'Geef aan op welke wijze u contact wil opnemen met het Service Center:'
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clWindowText
+        Font.Height = -12
+        Font.Name = 'MS Sans Serif'
+        Font.Style = [fsBold]
+        ParentFont = False
+      end
+      object lblHelpdeskNext: TLabel
+        Left = 12
+        Top = 216
+        Width = 283
+        Height = 13
+        Caption = "Klik op 'Volgende' om de probleemomschrijving op te geven."
+      end
+      object lblHelpdeskCancel: TLabel
+        Left = 12
+        Top = 232
+        Width = 357
+        Height = 13
+        Caption = "Klik op 'Annuleren' als u geen contact wilt opnemen met het Service Center."
+      end
+      object lblContact1: TLabel
+        Left = 12
+        Top = 44
+        Width = 528
+        Height = 53
+        AutoSize = False
+        Caption = 'Maak eerst met behulp van deze Wizard een Service raport aan. Dit is nodig voor een efficiënte ondersteuning. Het Service rapport bestaat uit een probleemomschrijving, technische informatie over uw computer en uw persoonlijke gegevens.'
+        WordWrap = True
+      end
+      object imgContact1: TImage
+        Left = 12
+        Top = 96
+        Width = 16
+        Height = 16
+        AutoSize = True
+        Picture.Data = {binary 258 bytes 07544269746d6170f6000000424df60000000000000076000000280000001000}
+        Transparent = True
+      end
+      object optContactEmail: TRadioButton
+        Left = 12
+        Top = 120
+        Width = 525
+        Height = 17
+        Caption = 'Per &e-mail, de snelste en handigste manier (aanbevolen).'
+        Checked = True
+        TabOrder = 0
+        TabStop = True
+      end
+      object optContactMail: TRadioButton
+        Left = 12
+        Top = 139
+        Width = 537
+        Height = 17
+        Caption = 'Per &diskette, het Service rapport en eventuele bijlagen worden opgeslagen op een diskette.'
+        TabOrder = 1
+      end
+      object optContactFax: TRadioButton
+        Left = 12
+        Top = 157
+        Width = 509
+        Height = 17
+        Caption = 'Per &brief of per fax, het Service rapport wordt afgedrukt.'
+        TabOrder = 2
+      end
+      object optContactTelephone: TRadioButton
+        Left = 12
+        Top = 176
+        Width = 505
+        Height = 17
+        Caption = '&Telefonisch, het Service rapport wordt afgedrukt, zodat u alle gegevens bij de hand heeft.'
+        TabOrder = 3
+      end
+    end
+    object TabProblemDescription: TTabSheet
+      Caption = 'Probleemomschrijving'
+      object lblDesc2: TLabel
+        Left = 32
+        Top = 128
+        Width = 193
+        Height = 13
+        Caption = '&Geef een omschrijving van het probleem.'
+        FocusControl = memoProblemDescription
+      end
+      object lblDesc3: TLabel
+        Left = 32
+        Top = 56
+        Width = 385
+        Height = 13
+        Caption = '&Beschrijf indien mogelijk de handelingen die u verrichtte toen het probleem optrad.'
+        FocusControl = memoProblemActions
+      end
+      object lblProblemGoal: TLabel
+        Left = 32
+        Top = 8
+        Width = 153
+        Height = 13
+        Caption = 'Beschrijf wat u wilde &doen in %s.'
+        FocusControl = txtProblemGoal
+      end
+      object lblErroMessage: TLabel
+        Left = 32
+        Top = 200
+        Width = 351
+        Height = 13
+        Caption = '&Noteer een eventuele foutmelding, die door het programma gegeven werd.'
+        FocusControl = txtProblemErrorMessage
+      end
+      object imgProblem1: TImage
+        Left = 12
+        Top = 8
+        Width = 16
+        Height = 16
+        AutoSize = True
+        Picture.Data = {binary 258 bytes 07544269746d6170f6000000424df60000000000000076000000280000001000}
+        Transparent = True
+      end
+      object imgProblem2: TImage
+        Left = 12
+        Top = 56
+        Width = 16
+        Height = 16
+        AutoSize = True
+        Picture.Data = {binary 258 bytes 07544269746d6170f6000000424df60000000000000076000000280000001000}
+        Transparent = True
+      end
+      object imgProblem3: TImage
+        Left = 12
+        Top = 128
+        Width = 16
+        Height = 16
+        AutoSize = True
+        Picture.Data = {binary 258 bytes 07544269746d6170f6000000424df60000000000000076000000280000001000}
+        Transparent = True
+      end
+      object imgProblem4: TImage
+        Left = 12
+        Top = 200
+        Width = 16
+        Height = 16
+        AutoSize = True
+        Picture.Data = {binary 258 bytes 07544269746d6170f6000000424df60000000000000076000000280000001000}
+        Transparent = True
+      end
+      object memoProblemDescription: TOAMemo
+        Left = 12
+        Top = 144
+        Width = 537
+        Height = 45
+        FireOnChangeEvents = False
+        ExitErrorBehavior = SV_IGNORE
+        ValidateErrorBehavior = SV_IGNORE
+        ChangeErrorBehavior = SV_IGNORE
+        EmptyBehavior = EB_NULL
+        ScrollBars = ssVertical
+        TabOrder = 2
+      end
+      object memoProblemActions: TOAMemo
+        Left = 12
+        Top = 72
+        Width = 537
+        Height = 45
+        FireOnChangeEvents = False
+        ExitErrorBehavior = SV_IGNORE
+        ValidateErrorBehavior = SV_IGNORE
+        ChangeErrorBehavior = SV_IGNORE
+        EmptyBehavior = EB_NULL
+        ScrollBars = ssVertical
+        TabOrder = 1
+      end
+      object txtProblemErrorMessage: TOAEdit
+        Left = 12
+        Top = 216
+        Width = 537
+        Height = 21
+        FireOnChangeEvents = False
+        ExitErrorBehavior = SV_IGNORE
+        ValidateErrorBehavior = SV_IGNORE
+        ChangeErrorBehavior = SV_IGNORE
+        EmptyBehavior = EB_NULL
+        TabOrder = 3
+      end
+      object txtProblemGoal: TOAEdit
+        Left = 12
+        Top = 24
+        Width = 537
+        Height = 21
+        FireOnChangeEvents = False
+        ExitErrorBehavior = SV_IGNORE
+        ValidateErrorBehavior = SV_IGNORE
+        ChangeErrorBehavior = SV_IGNORE
+        EmptyBehavior = EB_NULL
+        TabOrder = 0
+      end
+    end
+    object TabTechInfo: TTabSheet
+      Caption = 'Technische informatie'
+      object lblTech1: TLabel
+        Left = 12
+        Top = 8
+        Width = 494
+        Height = 13
+        Caption = 'Van de onderdelen die in onderstaande lijst gemarkeerd zijn, zal technische informatie verzameld worden.'
+      end
+      object lblTech2: TLabel
+        Left = 12
+        Top = 26
+        Width = 311
+        Height = 13
+        Caption = 'Wijzig deze instellingen alleen op verzoek van het Service Center.'
+      end
+      object lblTech3: TLabel
+        Left = 12
+        Top = 232
+        Width = 298
+        Height = 13
+        Caption = "Klik op 'Volgende' om uw persoonlijke gegevens te controleren."
+      end
+      object lstTechInfos: TListView
+        Left = 12
+        Top = 48
+        Width = 285
+        Height = 173
+        Checkboxes = True
+        Columns = <
+          item
+          end
+        >
+        ColumnClick = False
+        ReadOnly = True
+        SmallImages = lstImgTech
+        TabOrder = 0
+        ViewStyle = vsReport
+      end
+    end
+    object TabPersonalInfo: TTabSheet
+      Caption = 'Persoonlijke gegevens'
+      object lblUser1: TLabel
+        Left = 12
+        Top = 8
+        Width = 214
+        Height = 13
+        Caption = 'Controleer uw persoonlijke gegevens.'
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clWindowText
+        Font.Height = -12
+        Font.Name = 'MS Sans Serif'
+        Font.Style = [fsBold]
+        ParentFont = False
+      end
+      object lblUserPrefix: TOALabel
+        Left = 172
+        Top = 32
+        Width = 72
+        Height = 13
+        ExitErrorBehavior = SV_IGNORE
+        ValidateErrorBehavior = SV_IGNORE
+        ChangeErrorBehavior = SV_IGNORE
+        Caption = 'T&ussenvoegsel'
+        FocusControl = txtUserPrefix
+      end
+      object lblUserInitials: TOALabel
+        Left = 12
+        Top = 32
+        Width = 50
+        Height = 13
+        ExitErrorBehavior = SV_IGNORE
+        ValidateErrorBehavior = SV_IGNORE
+        ChangeErrorBehavior = SV_IGNORE
+        Caption = '&Voorletters'
+        FocusControl = txtUserInitials
+      end
+      object lblUserLastName: TOALabel
+        Left = 12
+        Top = 58
+        Width = 57
+        Height = 13
+        ExitErrorBehavior = SV_IGNORE
+        ValidateErrorBehavior = SV_IGNORE
+        ChangeErrorBehavior = SV_IGNORE
+        Caption = '&Achternaam'
+        FocusControl = txtUserLastName
+      end
+      object lblUserCompany: TOALabel
+        Left = 12
+        Top = 85
+        Width = 29
+        Height = 13
+        ExitErrorBehavior = SV_IGNORE
+        ValidateErrorBehavior = SV_IGNORE
+        ChangeErrorBehavior = SV_IGNORE
+        Caption = '&Bedrijf'
+        FocusControl = txtUserCompany
+      end
+      object lblUserStreet: TOALabel
+        Left = 12
+        Top = 111
+        Width = 54
+        Height = 13
+        ExitErrorBehavior = SV_IGNORE
+        ValidateErrorBehavior = SV_IGNORE
+        ChangeErrorBehavior = SV_IGNORE
+        Caption = '&Straatnaam'
+        FocusControl = txtUserStreet
+      end
+      object lblUserHouseNumber: TOALabel
+        Left = 340
+        Top = 111
+        Width = 58
+        Height = 13
+        ExitErrorBehavior = SV_IGNORE
+        ValidateErrorBehavior = SV_IGNORE
+        ChangeErrorBehavior = SV_IGNORE
+        Caption = '&Huisnummer'
+        FocusControl = txtUserHouseNumber
+      end
+      object lblUserZipCode: TOALabel
+        Left = 12
+        Top = 137
+        Width = 45
+        Height = 13
+        ExitErrorBehavior = SV_IGNORE
+        ValidateErrorBehavior = SV_IGNORE
+        ChangeErrorBehavior = SV_IGNORE
+        Caption = 'Post&code'
+        FocusControl = txtUserZipCode
+      end
+      object lblUserCountry: TOALabel
+        Left = 340
+        Top = 137
+        Width = 24
+        Height = 13
+        ExitErrorBehavior = SV_IGNORE
+        ValidateErrorBehavior = SV_IGNORE
+        ChangeErrorBehavior = SV_IGNORE
+        Caption = '&Land'
+        FocusControl = cboUserCountry
+      end
+      object lblUserEmail: TOALabel
+        Left = 12
+        Top = 163
+        Width = 28
+        Height = 13
+        ExitErrorBehavior = SV_IGNORE
+        ValidateErrorBehavior = SV_IGNORE
+        ChangeErrorBehavior = SV_IGNORE
+        Caption = '&E-mail'
+        FocusControl = txtUserEmail
+      end
+      object lblUserPhone: TOALabel
+        Left = 12
+        Top = 190
+        Width = 42
+        Height = 13
+        ExitErrorBehavior = SV_IGNORE
+        ValidateErrorBehavior = SV_IGNORE
+        ChangeErrorBehavior = SV_IGNORE
+        Caption = '&Telefoon'
+        FocusControl = txtUserPhone
+      end
+      object lblUserFax: TOALabel
+        Left = 12
+        Top = 216
+        Width = 17
+        Height = 13
+        ExitErrorBehavior = SV_IGNORE
+        ValidateErrorBehavior = SV_IGNORE
+        ChangeErrorBehavior = SV_IGNORE
+        Caption = '&Fax'
+        FocusControl = txtUserFax
+      end
+      object lblUserCity: TOALabel
+        Left = 148
+        Top = 137
+        Width = 29
+        Height = 13
+        ExitErrorBehavior = SV_IGNORE
+        ValidateErrorBehavior = SV_IGNORE
+        ChangeErrorBehavior = SV_IGNORE
+        Caption = '&Plaats'
+        FocusControl = txtUserCity
+      end
+      object lblUserReachable: TLabel
+        Left = 200
+        Top = 190
+        Width = 129
+        Height = 13
+        Caption = 'Telefonisch be&reikbaar van'
+      end
+      object lblUserTo: TLabel
+        Left = 392
+        Top = 190
+        Width = 47
+        Height = 13
+        Caption = 'tot en &met'
+      end
+      object lblUserHour: TLabel
+        Left = 504
+        Top = 190
+        Width = 15
+        Height = 13
+        Caption = 'uur'
+      end
+      object txtUserPrefix: TOAEdit
+        Left = 264
+        Top = 28
+        Width = 65
+        Height = 21
+        FireOnChangeEvents = False
+        ExitErrorBehavior = SV_IGNORE
+        ValidateErrorBehavior = SV_IGNORE
+        ChangeErrorBehavior = SV_IGNORE
+        EmptyBehavior = EB_NULL
+        TabOrder = 1
+      end
+      object txtUserInitials: TOAEdit
+        Left = 76
+        Top = 28
+        Width = 89
+        Height = 21
+        FireOnChangeEvents = False
+        ExitErrorBehavior = SV_IGNORE
+        ValidateErrorBehavior = SV_IGNORE
+        ChangeErrorBehavior = SV_IGNORE
+        EmptyBehavior = EB_NULL
+        TabOrder = 0
+      end
+      object txtUserLastName: TOAEdit
+        Left = 76
+        Top = 54
+        Width = 253
+        Height = 21
+        FireOnChangeEvents = False
+        ExitErrorBehavior = SV_IGNORE
+        ValidateErrorBehavior = SV_IGNORE
+        ChangeErrorBehavior = SV_IGNORE
+        EmptyBehavior = EB_EMPTYSTRING
+        TabOrder = 2
+      end
+      object txtUserCompany: TOAEdit
+        Left = 76
+        Top = 81
+        Width = 253
+        Height = 21
+        FireOnChangeEvents = False
+        ExitErrorBehavior = SV_IGNORE
+        ValidateErrorBehavior = SV_IGNORE
+        ChangeErrorBehavior = SV_IGNORE
+        EmptyBehavior = EB_NULL
+        TabOrder = 3
+      end
+      object txtUserStreet: TOAEdit
+        Left = 76
+        Top = 107
+        Width = 253
+        Height = 21
+        FireOnChangeEvents = False
+        ExitErrorBehavior = SV_IGNORE
+        ValidateErrorBehavior = SV_IGNORE
+        ChangeErrorBehavior = SV_IGNORE
+        EmptyBehavior = EB_NULL
+        TabOrder = 4
+      end
+      object txtUserHouseNumber: TOAEdit
+        Left = 412
+        Top = 107
+        Width = 57
+        Height = 21
+        FireOnChangeEvents = False
+        ExitErrorBehavior = SV_IGNORE
+        ValidateErrorBehavior = SV_IGNORE
+        ChangeErrorBehavior = SV_IGNORE
+        EmptyBehavior = EB_NULL
+        TabOrder = 5
+      end
+      object txtUserZipCode: TOAEdit
+        Left = 76
+        Top = 133
+        Width = 57
+        Height = 21
+        FireOnChangeEvents = False
+        ExitErrorBehavior = SV_IGNORE
+        ValidateErrorBehavior = SV_IGNORE
+        ChangeErrorBehavior = SV_IGNORE
+        EmptyBehavior = EB_NULL
+        TabOrder = 6
+      end
+      object txtUserCity: TOAEdit
+        Left = 188
+        Top = 133
+        Width = 141
+        Height = 21
+        FireOnChangeEvents = False
+        ExitErrorBehavior = SV_IGNORE
+        ValidateErrorBehavior = SV_IGNORE
+        ChangeErrorBehavior = SV_IGNORE
+        EmptyBehavior = EB_NULL
+        TabOrder = 7
+      end
+      object cboUserCountry: TOAComboBox
+        Left = 412
+        Top = 133
+        Width = 137
+        Height = 21
+        FireOnChangeEvents = False
+        ExitErrorBehavior = SV_IGNORE
+        ValidateErrorBehavior = SV_IGNORE
+        ChangeErrorBehavior = SV_IGNORE
+        EmptyBehavior = EB_NULL
+        Style = csDropDownList
+        ItemHeight = 0
+        Items.Strings = ('Deutschland' 'Great Brittain' 'Nederland')
+        Sorted = True
+        TabOrder = 8
+      end
+      object txtUserEmail: TOAEdit
+        Left = 76
+        Top = 159
+        Width = 253
+        Height = 21
+        FireOnChangeEvents = False
+        ExitErrorBehavior = SV_IGNORE
+        ValidateErrorBehavior = SV_IGNORE
+        ChangeErrorBehavior = SV_IGNORE
+        EmptyBehavior = EB_NULL
+        TabOrder = 9
+      end
+      object txtUserPhone: TOAEdit
+        Left = 76
+        Top = 186
+        Width = 100
+        Height = 21
+        FireOnChangeEvents = False
+        ExitErrorBehavior = SV_IGNORE
+        ValidateErrorBehavior = SV_IGNORE
+        ChangeErrorBehavior = SV_IGNORE
+        EmptyBehavior = EB_NULL
+        TabOrder = 10
+      end
+      object txtUserFax: TOAEdit
+        Left = 76
+        Top = 212
+        Width = 100
+        Height = 21
+        OnChange = txtUserFaxChange
+        FireOnChangeEvents = False
+        ExitErrorBehavior = SV_IGNORE
+        ValidateErrorBehavior = SV_IGNORE
+        ChangeErrorBehavior = SV_IGNORE
+        EmptyBehavior = EB_NULL
+        TabOrder = 11
+      end
+      object chkUserCallBeforeFax: TOACheckBox
+        Left = 200
+        Top = 216
+        Width = 281
+        Height = 17
+        DisplayKind = CK_LABELDESCRIPTION
+        FireOnChangeEvents = False
+        ChangeErrorBehavior = SV_IGNORE
+        ExitErrorBehavior = SV_IGNORE
+        ValidateErrorBehavior = SV_IGNORE
+        Caption = 'Bellen &alvorens naar dit nummer te faxen'
+        Enabled = False
+        TabOrder = 12
+      end
+      object txtUserTimeFrom: TOATimeSpinEdit
+        Left = 333
+        Top = 185
+        Width = 55
+        Height = 22
+        MinuteIncrement = 30
+        MaxLength = 5
+        TabOrder = 13
+        Text = '  :  '
+        FireOnChangeEvents = False
+        ExitErrorBehavior = SV_IGNORE
+        ValidateErrorBehavior = SV_IGNORE
+        ChangeErrorBehavior = SV_IGNORE
+      end
+      object txtUserTimeUntil: TOATimeSpinEdit
+        Left = 444
+        Top = 185
+        Width = 55
+        Height = 22
+        MinuteIncrement = 30
+        MaxLength = 5
+        TabOrder = 14
+        Text = '  :  '
+        FireOnChangeEvents = False
+        ExitErrorBehavior = SV_IGNORE
+        ValidateErrorBehavior = SV_IGNORE
+        ChangeErrorBehavior = SV_IGNORE
+      end
+    end
+    object tabNotification: TTabSheet
+      Caption = 'Opslaan van gegevens'
+      object lblNotification1: TLabel
+        Left = 12
+        Top = 8
+        Width = 353
+        Height = 33
+        AutoSize = False
+        Caption = 'De gegevens die u zojuist heeft ingevuld zullen opgenomen worden in een gegevensbestand. '
+        Color = clBtnFace
+        ParentColor = False
+        WordWrap = True
+      end
+      object lblNotification2: TLabel
+        Left = 12
+        Top = 40
+        Width = 381
+        Height = 33
+        AutoSize = False
+        Caption = 'Op deze manier kan Davilex optimale ondersteuning verlenen op haar software. Uw gegevens worden uiteraard vertrouwelijk behandeld.'
+        Color = clBtnFace
+        ParentColor = False
+        WordWrap = True
+      end
+      object lblNext: TLabel
+        Left = 12
+        Top = 232
+        Width = 218
+        Height = 13
+        Caption = "Klik op 'Volgende' als u hiermee akkoord gaat."
+        Color = clBtnFace
+        ParentColor = False
+      end
+      object pnlTelephone: TPanel
+        Left = 12
+        Top = 128
+        Width = 554
+        Height = 89
+        BevelOuter = bvNone
+        Color = clHighlightText
+        TabOrder = 0
+        object lblTelephone: TLabel
+          Left = 4
+          Top = 3
+          Width = 415
+          Height = 13
+          Caption = 'Voor telefonisch contact met het Service Center zijn de volgende nummers beschikbaar:'
+        end
+        object lblTelephoneNetherlands: TLabel
+          Left = 4
+          Top = 19
+          Width = 52
+          Height = 13
+          Caption = 'Nederland:'
+        end
+        object lblTelephoneBelgium: TLabel
+          Left = 4
+          Top = 35
+          Width = 32
+          Height = 13
+          Caption = 'België:'
+        end
+        object lblTelephoneNetherlandsNumber: TLabel
+          Left = 64
+          Top = 19
+          Width = 127
+          Height = 13
+          Caption = '0900-2025116 (fl. 1,05 pm)'
+        end
+        object lblTelephoneBelgiumNumber: TLabel
+          Left = 64
+          Top = 35
+          Width = 118
+          Height = 13
+          Caption = '0900-41413 (18 BEF pm)'
+        end
+        object lblTelephoneBusiness: TLabel
+          Left = 4
+          Top = 56
+          Width = 541
+          Height = 25
+          AutoSize = False
+          Caption = 'Gebruikers van Davilex Business pakketten en Davi-Effect dienen voor ondersteuning een apart contract af te sluiten. Voor meer informatie kunt u contact opnemen met het Service Center op telefoonnummer 030-6354242.'
+          WordWrap = True
+        end
+      end
+    end
+    object TabHelpdeskReport: TTabSheet
+      Caption = 'Service rapport'
+      object pnlTop: TPanel
+        Left = 0
+        Top = 0
+        Width = 582
+        Height = 32
+        Align = alTop
+        BevelOuter = bvNone
+        TabOrder = 0
+        object btnSearch: TDaviSpeedButton
+          Left = 224
+          Top = 4
+          Width = 25
+          Height = 25
+          Hint = 'Zoeken... (Ctrl+F)'
+          Flat = True
+          Kind = bkSearch
+          NumGlyphs = 2
+          ParentShowHint = False
+          ShowHint = True
+          OnClick = btnSearchClick
+        end
+        object lblReportFind: TLabel
+          Left = 20
+          Top = 8
+          Width = 61
+          Height = 13
+          Caption = 'Zoeken naar'
+        end
+        object bvlReport1: TBevel
+          Left = 16
+          Top = 0
+          Width = 2
+          Height = 30
+          Shape = bsLeftLine
+        end
+        object bvlReport2: TBevel
+          Left = 252
+          Top = 0
+          Width = 2
+          Height = 30
+          Shape = bsLeftLine
+        end
+        object btnEMail: TDaviSpeedButton
+          Left = 408
+          Top = 4
+          Width = 25
+          Height = 25
+          Hint = 'E-mailen... (Ctrl+E)'
+          Flat = True
+          Glyph.Data = {binary 482 bytes de010000424dde01000000000000760000002800000024000000120000000100}
+          NumGlyphs = 2
+          ParentShowHint = False
+          ShowHint = True
+          OnClick = btnEMailClick
+        end
+        object btnMail: TDaviSpeedButton
+          Left = 436
+          Top = 4
+          Width = 25
+          Height = 25
+          Hint = 'Opslaan... (Ctrl+S)'
+          Flat = True
+          Kind = bkSave
+          NumGlyphs = 2
+          ParentShowHint = False
+          ShowHint = True
+          OnClick = btnMailClick
+        end
+        object btnPrint: TDaviSpeedButton
+          Left = 464
+          Top = 4
+          Width = 25
+          Height = 25
+          Hint = 'Afdrukken... (Ctrl+P)'
+          Flat = True
+          Kind = bkPrint
+          NumGlyphs = 2
+          ParentShowHint = False
+          ShowHint = True
+          OnClick = btnPrintClick
+        end
+        object bvlReport3: TBevel
+          Left = 400
+          Top = 0
+          Width = 2
+          Height = 30
+          Shape = bsLeftLine
+        end
+        object btnOpenAppendix: TDaviSpeedButton
+          Left = 258
+          Top = 4
+          Width = 139
+          Height = 25
+          Hint = 'Bijlage toevoegen... (Ctrl+B)'
+          Caption = '0 Bijlagen (0 Kb)...'
+          Flat = True
+          Glyph.Data = {binary 482 bytes de010000424dde01000000000000760000002800000024000000120000000100}
+          NumGlyphs = 2
+          ParentShowHint = False
+          ShowHint = True
+          OnClick = btnOpenAppendixClick
+        end
+        object bvlReport4: TBevel
+          Left = 564
+          Top = 0
+          Width = 2
+          Height = 30
+          Shape = bsLeftLine
+        end
+        object cboSearch: TComboBox
+          Left = 84
+          Top = 4
+          Width = 137
+          Height = 21
+          ItemHeight = 0
+          TabOrder = 0
+          OnChange = cboSearchChange
+          OnClick = cboSearchClick
+        end
+      end
+      object pnlLeft: TPanel
+        Left = 0
+        Top = 32
+        Width = 16
+        Height = 215
+        Align = alLeft
+        BevelOuter = bvNone
+        TabOrder = 2
+      end
+      object pnlRight: TPanel
+        Left = 567
+        Top = 32
+        Width = 15
+        Height = 215
+        Align = alRight
+        BevelOuter = bvNone
+        TabOrder = 3
+      end
+      object pnlBottom: TPanel
+        Left = 0
+        Top = 247
+        Width = 582
+        Height = 56
+        Align = alBottom
+        BevelOuter = bvNone
+        TabOrder = 4
+        object lblReport1: TLabel
+          Left = 20
+          Top = 21
+          Width = 83
+          Height = 13
+          Caption = "Klik op 'Voltooien'"
+        end
+        object lblReport2: TLabel
+          Left = 20
+          Top = 37
+          Width = 83
+          Height = 13
+          Caption = "Klik op 'Voltooien'"
+        end
+        object Label3: TLabel
+          Left = 20
+          Top = 4
+          Width = 378
+          Height = 13
+          Caption = "Klik op 'Vorige' voor informatie over de telefoonnummers van het Service Center."
+        end
+      end
+      object memoReportView: TDaviRichEdit2
+        Left = 16
+        Top = 32
+        Width = 551
+        Height = 215
+        Align = alClient
+        AllowInPlace = False
+        AutoURLDetect = False
+        InputFormat = IF_RTF
+        Language = 1033
+        LangOptions = [LO_AUTO_FONT]
+        OutputFormat = OF_RTF
+        PlainRTF = False
+        ReadOnly = True
+        SelectedInOut = False
+        ScrollBars = ssBoth
+        ShowSelectionBar = False
+        TabOrder = 1
+        UndoLimit = 0
+        URLCursor = crHandPoint
+        WordWrap = False
+      end
+    end
+  end
+  object lstImgTech: TImageList
+    Left = 432
+    Top = 306
+    Bitmap = {binary 8870 bytes 494c01010d000f00040010001000ffffffffff10ffffffffffffffff424d3600}
+  end
+  object dlgPrint: TPrintDialog
+    Collate = True
+    Options = [poPrintToFile, poPageNums, poWarning, poHelp]
+    Left = 460
+    Top = 306
+  end
+  object Zipper: TAbZipper
+    AutoSave = False
+    DOSMode = False
+    OnProcessItemFailure = ZipperProcessItemFailure
+    OnRequestBlankDisk = ZipperRequestBlankDisk
+    StoreOptions = [soStripDrive, soStripPath, soRemoveDots]
+    Left = 488
+    Top = 306
+  end
+  object dlgSave: TSaveDialog
+    DefaultExt = 'ZIP'
+    FileName = 'Case.zip'
+    Options = [ofOverwritePrompt, ofHideReadOnly, ofPathMustExist]
+    Left = 516
+    Top = 306
+  end
+end

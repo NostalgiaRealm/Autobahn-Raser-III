@@ -1,0 +1,412 @@
+object DaviRichEdit2EditorForm: TDaviRichEdit2EditorForm
+  Left = 310
+  Top = 158
+  Width = 642
+  Height = 480
+  Caption = 'Davi-RTF-Editor'
+  Color = clBtnFace
+  Font.Charset = DEFAULT_CHARSET
+  Font.Color = clWindowText
+  Font.Height = -11
+  Font.Name = 'MS Sans Serif'
+  Font.Style = []
+  OldCreateOrder = False
+  Position = poScreenCenter
+  OnShow = FormShow
+  PixelsPerInch = 96
+  TextHeight = 13
+  object pnlClient: TPanel
+    Left = 0
+    Top = 29
+    Width = 634
+    Height = 383
+    Align = alClient
+    BevelOuter = bvNone
+    TabOrder = 0
+    object pnlClientLeft: TPanel
+      Left = 0
+      Top = 9
+      Width = 8
+      Height = 368
+      Align = alLeft
+      BevelOuter = bvNone
+      TabOrder = 0
+    end
+    object pnlClientRight: TPanel
+      Left = 627
+      Top = 9
+      Width = 7
+      Height = 368
+      Align = alRight
+      BevelOuter = bvNone
+      TabOrder = 1
+    end
+    object pnlClientBottom: TPanel
+      Left = 0
+      Top = 377
+      Width = 634
+      Height = 6
+      Align = alBottom
+      BevelOuter = bvNone
+      TabOrder = 2
+    end
+    object pnlClientTop: TPanel
+      Left = 0
+      Top = 0
+      Width = 634
+      Height = 9
+      Align = alTop
+      BevelOuter = bvNone
+      TabOrder = 3
+    end
+    object memoRichEdit2: TDaviRichEdit2
+      Left = 8
+      Top = 9
+      Width = 619
+      Height = 368
+      Align = alClient
+      AllowInPlace = False
+      AutoURLDetect = False
+      InputFormat = IF_RTF
+      Language = 1043
+      LangOptions = [LO_AUTO_FONT]
+      OnSelectionChange = memoRichEdit2SelectionChange
+      OutputFormat = OF_RTF
+      PlainRTF = False
+      SelectedInOut = False
+      ShowSelectionBar = False
+      TabOrder = 4
+      UndoLimit = 0
+      URLCursor = crHandPoint
+    end
+  end
+  object pnlBottom: TPanel
+    Left = 0
+    Top = 412
+    Width = 634
+    Height = 41
+    Align = alBottom
+    BevelOuter = bvNone
+    TabOrder = 1
+    object bvlBottom: TBevel
+      Left = 0
+      Top = 0
+      Width = 634
+      Height = 41
+      Align = alClient
+      Shape = bsTopLine
+    end
+    object btnOk: TDaviButton
+      Left = 416
+      Top = 8
+      Width = 104
+      Height = 24
+      Font.Charset = DEFAULT_CHARSET
+      Font.Color = clBtnText
+      Font.Height = -11
+      Font.Name = 'MS Sans Serif'
+      Font.Style = []
+      ParentFont = False
+      TabOrder = 0
+      Kind = bkOK
+      Margin = 4
+    end
+    object btnCancel: TDaviButton
+      Left = 520
+      Top = 8
+      Width = 104
+      Height = 24
+      Font.Charset = DEFAULT_CHARSET
+      Font.Color = clBtnText
+      Font.Height = -11
+      Font.Name = 'MS Sans Serif'
+      Font.Style = []
+      ParentFont = False
+      TabOrder = 1
+      Kind = bkCancel
+      Margin = 4
+    end
+  end
+  object barMainToolBar: TDaviToolBar
+    Left = 0
+    Top = 0
+    Width = 634
+    Height = 29
+    AlignItems = <
+      item
+        ChildAlign = CA_CENTER
+        ChildControl = DaviToolSeparator1
+      end
+      item
+        ChildAlign = CA_CENTER
+        ChildControl = cboFont
+      end
+      item
+        ChildAlign = CA_CENTER
+        ChildControl = cboFontSize
+      end
+      item
+        ChildAlign = CA_CENTER
+        ChildControl = cboFontColor
+      end
+      item
+        ChildAlign = CA_CENTER
+        ChildControl = DaviToolSeparator2
+      end
+      item
+        ChildAlign = CA_CENTER
+        ChildControl = btnBold
+      end
+      item
+        ChildAlign = CA_CENTER
+        ChildControl = btnItalic
+      end
+      item
+        ChildAlign = CA_CENTER
+        ChildControl = btnUnderline
+      end
+      item
+        ChildAlign = CA_CENTER
+        ChildControl = btnStrikeOut
+      end
+      item
+        ChildAlign = CA_CENTER
+        ChildControl = DaviToolSeparator4
+      end
+      item
+        ChildAlign = CA_CENTER
+        ChildControl = btnLeftJustify
+      end
+      item
+        ChildAlign = CA_CENTER
+        ChildControl = btnCenterJustify
+      end
+      item
+        ChildAlign = CA_CENTER
+        ChildControl = btnRightJustify
+      end
+      item
+        ChildAlign = CA_CENTER
+        ChildControl = btnJustify
+      end
+      item
+        ChildAlign = CA_CENTER
+        ChildControl = DaviToolSeparator3
+      end
+      item
+        ChildAlign = CA_CENTER
+        ChildControl = btnBullet
+      end
+      item
+        ChildAlign = CA_CENTER
+        ChildControl = DaviToolSeparator5
+      end
+      item
+        ChildAlign = CA_CENTER
+        ChildControl = btnSuperScript
+      end
+      item
+        ChildAlign = CA_CENTER
+        ChildControl = btnSubScript
+      end
+      item
+        ChildAlign = CA_CENTER
+        ChildControl = btnNormalScript
+      end
+    >
+    Align = alTop
+    TabOrder = 2
+    object DaviToolSeparator1: TDaviToolSeparator
+      Left = 0
+      Top = 0
+      Width = 8
+      Height = 25
+      Enabled = False
+      Flat = True
+    end
+    object DaviToolSeparator2: TDaviToolSeparator
+      Left = 297
+      Top = 0
+      Width = 8
+      Height = 25
+      Enabled = False
+      Flat = True
+    end
+    object btnBold: TDaviToolButton
+      Left = 305
+      Top = 0
+      Width = 25
+      Height = 25
+      AllowAllUp = True
+      GroupIndex = 1
+      Glyph.Data = {binary 250 bytes f6000000424df600000000000000760000002800000010000000100000000100}
+      OnClick = btnBoldClick
+    end
+    object btnItalic: TDaviToolButton
+      Left = 330
+      Top = 0
+      Width = 25
+      Height = 25
+      AllowAllUp = True
+      GroupIndex = 2
+      Glyph.Data = {binary 250 bytes f6000000424df600000000000000760000002800000010000000100000000100}
+      OnClick = btnItalicClick
+    end
+    object btnUnderline: TDaviToolButton
+      Left = 355
+      Top = 0
+      Width = 25
+      Height = 25
+      AllowAllUp = True
+      GroupIndex = 3
+      Glyph.Data = {binary 250 bytes f6000000424df600000000000000760000002800000010000000100000000100}
+      OnClick = btnUnderlineClick
+    end
+    object btnStrikeOut: TDaviToolButton
+      Left = 380
+      Top = 0
+      Width = 25
+      Height = 25
+      AllowAllUp = True
+      GroupIndex = 4
+      Glyph.Data = {binary 250 bytes f6000000424df600000000000000760000002800000010000000100000000100}
+      OnClick = btnStrikeOutClick
+    end
+    object DaviToolSeparator4: TDaviToolSeparator
+      Left = 405
+      Top = 0
+      Width = 8
+      Height = 25
+      Enabled = False
+      Flat = True
+    end
+    object btnLeftJustify: TDaviToolButton
+      Left = 413
+      Top = 0
+      Width = 25
+      Height = 25
+      AllowAllUp = True
+      GroupIndex = 5
+      Down = True
+      Glyph.Data = {binary 250 bytes f6000000424df600000000000000760000002800000010000000100000000100}
+      OnClick = btnLeftJustifyClick
+    end
+    object btnCenterJustify: TDaviToolButton
+      Left = 438
+      Top = 0
+      Width = 25
+      Height = 25
+      AllowAllUp = True
+      GroupIndex = 5
+      Glyph.Data = {binary 250 bytes f6000000424df600000000000000760000002800000010000000100000000100}
+      OnClick = btnCenterJustifyClick
+    end
+    object btnRightJustify: TDaviToolButton
+      Left = 463
+      Top = 0
+      Width = 25
+      Height = 25
+      AllowAllUp = True
+      GroupIndex = 5
+      Glyph.Data = {binary 250 bytes f6000000424df600000000000000760000002800000010000000100000000100}
+      OnClick = btnRightJustifyClick
+    end
+    object btnJustify: TDaviToolButton
+      Left = 488
+      Top = 0
+      Width = 25
+      Height = 25
+      AllowAllUp = True
+      GroupIndex = 5
+      Glyph.Data = {binary 250 bytes f6000000424df600000000000000760000002800000010000000100000000100}
+      OnClick = btnJustifyClick
+    end
+    object DaviToolSeparator3: TDaviToolSeparator
+      Left = 513
+      Top = 0
+      Width = 8
+      Height = 25
+      Enabled = False
+      Flat = True
+    end
+    object btnBullet: TDaviToolButton
+      Left = 521
+      Top = 0
+      Width = 25
+      Height = 25
+      AllowAllUp = True
+      GroupIndex = 6
+      Glyph.Data = {binary 250 bytes f6000000424df600000000000000760000002800000010000000100000000100}
+      OnClick = btnBulletClick
+    end
+    object DaviToolSeparator5: TDaviToolSeparator
+      Left = 546
+      Top = 0
+      Width = 8
+      Height = 25
+      Enabled = False
+      Flat = True
+    end
+    object btnSuperScript: TDaviToolButton
+      Left = 554
+      Top = 0
+      Width = 25
+      Height = 25
+      AllowAllUp = True
+      GroupIndex = 7
+      Glyph.Data = {binary 250 bytes f6000000424df600000000000000760000002800000010000000100000000100}
+      OnClick = btnSuperScriptClick
+    end
+    object btnSubScript: TDaviToolButton
+      Left = 579
+      Top = 0
+      Width = 25
+      Height = 25
+      AllowAllUp = True
+      GroupIndex = 7
+      Glyph.Data = {binary 250 bytes f6000000424df600000000000000760000002800000010000000100000000100}
+      OnClick = btnSubScriptClick
+    end
+    object btnNormalScript: TDaviToolButton
+      Left = 604
+      Top = 0
+      Width = 25
+      Height = 25
+      AllowAllUp = True
+      GroupIndex = 7
+      Glyph.Data = {binary 250 bytes f6000000424df600000000000000760000002800000010000000100000000100}
+      OnClick = btnNormalScriptClick
+    end
+    object cboFont: TDaviFontComboBox
+      Left = 8
+      Top = 1
+      Width = 145
+      Height = 22
+      TabOrder = 2
+      OnChange = cboFontChange
+    end
+    object cboFontSize: TDaviComboBox
+      Left = 153
+      Top = 3
+      Width = 56
+      Height = 19
+      DaviComboStyle = DCS_OWNERDRAWFIXED
+      ItemHeight = 13
+      Items.Strings = ('8' '9' '10' '11' '12' '14' '16' '18' '20' '22' '24' '28' '32' '36' '48' '72')
+      TabOrder = 3
+      OnChange = cboFontSizeChange
+    end
+    object cboFontColor: TDaviColorCombo
+      Left = 209
+      Top = 1
+      Width = 88
+      Height = 22
+      DefaultString = '(Standaard)'
+      ItemHeight = 16
+      SelectedColor = clBlack
+      TabOrder = 4
+      Text = 'Zwart'
+      OnChange = cboFontColorChange
+    end
+  end
+end

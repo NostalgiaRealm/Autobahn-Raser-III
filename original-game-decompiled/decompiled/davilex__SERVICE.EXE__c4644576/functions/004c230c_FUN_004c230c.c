@@ -1,0 +1,31 @@
+
+/* ==== FUN_004c230c @ 004c230c ==== 
+ * signature: undefined FUN_004c230c(void)
+ * body: 004c230c-004c230f
+ */
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_004c230c(char *param_1)
+
+{
+  undefined4 *in_FS_OFFSET;
+  undefined4 uStack_10;
+  code *pcStack_c;
+  undefined1 *puStack_8;
+  
+  *param_1 = *param_1 + (char)param_1;
+  *param_1 = *param_1 + (char)param_1;
+  puStack_8 = &stack0xfffffffc;
+  pcStack_c = thunk_FUN_0040391c;
+  uStack_10 = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_10;
+  _DAT_00525bcc = _DAT_00525bcc + 1;
+  if (_DAT_00525bcc == 0) {
+    FUN_00403ed8((int *)&PTR_s_________________0123456789__<_>__00522b2c);
+  }
+  *in_FS_OFFSET = uStack_10;
+  return;
+}
+
+

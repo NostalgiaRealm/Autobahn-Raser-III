@@ -1,0 +1,9 @@
+22:49:24 batch start: 5 modules, ceiling 12.0 GB, at most 3 jobs
+22:49:25 delphi_scan game__setdebug.exe: setdebug.exe classes 139 seeds 1058 units 38 forms 0
+22:49:42 game__ARaser3.exe                                                19s ok 149 functions, 0 assembly-only
+22:50:06 game__setdebug.exe                                               42s ok 3532 functions, 0 assembly-only
+22:50:30 game__rsc.dll                                                    66s ok 480 functions, 0 assembly-only
+22:50:32 delphi_scan game__menu.exe: menu.exe classes 327 seeds 2450 units 196 forms 45
+22:51:56 game__menu.exe                                                   85s ok 7252 functions, 1 assembly-only
+23:03:04 game__spel.dat                                                  665s FAILED rc=137
+23:03:05 batch finished: 5 modules, 1 failed ['game__spel.dat']

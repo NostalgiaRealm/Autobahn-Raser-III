@@ -1,0 +1,10 @@
+CompanyName: Davilex Software bv
+FileDescription: 
+FileVersion: 1.0.5.1
+InternalName: 
+LegalCopyright: 
+LegalTrademarks: 
+OriginalFilename: 
+ProductName: Davi-Service
+ProductVersion: 1.0.5.1
+Comments: 

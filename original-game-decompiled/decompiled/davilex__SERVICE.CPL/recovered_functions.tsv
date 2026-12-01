@@ -1,0 +1,257 @@
+address	method
+004026dc	seed:Delphi VMT slot
+00402908	seed:Delphi VMT standard slot
+00402a38	seed:Delphi VMT standard slot
+00402a40	seed:Delphi VMT standard slot
+00402a44	seed:Delphi VMT standard slot
+00402a48	seed:Delphi VMT standard slot
+00402a4c	seed:Delphi VMT standard slot
+00405550	seed:Delphi unit init table
+00405580	seed:Delphi unit init table
+00405678	seed:Delphi unit init table
+004056a8	seed:Delphi unit init table
+00405968	seed:Delphi unit init table
+004076fc	seed:Delphi VMT standard slot
+004084c4	seed:Delphi VMT standard slot
+00409134	seed:Delphi unit init table
+004092fc	seed:Delphi unit init table
+0040932c	seed:Delphi unit init table
+00409334	seed:Delphi unit init table
+00409364	seed:Delphi unit init table
+0040936c	seed:Delphi unit init table
+0040939c	seed:Delphi unit init table
+0040942c	seed:Delphi unit init table
+00409460	seed:Delphi unit init table
+004094b0	seed:Delphi unit init table
+00409d38	seed:Delphi VMT standard slot
+00409e88	seed:Delphi VMT slot
+00409f68	seed:Delphi VMT slot
+00409fc0	seed:Delphi VMT standard slot
+0040a16c	seed:Delphi VMT slot
+0040a174	seed:Delphi VMT slot
+0040a178	seed:Delphi dynamic method table
+0040a228	seed:Delphi dynamic method table
+0040a25c	seed:Delphi VMT slot
+0040a280	seed:Delphi VMT slot
+0040a2a4	seed:Delphi VMT slot
+0040a35c	seed:Delphi VMT slot
+0040a43c	seed:Delphi VMT slot
+0040a5d8	seed:Delphi VMT slot
+0040a6c0	seed:Delphi VMT slot
+0040a6c8	seed:Delphi VMT slot
+0040a720	seed:Delphi VMT slot
+0040a8b8	seed:Delphi VMT slot
+0040aa98	seed:Delphi VMT slot
+0040aba4	seed:Delphi VMT slot
+0040ac00	seed:Delphi VMT slot
+0040ac38	seed:Delphi VMT slot
+0040ad48	seed:Delphi VMT slot
+0040add0	seed:Delphi VMT standard slot
+0040ae2c	seed:Delphi VMT slot
+0040ae84	seed:Delphi VMT slot
+0040aea0	seed:Delphi VMT slot
+0040aebc	seed:Delphi VMT slot
+0040aef4	seed:Delphi VMT slot
+0040b03c	seed:Delphi VMT slot
+0040b070	seed:Delphi VMT slot
+0040b074	seed:Delphi VMT slot
+0040b078	seed:Delphi VMT slot
+0040b0d4	seed:Delphi VMT slot
+0040b1bc	seed:Delphi VMT slot
+0040b214	seed:Delphi VMT slot
+0040b2e4	seed:Delphi VMT slot
+0040b300	seed:Delphi VMT slot
+0040b328	seed:Delphi VMT slot
+0040b338	seed:Delphi VMT slot
+0040b3b0	seed:Delphi VMT slot
+0040b3ec	seed:Delphi VMT slot
+0040b3fc	seed:Delphi VMT slot
+0040b40c	seed:Delphi VMT slot
+0040b4f0	seed:Delphi VMT standard slot
+0040bc6c	seed:Delphi unit init table
+0040bd24	seed:Delphi unit init table
+0040bdb0	seed:Delphi unit init table
+0040bdf8	seed:Delphi unit init table
+0040be18	seed:Delphi unit init table
+0040be60	seed:Delphi unit init table
+0040c084	seed:Delphi unit init table
+0040c0b4	seed:Delphi unit init table
+0040c0bc	seed:Delphi unit init table
+004019b2	orphan-instructions
+004019b9	orphan-instructions
+00401a96	orphan-instructions
+00402144	orphan-instructions
+004022ea	orphan-instructions
+0040257d	orphan-instructions
+0040288d	orphan-instructions
+00402a20	orphan-instructions
+00402a9d	orphan-instructions
+00402ccf	orphan-instructions
+00402df4	orphan-instructions
+00402e94	orphan-instructions
+00402fbe	orphan-instructions
+0040301e	orphan-instructions
+00403d70	orphan-instructions
+00403d77	orphan-instructions
+00403f05	orphan-instructions
+00403f6a	orphan-instructions
+004044e8	orphan-instructions
+00404614	orphan-instructions
+004046e3	orphan-instructions
+00404778	orphan-instructions
+0040477f	orphan-instructions
+00404818	orphan-instructions
+00404844	orphan-instructions
+00404847	orphan-instructions
+00404874	orphan-instructions
+0040488c	orphan-instructions
+0040527a	orphan-instructions
+00405281	orphan-instructions
+0040536c	orphan-instructions
+00405373	orphan-instructions
+00405404	orphan-instructions
+00405454	orphan-instructions
+00405575	orphan-instructions
+0040557c	orphan-instructions
+0040569d	orphan-instructions
+004056a4	orphan-instructions
+00405930	orphan-instructions
+0040595d	orphan-instructions
+00405964	orphan-instructions
+0040646e	orphan-instructions
+00406475	orphan-instructions
+0040669c	orphan-instructions
+00406fcf	orphan-instructions
+00406fd6	orphan-instructions
+00406fe0	orphan-instructions
+0040701c	orphan-instructions
+00407081	orphan-instructions
+00407088	orphan-instructions
+0040712b	orphan-instructions
+00407132	orphan-instructions
+00407306	orphan-instructions
+0040730d	orphan-instructions
+00407360	orphan-instructions
+00407606	orphan-instructions
+0040760d	orphan-instructions
+004076d4	orphan-instructions
+004076db	orphan-instructions
+004077a8	orphan-instructions
+00407888	orphan-instructions
+0040788f	orphan-instructions
+004078a8	orphan-instructions
+004078c4	orphan-instructions
+00407970	orphan-instructions
+00407b3f	orphan-instructions
+00407b46	orphan-instructions
+00407b50	orphan-instructions
+00407c23	orphan-instructions
+00407c2a	orphan-instructions
+00407c4c	orphan-instructions
+00407d1d	orphan-instructions
+00407d24	orphan-instructions
+0040828b	orphan-instructions
+00408292	orphan-instructions
+004083c2	orphan-instructions
+004083c9	orphan-instructions
+0040926a	orphan-instructions
+00409271	orphan-instructions
+004092dc	orphan-instructions
+004092e3	orphan-instructions
+00409321	orphan-instructions
+00409328	orphan-instructions
+00409359	orphan-instructions
+00409360	orphan-instructions
+00409391	orphan-instructions
+00409398	orphan-instructions
+004093f4	orphan-instructions
+00409421	orphan-instructions
+00409428	orphan-instructions
+004094a6	orphan-instructions
+004094ad	orphan-instructions
+00409c54	orphan-instructions
+00409d28	orphan-instructions
+00409d2f	orphan-instructions
+00409e54	orphan-instructions
+00409e5b	orphan-instructions
+0040a022	orphan-instructions
+0040a029	orphan-instructions
+0040a152	orphan-instructions
+0040a159	orphan-instructions
+0040a32e	orphan-instructions
+0040a335	orphan-instructions
+0040a34b	orphan-instructions
+0040a352	orphan-instructions
+0040a3b5	orphan-instructions
+0040a531	orphan-instructions
+0040a538	orphan-instructions
+0040a5c8	orphan-instructions
+0040a5cf	orphan-instructions
+0040a68e	orphan-instructions
+0040a695	orphan-instructions
+0040a6b0	orphan-instructions
+0040a6b7	orphan-instructions
+0040a711	orphan-instructions
+0040a718	orphan-instructions
+0040a7f7	orphan-instructions
+0040a7fe	orphan-instructions
+0040a875	orphan-instructions
+0040a87c	orphan-instructions
+0040a900	orphan-instructions
+0040a907	orphan-instructions
+0040a98d	orphan-instructions
+0040a994	orphan-instructions
+0040a9aa	orphan-instructions
+0040a9b1	orphan-instructions
+0040aa3c	orphan-instructions
+0040aa59	orphan-instructions
+0040aa60	orphan-instructions
+0040aa9c	orphan-instructions
+0040ab1b	orphan-instructions
+0040ab22	orphan-instructions
+0040ab40	orphan-instructions
+0040ab47	orphan-instructions
+0040ab97	orphan-instructions
+0040ab9e	orphan-instructions
+0040abf1	orphan-instructions
+0040abf8	orphan-instructions
+0040ac7b	orphan-instructions
+0040ac82	orphan-instructions
+0040ad1f	orphan-instructions
+0040ad26	orphan-instructions
+0040ad3c	orphan-instructions
+0040ad43	orphan-instructions
+0040ad4c	orphan-instructions
+0040adc2	orphan-instructions
+0040adc9	orphan-instructions
+0040b310	orphan-instructions
+0040b5b3	orphan-instructions
+0040b63b	orphan-instructions
+0040b838	orphan-instructions
+0040b83f	orphan-instructions
+0040baa5	orphan-instructions
+0040baac	orphan-instructions
+0040baed	orphan-instructions
+0040baf4	orphan-instructions
+0040bc4d	orphan-instructions
+0040bc54	orphan-instructions
+0040bc64	orphan-instructions
+0040bd18	orphan-instructions
+0040bd1f	orphan-instructions
+0040bdac	orphan-instructions
+0040bdec	orphan-instructions
+0040bdf3	orphan-instructions
+0040be14	orphan-instructions
+0040be54	orphan-instructions
+0040be5b	orphan-instructions
+0040bea8	orphan-instructions
+0040bee2	orphan-instructions
+0040c0a9	orphan-instructions
+0040c0b0	orphan-instructions
+00402aa2	prologue-in-gap
+00409030	prologue-in-gap
+00402ae4	orphan-instructions
+00402d4c	orphan-instructions
+004090db	orphan-instructions
+004090e6	orphan-instructions
+00409102	orphan-instructions

@@ -1,0 +1,229 @@
+openjdk version "25.0.5" 2026-10-20
+OpenJDK Runtime Environment (Red_Hat-25.0.5.0.8-3) (build 25.0.5+8)
+OpenJDK 64-Bit Server VM (Red_Hat-25.0.5.0.8-3) (build 25.0.5+8, mixed mode)
+INFO  Using log config file: jar:file:/home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: /home/rick/.config/ghidra/ghidra_12.1.4_PUBLIC/application.log (LoggingInitialization)  
+INFO  Loading user preferences: /home/rick/.config/ghidra/ghidra_12.1.4_PUBLIC/preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (744 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: NativePRNGNonBlocking (SecureRandomFactory)  
+INFO  Trust manager disabled, cacerts have not been set (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (2025 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 59 extension points (20 false positives) (ClassSearcher)  
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::staticFieldOffset has been called by org.apache.felix.framework.util.SecureAction (file:/home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/lib/org.apache.felix.framework-7.0.5.jar)
+WARNING: Please consider reporting this to the maintainers of class org.apache.felix.framework.util.SecureAction
+WARNING: sun.misc.Unsafe::staticFieldOffset will be removed in a future release
+INFO  HEADLESS Script Paths:
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/SwiftDemangler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/VersionTracking/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/DATA/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/JVM/ghidra_scripts
+    /home/rick/Documents/Rebuilds/Autobahn Raser III/original-game-decompiled/scripts/ghidra
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/8051/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/Atmel/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/FileFormats/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/PyGhidra/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Debug/Debugger/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/PDB/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/PIC/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Decompiler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/BytePatterns/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/FunctionID/ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Creating project: /home/rick/Documents/Rebuilds/Autobahn Raser III/original-game-decompiled/analysis-projects/davilex__SERVICE.EXE__c4644576/analysis (HeadlessAnalyzer)  
+INFO  Creating project: /home/rick/Documents/Rebuilds/Autobahn Raser III/original-game-decompiled/analysis-projects/davilex__SERVICE.EXE__c4644576/analysis (DefaultProject)  
+INFO  REPORT: Processing input files:  (HeadlessAnalyzer)  
+INFO       project: /home/rick/Documents/Rebuilds/Autobahn Raser III/original-game-decompiled/analysis-projects/davilex__SERVICE.EXE__c4644576/analysis (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///home/rick/Documents/Rebuilds/Autobahn Raser III/original-game-decompiled/original/wine-prefix-external/Program Files (x86)/Davilex/Shared/Service/SERVICE.EXE (HeadlessAnalyzer)  
+INFO  Using Loader: Portable Executable (PE) (ProgramLoader)  
+INFO  Using Language/Compiler: x86:LE:32:default:borlanddelphi (ProgramLoader)  
+INFO  Using Library Search Path: [., /bin, /lib, /lib64, /lib/x86_64-linux-gnu, /lib/aarch64-linux-gnu, /usr/bin, /usr/lib, /usr/X11R6/bin, /usr/X11R6/lib, /usr/java/packages/lib, /usr/lib64] (ProgramLoader)  
+INFO  TLS callbacks at 52a010 (TLSDirectory)  
+INFO  Additional info:
+Loading file:///home/rick/Documents/Rebuilds/Autobahn Raser III/original-game-decompiled/original/wine-prefix-external/Program Files (x86)/Davilex/Shared/Service/SERVICE.EXE?MD5=348f40304e81e1268af015318dfb7a72...
+------------------------------------------------
+
+Searching 7 paths for library ADVAPI32.DLL...
+Library not found.
+------------------------------------------------
+
+Searching 7 paths for library COMCTL32.DLL...
+Library not found.
+------------------------------------------------
+
+Searching 7 paths for library COMDLG32.DLL...
+Library not found.
+------------------------------------------------
+
+Searching 7 paths for library GDI32.DLL...
+Library not found.
+------------------------------------------------
+
+Searching 7 paths for library KERNEL32.DLL...
+Library not found.
+------------------------------------------------
+
+Searching 7 paths for library OLE32.DLL...
+Library not found.
+------------------------------------------------
+
+Searching 7 paths for library OLEAUT32.DLL...
+Library not found.
+------------------------------------------------
+
+Searching 7 paths for library SHELL32.DLL...
+Library not found.
+------------------------------------------------
+
+Searching 7 paths for library USER32.DLL...
+Library not found.
+------------------------------------------------
+
+Searching 7 paths for library VERSION.DLL...
+Library not found.
+------------------------------------------------
+
+Searching 7 paths for library WINMM.DLL...
+Library not found.
+------------------------------------------------
+
+Searching 7 paths for library WINSPOOL.DRV...
+Library not found.
+------------------------------------------------
+
+Searching 7 paths for library WSOCK32.DLL...
+Library not found.
+------------------------------------------------
+
+Applying /home/rick/.config/ghidra/ghidra_12.1.4_PUBLIC/symbols/win32/oleaut32.exports
+Linking the External Programs of 'SERVICE.EXE' to imported libraries...
+  [KERNEL32.DLL] -> not found in project
+  [USER32.DLL] -> not found in project
+  [ADVAPI32.DLL] -> not found in project
+  [OLEAUT32.DLL] -> not found in project
+  [VERSION.DLL] -> not found in project
+  [GDI32.DLL] -> not found in project
+  [OLE32.DLL] -> not found in project
+  [COMCTL32.DLL] -> not found in project
+  [WINSPOOL.DRV] -> not found in project
+  [SHELL32.DLL] -> not found in project
+  [COMDLG32.DLL] -> not found in project
+  [WINMM.DLL] -> not found in project
+  [WSOCK32.DLL] -> not found in project
+------------------------------------------------
+
+ (ProgramLoader)  
+INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: ConfigureAnalysis.java 'deep'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /home/rick/Documents/Rebuilds/Autobahn Raser III/original-game-decompiled/scripts/ghidra/ConfigureAnalysis.java (HeadlessAnalyzer)  
+INFO  ConfigureAnalysis.java> CONFIGURED analysis mode=deep (GhidraScript)  
+INFO  ANALYZING all memory and code: file:///home/rick/Documents/Rebuilds/Autobahn Raser III/original-game-decompiled/original/wine-prefix-external/Program Files (x86)/Davilex/Shared/Service/SERVICE.EXE (HeadlessAnalyzer)  
+WARN  Ignoring leading '_' chars on no-return name '___raise_securityfailure' specified in file: /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/PEFunctionsThatDoNotReturn (NoReturnFunctionAnalyzer)  
+WARN  Ignoring leading '_' chars on no-return name '___report_rangecheckfailure' specified in file: /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/PEFunctionsThatDoNotReturn (NoReturnFunctionAnalyzer)  
+INFO  Skipping PDB processing: missing PDB information in program metadata (PdbUniversalAnalyzer)  
+INFO  hit non-returning function, restarting decompiler switch analyzer later (DecompilerSwitchAnalyzer)  
+WARN  Decompiling 0040a46b: Unable to read bytes at ram:40e8c031 (DecompileCallback)  
+WARN  Decompiling 0040564c: Unable to read bytes at ram:a2e95e5f (DecompileCallback)  
+INFO  Packed database cache: /var/tmp/rick-ghidra/packed-db-cache (PackedDatabaseCache)  
+INFO  Applied data type archive: windows_vs12_32 (ApplyDataArchiveAnalyzer)  
+WARN  Decompiling 00463294: Unable to read bytes at ram:082444d9 (DecompileCallback)  
+WARN  Decompiling 0040a46b: Unable to read bytes at ram:40e8c031 (DecompileCallback)  
+WARN  Decompiling 0040564c: Unable to read bytes at ram:a2e95e5f (DecompileCallback)  
+WARN  Decompiling 00463294: Unable to read bytes at ram:082444d9 (DecompileCallback)  
+INFO  -----------------------------------------------------
+    ASCII Strings                              0.350 secs
+    Apply Data Archives                        0.486 secs
+    Call Convention ID                         0.013 secs
+    Call-Fixup Installer                       0.097 secs
+    Create Address Tables                      0.172 secs
+    Create Address Tables - One Time           1.271 secs
+    Create Function                            0.681 secs
+    Data Reference                             0.997 secs
+    Decompiler Parameter ID                    4.593 secs
+    Decompiler Switch Analysis                10.782 secs
+    Decompiler Switch Analysis - One Time      0.491 secs
+    Demangler GNU                              0.024 secs
+    Demangler Microsoft                        0.086 secs
+    Disassemble                                1.585 secs
+    Disassemble Entry Points                   0.188 secs
+    Embedded Media                             0.039 secs
+    External Entry References                  0.000 secs
+    Function ID                                0.630 secs
+    Function Start Search                      0.058 secs
+    Function Start Search After Code           0.069 secs
+    Non-Returning Functions - Discovered       0.366 secs
+    Non-Returning Functions - Known            0.003 secs
+    PDB Universal                              0.001 secs
+    Reference                                  1.645 secs
+    Scalar Operand References                  0.990 secs
+    Shared Return Calls                        0.332 secs
+    Stack                                      3.603 secs
+    Subroutine References                      1.328 secs
+    Subroutine References - One Time           0.000 secs
+    WindowsResourceReference                   0.518 secs
+    X86 Function Callee Purge                  0.487 secs
+    x86 Constant Reference Analyzer            3.527 secs
+-----------------------------------------------------
+     Total Time   35 secs
+-----------------------------------------------------
+ (AutoAnalysisManager)  
+INFO  REPORT: Analysis succeeded for file: file:///home/rick/Documents/Rebuilds/Autobahn Raser III/original-game-decompiled/original/wine-prefix-external/Program Files (x86)/Davilex/Shared/Service/SERVICE.EXE (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: RecoverGaps.java '/home/rick/Documents/Rebuilds/Autobahn Raser III/original-game-decompiled/decompiled/davilex__SERVICE.EXE__c4644576' '0' '/home/rick/Documents/Rebuilds/Autobahn Raser III/original-game-decompiled/decompiled/davilex__SERVICE.EXE__c4644576/delphi/delphi_seeds.tsv'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /home/rick/Documents/Rebuilds/Autobahn Raser III/original-game-decompiled/scripts/ghidra/RecoverGaps.java (HeadlessAnalyzer)  
+INFO  RecoverGaps.java> RECOVERGAPS prepass removed_padding=0 switch_parents_fixed=0 unreachable_regions=1 (GhidraScript)  
+INFO  RecoverGaps.java> RECOVERGAPS seeds=2440 orphan=5047 prologue=25 fragment=0 (GhidraScript)  
+INFO  REPORT: Execute script: ExportModule.java '/home/rick/Documents/Rebuilds/Autobahn Raser III/original-game-decompiled/decompiled/davilex__SERVICE.EXE__c4644576' '1' '3'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /home/rick/Documents/Rebuilds/Autobahn Raser III/original-game-decompiled/scripts/ghidra/ExportModule.java (HeadlessAnalyzer)  
+WARN  Decompiling 0040564c: Unable to read bytes at ram:a2e95e5f (DecompileCallback)  
+WARN  Decompiling 0040a46b: Unable to read bytes at ram:40e8c031 (DecompileCallback)  
+INFO  ExportModule.java> exported 1000/12733 (GhidraScript)  
+INFO  ExportModule.java> exported 2000/12733 (GhidraScript)  
+INFO  ExportModule.java> exported 3000/12733 (GhidraScript)  
+INFO  ExportModule.java> exported 4000/12733 (GhidraScript)  
+WARN  Decompiling 00463294: Unable to read bytes at ram:082444d9 (DecompileCallback)  
+INFO  ExportModule.java> exported 5000/12733 (GhidraScript)  
+INFO  ExportModule.java> exported 6000/12733 (GhidraScript)  
+INFO  ExportModule.java> exported 7000/12733 (GhidraScript)  
+INFO  ExportModule.java> exported 8000/12733 (GhidraScript)  
+INFO  ExportModule.java> exported 9000/12733 (GhidraScript)  
+INFO  ExportModule.java> exported 10000/12733 (GhidraScript)  
+INFO  ExportModule.java> exported 11000/12733 (GhidraScript)  
+INFO  ExportModule.java> exported 12000/12733 (GhidraScript)  
+INFO  ExportModule.java> EXPORT COMPLETE functions=12733 decompiled=12731 assembly_only=2 out=/home/rick/Documents/Rebuilds/Autobahn Raser III/original-game-decompiled/decompiled/davilex__SERVICE.EXE__c4644576 (GhidraScript)  
+INFO  ANALYZING changes made by post scripts: file:///home/rick/Documents/Rebuilds/Autobahn Raser III/original-game-decompiled/original/wine-prefix-external/Program Files (x86)/Davilex/Shared/Service/SERVICE.EXE (HeadlessAnalyzer)  
+INFO  -----------------------------------------------------
+    Call Convention ID                         0.018 secs
+    Call-Fixup Installer                       0.027 secs
+    Create Function                            0.037 secs
+    Data Reference                             0.008 secs
+    Decompiler Parameter ID                    3.797 secs
+    Decompiler Switch Analysis                 1.295 secs
+    Function Start Search After Code           0.007 secs
+    Non-Returning Functions - Discovered       0.039 secs
+    Reference                                  0.198 secs
+    Scalar Operand References                  0.135 secs
+    Shared Return Calls                        0.183 secs
+    Stack                                      1.769 secs
+    Subroutine References                      0.065 secs
+    WindowsResourceReference                   0.219 secs
+    X86 Function Callee Purge                  1.523 secs
+    x86 Constant Reference Analyzer            0.687 secs
+-----------------------------------------------------
+     Total Time   10 secs
+-----------------------------------------------------
+ (AutoAnalysisManager)  
+INFO  REPORT: Post-analysis succeeded for file: file:///home/rick/Documents/Rebuilds/Autobahn Raser III/original-game-decompiled/original/wine-prefix-external/Program Files (x86)/Davilex/Shared/Service/SERVICE.EXE (HeadlessAnalyzer)  
+INFO  /SERVICE.EXE: file created (rick) (LocalFileSystem)  
+INFO  REPORT: Save succeeded for: /SERVICE.EXE (analysis:/SERVICE.EXE) (HeadlessAnalyzer)  
+INFO  REPORT: Import succeeded (HeadlessAnalyzer)  

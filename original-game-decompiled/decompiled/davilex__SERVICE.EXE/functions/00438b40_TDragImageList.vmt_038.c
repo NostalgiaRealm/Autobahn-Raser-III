@@ -1,0 +1,23 @@
+
+/* ==== TDragImageList.vmt_038 @ 00438b40 ==== 
+ * signature: undefined TDragImageList.vmt_038(void)
+ * body: 00438b40-00438b6a
+ * note: Name source: Delphi VMT slot
+ */
+
+/* Name source: Delphi VMT slot */
+
+void TDragImageList_vmt_038(int param_1,POINT *param_2)
+
+{
+  bool bVar1;
+  
+  TCustomImageList_vmt_038(param_1,&param_2->x);
+  bVar1 = FUN_0043cd2c(param_1);
+  if ((bVar1) && (*(char *)(param_1 + 0x5e) != '\0')) {
+    ImageList_GetDragImage((POINT *)0x0,param_2);
+  }
+  return;
+}
+
+

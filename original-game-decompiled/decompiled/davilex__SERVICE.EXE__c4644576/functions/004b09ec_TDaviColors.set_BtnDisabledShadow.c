@@ -1,0 +1,18 @@
+
+/* ==== TDaviColors.set_BtnDisabledShadow @ 004b09ec ==== 
+ * signature: undefined TDaviColors.set_BtnDisabledShadow(void)
+ * body: 004b09ec-004b0a0c
+ * note: Name source: Delphi RTTI property accessor
+ */
+
+/* Name source: Delphi RTTI property accessor */
+
+void TDaviColors_set_BtnDisabledShadow(int param_1,undefined4 param_2)
+
+{
+  *(undefined4 *)(param_1 + 0x20) = param_2;
+  FUN_004b08b0(param_1);
+  return;
+}
+
+

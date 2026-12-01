@@ -1,0 +1,183 @@
+{
+ "url": "https://games.nostalgiarealm.com/autobahnraser3/",
+ "firstLoad": {
+  "status": 200,
+  "https": true,
+  "finalUrl": "https://games.nostalgiarealm.com/autobahnraser3/"
+ },
+ "reload": {
+  "status": 200,
+  "title": "Autobahn Raser III"
+ },
+ "race": {
+  "trackToDrive": 0,
+  "speed": 36.14450454711914,
+  "audio": "running"
+ },
+ "wasm": [
+  {
+   "url": "https://games.nostalgiarealm.com/autobahnraser3/game/spel.wasm",
+   "status": 200,
+   "type": "application/wasm",
+   "range": null,
+   "length": null
+  }
+ ],
+ "meta": [
+  {
+   "url": "https://games.nostalgiarealm.com/autobahnraser3/game/spel.meta.json",
+   "status": 200,
+   "type": "application/json",
+   "range": null,
+   "length": null
+  }
+ ],
+ "archives": [
+  {
+   "url": "https://games.nostalgiarealm.com/autobahnraser3/assets/game/rcs.img",
+   "status": 206,
+   "type": "application/octet-stream",
+   "range": "bytes=0-21039",
+   "length": "21040"
+  },
+  {
+   "url": "https://games.nostalgiarealm.com/autobahnraser3/assets/game/rcs.img",
+   "status": 206,
+   "type": "application/octet-stream",
+   "range": "bytes=41786-121501",
+   "length": "79716"
+  },
+  {
+   "url": "https://games.nostalgiarealm.com/autobahnraser3/assets/game/rcs.img",
+   "status": 206,
+   "type": "application/octet-stream",
+   "range": "bytes=151260-160443",
+   "length": "9184"
+  },
+  {
+   "url": "https://games.nostalgiarealm.com/autobahnraser3/assets/game/rcs.img",
+   "status": 206,
+   "type": "application/octet-stream",
+   "range": "bytes=167680-172815",
+   "length": "5136"
+  },
+  {
+   "url": "https://games.nostalgiarealm.com/autobahnraser3/assets/game/rcs.img",
+   "status": 206,
+   "type": "application/octet-stream",
+   "range": "bytes=268827-473085",
+   "length": "204259"
+  },
+  {
+   "url": "https://games.nostalgiarealm.com/autobahnraser3/assets/game/rcs.img",
+   "status": 206,
+   "type": "application/octet-stream",
+   "range": "bytes=1072799-1084255",
+   "length": "11457"
+  },
+  {
+   "url": "https://games.nostalgiarealm.com/autobahnraser3/assets/game/rcs.img",
+   "status": 206,
+   "type": "application/octet-stream",
+   "range": "bytes=13076463-13219238",
+   "length": "142776"
+  },
+  {
+   "url": "https://games.nostalgiarealm.com/autobahnraser3/assets/game/rcs.img",
+   "status": 206,
+   "type": "application/octet-stream",
+   "range": "bytes=13257944-13289759",
+   "length": "31816"
+  },
+  {
+   "url": "https://games.nostalgiarealm.com/autobahnraser3/assets/game/rcs.img",
+   "status": 206,
+   "type": "application/octet-stream",
+   "range": "bytes=13305556-13369442",
+   "length": "63887"
+  },
+  {
+   "url": "https://games.nostalgiarealm.com/autobahnraser3/assets/game/rcs.img",
+   "status": 206,
+   "type": "application/octet-stream",
+   "range": "bytes=13401064-13423796",
+   "length": "22733"
+  },
+  {
+   "url": "https://games.nostalgiarealm.com/autobahnraser3/assets/game/rcs.img",
+   "status": 206,
+   "type": "application/octet-stream",
+   "range": "bytes=13425603-13432558",
+   "length": "6956"
+  },
+  {
+   "url": "https://games.nostalgiarealm.com/autobahnraser3/assets/game/rcs.img",
+   "status": 206,
+   "type": "application/octet-stream",
+   "range": "bytes=13448044-13477704",
+   "length": "29661"
+  }
+ ],
+ "archiveRequests": 151,
+ "raceFiles": [
+  {
+   "url": "https://games.nostalgiarealm.com/autobahnraser3/assets/game/game.ini",
+   "status": 200
+  },
+  {
+   "url": "https://games.nostalgiarealm.com/autobahnraser3/assets/game/language.ini",
+   "status": 200
+  },
+  {
+   "url": "https://games.nostalgiarealm.com/autobahnraser3/assets/game/overlay0.ini",
+   "status": 200
+  },
+  {
+   "url": "https://games.nostalgiarealm.com/autobahnraser3/assets/game/raser.ini",
+   "status": 200
+  },
+  {
+   "url": "https://games.nostalgiarealm.com/autobahnraser3/assets/game/sound.ini",
+   "status": 200
+  },
+  {
+   "url": "https://games.nostalgiarealm.com/autobahnraser3/assets/game/etappe0.cmp",
+   "status": 200
+  },
+  {
+   "url": "https://games.nostalgiarealm.com/autobahnraser3/assets/game/etappe0.dmp",
+   "status": 200
+  },
+  {
+   "url": "https://games.nostalgiarealm.com/autobahnraser3/assets/game/etappe0.ini",
+   "status": 200
+  },
+  {
+   "url": "https://games.nostalgiarealm.com/autobahnraser3/assets/game/etappe0.omp",
+   "status": 200
+  },
+  {
+   "url": "https://games.nostalgiarealm.com/autobahnraser3/assets/game/etappe0.pmp",
+   "status": 200
+  },
+  {
+   "url": "https://games.nostalgiarealm.com/autobahnraser3/assets/game/etappe0.pth",
+   "status": 200
+  },
+  {
+   "url": "https://games.nostalgiarealm.com/autobahnraser3/assets/game/etappe0.rmp",
+   "status": 200
+  }
+ ],
+ "menuSounds": [
+  {
+   "url": "https://games.nostalgiarealm.com/autobahnraser3/assets/menu/start.wav",
+   "status": 200
+  }
+ ],
+ "allFromHost": true,
+ "failed": [],
+ "consoleErrors": [
+  "TypeError: Failed to fetch\n    at Kl.loadBase (https://games.nostalgiarealm.com/autobahnraser3/src/main.js:4396:17508)\n    at Mc.start (https://games.nostalgiarealm.com/autobahnraser3/src/main.js:4398:59795)"
+ ]
+}

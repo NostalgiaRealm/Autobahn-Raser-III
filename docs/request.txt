@@ -1,0 +1,71 @@
+Port Autobahn Raser III – Die Polizei Schlägt Zurück! (2000, PC) to desktop and mobile browsers. Preserve the complete German game, including both supplied updates. Follow A2 Racer 4’s execution model: translate the original Autobahn x86 race code to WebAssembly during the build, then execute that code live as the player drives. Use the existing A2 port as the primary engineering reference.
+
+Work through the following stages without pausing for routine milestone approval. Finish the full decompilation before starting port implementation or recompilation. Keep the original media and reference checkouts intact.
+
+1. Establish the base game and its updates
+
+Work in /home/rick/Documents/Rebuilds/Autobahn Raser III/. Check the existing project state before writing files.
+
+The original media directory is:
+/mnt/Storage/Cloud/YouTube/Games/Autobahn Raser III - Die Polizei Schlägt Zurück! (2000, PC)/
+
+It contains these two archives:
+- Autobahn Raser III - Die Polizei Schlägt Zurück! (2000, PC) - Disc image.7z contains autobahn raser 3.iso.
+- Autobahn Raser III - Die Polizei Schlägt Zurück! (2000, PC) - Game updates.7z contains car_update.exe and track_update.exe.
+
+Extract working copies into the project. Identify the disc build, installer, launcher, menu, race executable, libraries, archive formats, scripts, and media by inspecting their contents. Record how a menu selection reaches the race, including arguments, working directory, configuration and save data. Install the original in a dedicated project Wine prefix if needed to recover the installed files or observe behavior.
+
+Keep a clean base installation. Determine each updater’s prerequisites and order from its contents or observed installer behavior. Record what each adds, replaces, or removes, with original paths and SHA-256 hashes. Preserve base and updated versions of every changed binary and asset. Document the effective file set for the game with both updates installed, including the actual German names, IDs, selection entries, and any unlock conditions for added content. Use the filenames as leads and verify what the updates actually install.
+
+2. Fully decompile the original game first
+
+Put the complete decompilation in its own directory:
+/home/rick/Documents/Rebuilds/Autobahn Raser III/original-game-decompiled/
+
+Inventory the disc, installed game and update payloads. Decompile every distinct code-bearing module, including the gameplay executable, launcher, menus, DLLs, installers, both updater executables, and any new or replaced modules they contain. Identify libraries and executables regardless of filename extension. Analyze byte-identical copies once and map every original occurrence to its hash. Recover authored scripts and bytecode in readable form where present. Keep the original assets alongside an index of their paths and archive members.
+
+For each module, retain its original binary, readable decompiler output, disassembly, function/address map, imports, exports, strings, resources, and reusable analysis project or reproducible export procedure. Write a README, an LLM_GUIDE and a coverage report inside original-game-decompiled/. Explain what each executable does, how the folders fit together, which inputs belong to which build, and where a later developer can find a function or resource. Identify decompiler-generated pseudocode as such.
+
+Reconcile the module list and discovered functions against the exports. Investigate gaps and record any irrecoverable functions or script records individually, with their locations and the analysis attempted. If an accessible module remains unprocessed, finish it before starting the port. If missing inputs or inaccessible code prevent completing this phase, identify the specific blocker.
+
+3. Compare with A2 Racer 4 and reuse what matches
+
+The primary reference is /home/rick/Documents/Rebuilds/A2 Racer 4/. Start with README.md, docs/LLM_GUIDE.md, docs/recompiler.md, docs/intentional-differences.md, docs/behavior/, and docs/parity/. Use its original-game-decompiled/ material for comparison and its maintained source/ and tools/ for implementation. Other references are under /home/rick/Documents/Rebuilds/, including Maisy's Playhouse (1999) for multi-module recompilation, RedCat Superkarts for touch controls, and Barbie Paardrijclub for audio verification.
+
+Expect substantial overlap and actively look for it. Compare module hashes first. For differing binaries, match functions using instructions, control flow, call sites, referenced data, and structure layouts. Compare archive layouts, menu forms, command-line interfaces, track and car tables, update overlays, audio IDs, and save formats. Keep a compact reuse map with the A2 component, its Autobahn counterpart, the evidence for the match, and any adaptation needed.
+
+Reuse compatible A2 code directly. High-value candidates include its x86 lifter and Wasm encoder in tools/recomp/, the machine, Win32, DirectX and virtual filesystem code in source/host/, the renderer in source/render/, and the audio, input, menu and asset tools. Derive Autobahn-specific addresses, hook targets, memory layouts, filenames, resource IDs, and locale strings from the selected Autobahn build. Check the provenance of A2's owner patches and workarounds before adapting any of them. Preserve German behavior and edition-specific differences wherever the originals diverge.
+
+4. Recompile at build time and run the original race code live
+
+Provide a reproducible build command that takes the identified Autobahn x86 binaries, their function inventories and a build-specific configuration, and emits Wasm plus the metadata the host needs. Bind addresses, patches and generated output to source hashes so a base-game hook cannot silently run against an incompatible updated executable. The reference pipeline is A2’s tools/recomp/build.py. Its browser loading path is in source/race-runner.js and source/host/machine.js.
+
+At game load, have the browser compile and instantiate the prepared Wasm. During races, route live player input and timing into the translated Autobahn code and present its graphics and sound through the browser host. Keep race logic such as handling, AI, police behavior, collision response, checkpoints, and HUD updates in translated code wherever the original owns them. Document any necessary host replacement by original module, address, reason, and behavior. Use the German menu forms and their actual settings handoff for front-end reconstruction where applicable.
+
+After decompilation, make the first playable proof on the same route used for later checks. Launch from the German menu, accept live steering and pedal input, and show that a translated function changes race state that reaches the screen. Record the input binary hash, Wasm build identity, and a short trace connecting input, update and output. Continue directly into the complete game.
+
+5. Preserve the game and its controls
+
+Implement all discovered routes, vehicles, modes, difficulty settings, menus, progression, saves, and both updates. Preserve German text, speech, artwork, movies, music, and sound effects. Map known cues back to their original event and asset, including update content. Check that the release resolves the intended German audio even where IDs or filenames resemble A2's.
+
+Use the original for driving response, reverse, police and traffic interactions, race rules, camera framing, visual effects and audio timing. Reuse A2’s steering-wheel graphic and touch interaction where compatible, then feed steering, acceleration, brake and reverse into Autobahn’s own input and simulation code. Support keyboard, controller and simultaneous touch input. Keep menus and HUD usable in portrait, landscape and widescreen, with correct input coordinates and undistorted artwork. Preserve settings across restarts, including Auto/native resolution and 25%–200% render scale. Keep race timing consistent across different rendering rates.
+
+6. Verify one representative race and meet the mobile target
+
+Cover the full game in decompilation and implementation. Limit gameplay and performance verification to one representative route, including the menu flow into and out of it. Use update content in that race if it gives a representative workload. Check both updates’ files, selection entries, ID mappings and build inclusion statically even if a single drive cannot exercise everything. Keep unplayed content marked as unverified. Skip a separate final critic or reviewer pass.
+
+Repeat a short driving sequence on the same route in the original and the port where possible. Compare speed and distance over time, steering, braking into reverse, release and re-acceleration, camera, rendering, German sound cues and race transitions. Record the original build and any limits of the reference run.
+
+Sustain at least 30 FPS during active driving at an 800×360 CSS-pixel viewport, DPR 2, and 8× CPU throttle, with Auto/native resolution and 100% render scale. Record the actual drawing buffer, expected to be 1600×720. Use the same route segment after warm-up for baseline and optimization. Record FPS and frame times over the segment so sustained stalls are visible. Continue optimizing until the target is met while retaining original visual content, gameplay systems, audio, and simulation speed.
+
+7. Deliver a reproducible project
+
+Maintain a top-level README with commands for extraction, installation and updates, decompilation, asset preparation, recompilation, building and launching. Include an LLM guide, the reuse map, a content and feature inventory, documented intentional differences, and the focused validation results. Keep editable source, recovered analysis, generated Wasm, prepared assets, and the runnable browser build in clearly identified locations.
+
+8. Publish the finished port
+
+Once the port is finished and the checks above are complete, deploy the browser build to https://games.nostalgiarealm.com/autobahnraser3. Follow the existing ports’ hosting procedure documented in /home/rick/Documents/Rebuilds/A2 Racer 4/docs/hosting.md. Adapt the deployment paths to /autobahnraser3/ and scope all uploads and server configuration changes to this game. Publish the runtime build and its required assets. Keep the ISO, updater executables, and decompilation workspace local.
+
+Open the exact public URL in a browser and confirm it reaches the game over HTTPS, including after a reload. Start the same representative race used for validation and check that its WebAssembly, German audio, and race assets load from the deployed build. Record the deployment procedure and result in docs/hosting.md.
+
+Finish by reporting which Autobahn binaries were translated, which A2 components were reused or adapted, what each German update contributed, where the complete decompilation and runnable build are, and what the one-route comparison and mobile measurement established. Include the verified public URL on success. If deployment is blocked, report the specific blocker and the location of the finished build. State any remaining implementation gaps explicitly.

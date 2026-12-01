@@ -1,0 +1,23 @@
+{
+ "program": "track_update.exe",
+ "language": "x86:LE:32:default",
+ "compiler_spec": "windows",
+ "image_base": "00400000",
+ "ghidra_version": "12.1.4",
+ "functions": 26,
+ "decompiled": 26,
+ "assembly_only": 0,
+ "retried": 0,
+ "decompiled_with_fallback_style": 0,
+ "strings": 73,
+ "instructions": 2437,
+ "executable_bytes": 7680,
+ "executable_bytes_without_instructions": 271,
+ "gap_padding_bytes": 271,
+ "gap_defined_data_bytes": 0,
+ "gap_ambiguous_bytes": 0,
+ "instruction_bytes_outside_functions": 3,
+ "unreachable_after_noreturn_regions": 1,
+ "unreachable_after_noreturn_bytes": 3,
+ "error_bookmarks": 0
+}

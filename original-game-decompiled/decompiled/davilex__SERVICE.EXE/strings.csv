@@ -1,0 +1,4392 @@
+address,length,type,value,referenced_from_functions
+004011cc,8,string,System,
+004011da,10,string,IUnknown,
+004011f8,8,string,System,
+00401225,7,string,System,
+0040311c,28,string,SOFTWARE\Borland\Delphi\RTL,00403084
+00403138,13,string,FPUMaskValue,00403084
+00403dce,39,string,"Portions Copyright (c) 1983,97 Borland",
+0040614c,25,string,Software\Borland\Locales,00405f94
+00406168,32,string,Software\Borland\Delphi\Locales,00405f94
+00407eec,17,string,Magellan MSWHEEL,00407e50
+00407f00,7,string,MouseZ,00407e50
+00407f08,16,string,MSWHEEL_ROLLMSG,00407e50
+00407f18,21,string,MSH_WHEELSUPPORT_MSG,00407e50
+00407f30,21,string,MSH_SCROLL_LINES_MSG,00407e50
+0040b6a8,6,string,AM/PM,0040af98
+0040db2c,7,string,m/d/yy,0040d844
+0040db3c,13,string,"mmmm d, yyyy",0040d844
+0040db84,6,string, AMPM,0040d844
+0040db94,6,string,AMPM ,0040d844
+0040dbb0,7,string,:mm:ss,0040d844
+0040ddac,7,string,DVCLAL,0040dd34
+0040de50,16,string,kernel32.dll,
+0040de60,20,string,GetDiskFreeSpaceExA,
+0040ed28,8,string,ActiveX,
+0040ed5e,8,string,ActiveX,
+0040ed6e,14,string,tagEXCEPINFO ,
+0040edc2,8,string,ActiveX,
+0040edf2,8,string,ActiveX,
+0040ee2f,9,string,ActiveX,
+0040ee65,8,string,ActiveX,
+0040ee97,9,string,ActiveX,
+0040eece,8,string,ActiveX,
+0040ef08,8,string,ActiveX,
+0040ef38,8,string,ActiveX,
+0040f430,6,string,False,00507368
+0040fde2,13,string,TNotifyEvent,
+004104e0,8,string,Classes,
+00410594,8,string,Classes,
+0041065c,8,string,Classes,
+0041070d,8,string,Classes,
+00410743,9,string,Classes,
+0041083d,8,string,Classes,
+00410939,15,string,TStringListH	A,
+00410960,8,string,Classes,
+00410f2f,9,string,Classes,
+004111e1,8,string,Classes,
+0041294c,7,string,%s[%d],004128a0
+0041322c,8,string,Strings,004131e8
+0041515c,6,string,OWNER,00414f74
+00415658,6,string,OWNER,00415560
+00415fa8,6,string,False,00415edc
+00416a54,6,string,%s_%d,004169ec
+00417a40,6,string,False,004179b0
+00418278,6,string,Owner,004181fc
+00418294,7,string,.Owner,004181fc
+00419ee8,9,string,Graphics,
+00419f1f,9,string,Graphics,
+0041a382,15,string,TProgressEvent,
+0041a39b,8,string,TObject,
+0041a3aa,15,string,TProgressStage,
+0041a4cd,9,string,Graphics,
+0041a575,9,string,Graphics,
+0041a614,9,string,Graphics,
+0041a7b2,10,string,Graphics,
+0041a8f4,9,string,Graphics,
+0041aa26,10,string,Graphics,
+0041aec8,8,string,clBlack,
+0041aed8,12,string,clMaroon,
+0041aeec,8,string,clGreen,
+0041aefc,8,string,clOlive,
+0041af1c,12,string,clPurple,
+0041af30,8,string,clTeal,
+0041af40,8,string,clGray,
+0041af50,12,string,clSilver,
+0041af64,8,string,clRed,
+0041af74,8,string,clLime,
+0041af84,12,string,clYellow,
+0041af98,8,string,clBlue,
+0041afa8,12,string,clFuchsia,
+0041afcc,8,string,clWhite,
+0041afdc,12,string,clScrollBar,
+0041aff0,16,string,clBackground,
+0041b008,16,string,clActiveCaption,
+0041b020,20,string,clInactiveCaption,
+0041b03c,8,string,clMenu,
+0041b04c,12,string,clWindow,
+0041b060,16,string,clWindowFrame,
+0041b078,12,string,clMenuText,
+0041b08c,16,string,clWindowText,
+0041b0a4,16,string,clCaptionText,
+0041b0bc,16,string,clActiveBorder,
+0041b0d4,20,string,clInactiveBorder,
+0041b0f0,16,string,clAppWorkSpace,
+0041b108,12,string,clHighlight,
+0041b11c,16,string,clHighlightText,
+0041b134,12,string,clBtnFace,
+0041b148,12,string,clBtnShadow,
+0041b15c,12,string,clGrayText,
+0041b170,12,string,clBtnText,
+0041b184,24,string,clInactiveCaptionText,
+0041b1a4,16,string,clBtnHighlight,
+0041b1bc,16,string,cl3DDkShadow,
+0041b1d4,12,string,cl3DLight,
+0041b1e8,12,string,clInfoText,
+0041b1fc,12,string,clInfoBk,
+0041b210,8,string,clNone,
+0041b284,16,string,ANSI_CHARSET,
+0041b29c,16,string,DEFAULT_CHARSET,
+0041b2b4,16,string,SYMBOL_CHARSET,
+0041b2cc,12,string,MAC_CHARSET,
+0041b2e0,20,string,SHIFTJIS_CHARSET,
+0041b2fc,16,string,HANGEUL_CHARSET,
+0041b314,16,string,JOHAB_CHARSET,
+0041b32c,16,string,GB2312_CHARSET,
+0041b344,20,string,CHINESEBIG5_CHARSET,
+0041b360,16,string,GREEK_CHARSET,
+0041b378,16,string,TURKISH_CHARSET,
+0041b390,16,string,HEBREW_CHARSET,
+0041b3a8,16,string,ARABIC_CHARSET,
+0041b3c0,16,string,BALTIC_CHARSET,
+0041b3d8,16,string,RUSSIAN_CHARSET,
+0041b3f0,16,string,THAI_CHARSET,
+0041b408,20,string,EASTEUROPE_CHARSET,
+0041b424,12,string,OEM_CHARSET,
+0041b880,8,string,Default,0041b6ec
+004200c6,10,string,Graphics,
+00423198,13,string,comctl32.dll,00423160
+004231a8,21,string,InitCommonControlsEx,00423160
+00423760,16,string,GetMonitorInfoA,
+004237e4,20,string,GetSystemMetrics,
+00423874,16,string,MonitorFromRect,
+00423904,20,string,MonitorFromWindow,
+00423994,20,string,MonitorFromPoint,
+00423a68,16,string,GetMonitorInfoA,
+00423a78,8,string,DISPLAY,
+00423b40,16,string,GetMonitorInfoW,
+00423b50,8,string,DISPLAY,
+00423c18,16,string,GetMonitorInfo,
+00423c28,8,string,DISPLAY,
+00423d4c,20,string,EnumDisplayMonitors,
+00423dc0,12,string,USER32.DLL,
+00424267,9,string,Printers,
+00424eac,7,string,device,00424d14
+00424eb4,8,string,windows,00424d14
+00425138,16,string,comctl32.dll,
+00425148,20,string,InitializeFlatSB,
+0042515c,20,string,UninitializeFlatSB,
+00425170,24,string,FlatSB_GetScrollProp,
+00425188,24,string,FlatSB_SetScrollProp,
+004251a0,24,string,FlatSB_EnableScrollBar,
+004251b8,24,string,FlatSB_ShowScrollBar,
+004251d0,24,string,FlatSB_GetScrollRange,
+004251e8,24,string,FlatSB_GetScrollInfo,
+00425200,20,string,FlatSB_GetScrollPos,
+00425214,20,string,FlatSB_SetScrollPos,
+00425228,24,string,FlatSB_SetScrollInfo,
+00425240,24,string,FlatSB_SetScrollRange,
+004253fd,9,string,StdCtrls,
+004254f6,10,string,TLabelTTB,
+00425570,8,string,Anchors,
+00425688,9,string,DragMode,
+00425713,15,string,ParentBiDiMode,
+0042573c,12,string,ParentColor,
+00425761,12,string,"
+ParentFont",
+004257af,11,string,	PopupMenu,
+004257d3,15,string,"ShowAccelChar",
+00425845,7,string,Layout,
+00425866,8,string,Visible,
+00425c09,11,string,TabStop\\B,
+00425d42,9,string,TEdit\\B,
+00425d77,8,string,Anchors,
+00425d98,12,string,"
+AutoSelect",
+00425de1,12,string,BiDiModeD0D,
+00425e04,15,string,BorderStyle(ZB,
+00425e6d,12,string,Constraints,
+00425efb,9,string,DragMode,
+00425fca,11,string,	MaxLength,
+00425fee,12,string,"
+OEMConvert",
+00426014,15,string,ParentBiDiMode,
+0042603d,12,string,ParentColor,
+00426063,12,string,ParentCtl3D,
+00426088,12,string,"
+ParentFont",
+004260fd,11,string,	PopupMenu,
+00426122,9,string,ReadOnly,
+00426168,9,string,TabOrder,
+004265f0,9,string,StdCtrls,
+0042666e,15,string,TDrawItemEvent,
+00426688,12,string,TWinControl,
+004266a9,6,string,TRect,
+004266ce,18,string,TMeasureItemEvent,
+004266eb,12,string,TWinControl,
+004268aa,19,string,TCustomComboBoxdgB,
+00426a19,14,string,	TComboBox<iB,
+00426a2e,10,string,StdCtrls.,
+00426ad8,12,string,Constraints,
+00426b88,15,string,"DropDownCount",
+00426c7a,11,string,	MaxLength,
+00426c9f,15,string,ParentBiDiMode,
+00426cc8,12,string,ParentColor,
+00426cee,12,string,ParentCtl3D,
+00426d13,12,string,"
+ParentFont",
+00426d61,11,string,	PopupMenu,
+00426d86,9,string,ShowHint,
+00426dca,9,string,TabOrder,
+00426ede,15,string,"
+OnDragOverhfB",
+004272ab,9,string,StdCtrls,
+004273f5,8,string,TButton,
+0042747c,9,string,BiDiMode,
+004274e2,12,string,Constraints,
+00427572,9,string,DragMode,
+004275d6,12,string,ModalResult,
+004275fc,15,string,ParentBiDiMode,
+00427624,12,string,"
+ParentFont",
+00427672,11,string,	PopupMenu,
+004276ba,9,string,TabOrder,
+004276dd,8,string,TabStop,
+00427919,15,string,OnStartDrag(yB,
+00427af5,11,string,TabStopH{B,
+00427c1d,14,string,	TCheckBoxH{B,
+00427c32,10,string,StdCtrls),
+00427c77,11,string,	Alignment,
+00427d07,8,string,Caption,
+00427d6b,12,string,Constraints,
+00427df9,9,string,DragMode,
+00427e5d,15,string,ParentBiDiMode,
+00427e86,12,string,ParentColor,
+00427eac,12,string,ParentCtl3D,
+00427ed1,12,string,"
+ParentFont",
+00427f1f,11,string,	PopupMenu,
+00427f44,12,string,ShowHint$yB,
+00427f87,9,string,TabOrder,
+00427faa,8,string,TabStop,
+004283fc,8,string,Caption,
+00428460,12,string,Constraints,
+004284ee,9,string,DragMode,
+00428552,15,string,ParentBiDiMode,
+0042857b,12,string,ParentColor,
+004285a1,12,string,ParentCtl3D,
+004285c6,12,string,"
+ParentFont",
+00428614,11,string,	PopupMenu,
+0042865c,9,string,TabOrder,
+0042867f,8,string,TabStop,
+004289ed,9,string,StdCtrls,
+00428ae9,9,string,StdCtrls,
+0042a7fc,9,string,COMBOBOX,0042a7a4
+0042b80c,7,string,BUTTON,0042b7d8
+0042bb48,7,string,BUTTON,0042baf4
+0042bc34,7,string,BUTTON,0042bb7c
+0042bf1c,7,string,BUTTON,0042becc
+0042c008,7,string,BUTTON,0042bf50
+0042c784,16,string,Delphi Picture,
+0042c794,20,string,Delphi Component,
+0042cc17,9,string,Controls,
+0042cf16,12,string,TMouseEvent,
+0042cf2c,8,string,TObject,
+0042cf3c,13,string,TMouseButton,
+0042cf50,12,string,TShiftState,
+0042cf5f,8,string,Integer,
+0042cf7a,16,string,TMouseMoveEvent,
+0042cf94,8,string,TObject,
+0042cfa3,12,string,TShiftState,
+0042cfb2,8,string,Integer,
+0042cfc9,11,string,	TKeyEvent,
+0042d00a,15,string,TKeyPressEvent,
+0042d03a,15,string,TDragOverEvent,
+0042d063,8,string,TObject,
+0042d06e,8,string,Integer,
+0042d079,8,string,Integer,
+0042d0aa,15,string,TDragDropEvent,
+0042d0d3,8,string,TObject,
+0042d0de,8,string,Integer,
+0042d0f6,16,string,TStartDragEvent,
+0042d135,15,string,"TEndDragEvent",
+0042d15e,8,string,TObject,
+0042d169,8,string,Integer,
+0042d182,15,string,TDockDropEvent,
+0042d1ab,16,string,TDragDockObject,
+0042d1be,8,string,Integer,
+0042d1d6,15,string,TDockOverEvent,
+0042d1ff,16,string,TDragDockObject,
+0042d212,8,string,Integer,
+0042d21d,8,string,Integer,
+0042d24e,13,string,TUnDockEvent,
+0042d2aa,16,string,TStartDockEvent,
+0042d2ee,18,string,TGetSiteInfoEvent,
+0042d366,16,string,TCanResizeEvent,
+0042d3c2,24,string,TConstrainedResizeEvent,
+0042d43e,17,string,TMouseWheelEvent,
+0042d459,8,string,TObject,
+0042d468,12,string,TShiftState,
+0042d4b2,23,string,TMouseWheelUpDownEvent,
+0042d4d3,8,string,TObject,
+0042da70,9,string,Controls,
+0042df88,9,string,Controls,
+0042e0d3,9,string,Controls,
+0042e234,9,string,Controls,
+0042e2f7,9,string,Controls,
+0042e3b3,10,string,"Controls
+",
+0042e488,11,string,	ImageType,
+0042e4ce,9,string,OnChange,
+0042e854,12,string,crDefault,
+0042e868,8,string,crArrow,
+0042e878,8,string,crCross,
+0042e888,8,string,crIBeam,
+0042e898,12,string,crSizeNESW,
+0042e8ac,12,string,crSizeNS,
+0042e8c0,12,string,crSizeNWSE,
+0042e8d4,12,string,crSizeWE,
+0042e8e8,12,string,crUpArrow,
+0042e8fc,12,string,crHourGlass,
+0042e910,8,string,crDrag,
+0042e920,12,string,crNoDrop,
+0042e934,12,string,crHSplit,
+0042e948,12,string,crVSplit,
+0042e95c,12,string,crMultiDrag,
+0042e970,12,string,crSQLWait,
+0042e994,12,string,crAppStart,
+0042e9a8,8,string,crHelp,
+0042e9b8,12,string,crHandPoint,
+0042e9cc,12,string,crSizeAll,
+0042e9e0,8,string,crSize,
+004305c4,8,string,%s (%s),004304e8
+00432824,10,string,IsControl,004327e0
+0043b76c,8,string,USER32,
+0043b774,16,string,WINNLSEnableIME,
+0043b784,12,string,IMM32.DLL,
+0043b790,16,string,ImmGetContext,
+0043b7a0,20,string,ImmReleaseContext,
+0043b7b4,24,string,ImmGetConversionStatus,
+0043b7cc,24,string,ImmSetConversionStatus,
+0043b7e4,20,string,ImmSetOpenStatus,
+0043b7f8,24,string,ImmSetCompositionWindow,
+0043b810,24,string,ImmSetCompositionFontA,
+0043b828,28,string,ImmGetCompositionStringA,
+0043b844,12,string,ImmIsIME,
+0043b850,16,string,ImmNotifyIME,
+0043bad8,20,string,ControlOfs%.8X%.8X,
+0043bd56,10,string,ActnList,
+0043be42,10,string,ActnList,
+0043cb1d,8,string,ImgList,
+0043de4c,7,string,Bitmap,0043ddfc
+0043e602,17,string,TMenuChangeEvent,
+0043e626,17,string,Source	TMenuItem,
+0043e64e,19,string,TMenuDrawItemEvent,
+0043e68b,6,string,TRect,
+0043e6aa,22,string,TMenuMeasureItemEvent,
+0043e936,8,string,Caption,
+0043e958,8,string,Checked,
+0043e97a,8,string,Default,
+0043ea27,12,string,"
+ImageIndex",
+0043ea71,9,string,ShortCut,
+0043ed17,7,string,Images,
+0043ed37,11,string,	OwnerDraw,
+0043ee7f,7,string,Menus	,
+0043eea0,11,string,	Alignment,
+0043ef32,7,string,Images,
+0043ef52,11,string,	OwnerDraw,
+0043ff28,13,string,ShortCutText,0043fef4
+00442ca1,9,string,Colorp+D,
+00442ce5,7,string,Margin,
+00442d4f,6,string,Range,
+00442dce,11,string,	ThumbSize,
+00442df3,9,string,Tracking,
+00442f6a,24,string,TScrollingWinControll.D,
+00442faa,18,string,"HorzScrollBar8,D",
+004431e9,8,string,Anchors,
+0044320a,12,string,"
+AutoScroll",
+00443253,13,string,BiDiModeD0D,
+0044329c,12,string,Constraints,
+0044332d,9,string,DragMode,
+00443372,6,string,Color,
+004433d1,15,string,ParentBiDiMode,
+004433fa,12,string,ParentColor,
+00443420,12,string,ParentCtl3D,
+00443445,12,string,"
+ParentFont",
+00443493,11,string,	PopupMenu,
+004434db,9,string,TabOrder,
+004434fe,8,string,TabStop,
+00443915,15,string,wsMaximized$9D,
+00443af2,12,string,TCloseEvent,
+00443b18,16,string,TCloseAction(;D,
+00443b2a,17,string,TCloseQueryEvent,
+00443b66,15,string,TShortCutEvent,
+00443e41,15,string,TCustomFormP>D,
+00444039,8,string,Anchors,
+0044405a,12,string,"
+AutoScroll",
+004441c7,12,string,Constraints,
+0044420d,18,string,UseDockManager<:D,
+00444236,15,string,DefaultMonitor,
+004442a5,9,string,DragMode,
+004442c8,8,string,Enabled,
+0044444a,15,string,ObjectMenuItem,
+0044450a,12,string,"
+PrintScale",
+00444530,7,string,Scaled,
+00444551,12,string,"ShowHint8,D",
+00444573,15,string,"VertScrollBar",
+00444880,7,string,OnHide,
+00444a3a,12,string,OnResize`;D,
+00444c2d,19,string,TCustomDockForm@LD,
+00444c42,19,string,TCustomDockForm KD,
+00444d82,11,string,TScreen0MD,
+00444da1,12,string,	THintInfo@,
+00445334,12,string,CTL3D32.DLL,004451d0
+00445340,14,string,Ctl3dRegister,004451d0
+00445350,16,string,Ctl3dUnregister,004451d0
+00445360,17,string,Ctl3dSubclassCtl,004451d0
+00445374,19,string,Ctl3dSubclassDlgEx,004451d0
+00445388,19,string,Ctl3dDlgFramePaint,004451d0
+0044539c,16,string,Ctl3dCtlColorEx,004451d0
+004453ac,18,string,Ctl3dAutoSubclass,004451d0
+004453c0,20,string,Ctl3dUnAutoSubclass,004451d0
+004453d4,17,string,Ctl3DColorChange,004451d0
+004453e8,13,string,BtnWndProc3d,004451d0
+004455b8,13,string,TPUtilWindow,004455c8;005079c4
+00447544,14,string,PixelsPerInch,004474d8
+0044755c,11,string,TextHeight,004474d8
+00447570,19,string,IgnoreFontProperty,004474d8
+004490a4,10,string,MDICLIENT,00448f70
+0044bae4,8,string,Default,0044b91c
+0044bf90,55,string,System\CurrentControlSet\Control\Keyboard Layouts\%.8x,0044bddc
+0044bfc8,12,string,layout text,0044bddc
+0044c87c,13,string,TApplication,0044cb00;00507ab0
+0044ca14,9,string,MAINICON,0044c88c
+0044d5f0,13,string,vcltest3.dll,0044cf68
+0044d600,19,string,RegisterAutomation,0044cf68
+0044efd2,9,string,DragMode,
+0044f017,12,string,Constraints,
+0044f084,6,string,Shape,
+0044f0a4,9,string,ShowHint,
+0044f368,8,string,Anchors,
+0044f38a,9,string,AutoSize,
+0044f43c,9,string,DragMode,
+0044f45f,8,string,Enabled,
+0044f481,19,string,IncrementalDisplay,
+0044f4f8,11,string,	PopupMenu,
+0044f51d,9,string,ShowHint,
+0044f540,8,string,Stretch,
+0044f562,12,string,Transparent,
+0044f942,12,string,Constraints,
+0044f991,6,string,Shape,
+0044f9d4,6,string,Style,
+0044fc71,9,string,ExtCtrls,
+0044fe0c,8,string,Anchors,
+0044fee3,15,string,BorderWidthD0D,
+0044ff71,12,string,Constraints,
+0044ffb7,15,string,UseDockManager,
+0045004b,9,string,DragMode,
+0045006e,8,string,Enabled,
+004500d5,7,string,Locked,
+004500f6,15,string,ParentBiDiMode,
+0045011f,12,string,ParentColor,
+00450145,12,string,ParentCtl3D,
+0045016a,12,string,"
+ParentFont",
+004501b8,11,string,	PopupMenu,
+00450200,9,string,TabOrder,
+00450223,8,string,TabStop,
+00451d35,7,string,Action,
+00451de5,12,string,"
+GroupIndex",
+00451e2a,8,string,Caption,
+00451e4c,8,string,Enabled,
+00451f0d,11,string,	NumGlyphs,
+00451f31,12,string,"
+ParentFont",
+00451f57,15,string,ParentShowHint,
+00451fa8,11,string,	PopupMenu,
+00451ff0,8,string,Spacing,
+00452012,12,string,Transparent,
+00452191,15,string,"
+TGlyphListD!E",
+004521a7,9,string,Buttons,
+004567f1,18,string,"TCommonDialog|gE",
+00456b0a,15,string,TOpenDialoghjE,
+00456d61,15,string,TSaveDialogpmE,
+00456d88,8,string,Dialogs,
+00456e21,23,string,TPrinterSetupDialog8nE,
+00456e58,8,string,Dialogs,
+00456fed,9,string,Dialogs	,
+004570bb,8,string,Options,
+004570dd,15,string,PrintToFilednE,
+004577d8,14,string,FileEditStyle,004577a4
+004583b5,8,string,Dialogs,
+0045847c,7,string,Cancel,00507bc0
+0045848c,6,string,Abort,00507bc4
+0045849c,6,string,Retry,00507bc8
+004584ac,7,string,Ignore,00507bcc
+004584c8,8,string,NoToAll,00507bd4
+004584d8,9,string,YesToAll,00507bd8
+00458a48,6,string,Image,004584f4
+00458a58,8,string,Message,004584f4
+00458b98,16,string,commdlg_help,
+00458ba8,20,string,commdlg_FindReplace,
+00458bbc,20,string,WndProcPtr%.8X%.8X,
+00458e79,6,string,Align,
+00458f02,9,string,DragMode,
+00458f47,13,string,FocusControl,
+00458f6e,12,string,ParentCtl3D,
+00458fbc,11,string,	PopupMenu,
+00459004,9,string,TabOrder,
+0045936a,10,string,TimeSpin$,
+0045938e,12,string,"
+AutoSelect",
+004593d7,6,string,Color,
+0045943c,9,string,DragMode,
+004594c9,11,string,	MaxLength,
+004594ee,12,string,ParentColor,
+00459514,12,string,ParentCtl3D,
+00459539,12,string,"
+ParentFont",
+00459587,11,string,	PopupMenu,
+004595ac,9,string,ReadOnly,
+004595f2,9,string,TabOrder,
+00459655,12,string,"
+TimeFormat",
+00459992,10,string,TimeSpin,
+0045a350,6,string,08:00,0045a1ec
+0045a490,15,string,!90:00 <LL;1;_,0045a3b0
+0045a4b4,9,string,nn am/pm,0045a3b0
+0045a4c8,11,string,!90:00;1;_,0045a3b0
+0045c958,7,string,mrNone,00507c54
+0045c978,9,string,mrCancel,00507c5c
+0045c98c,8,string,mrAbort,00507c60
+0045c99c,8,string,mrRetry,00507c64
+0045c9ac,9,string,mrIgnore,00507c68
+0045c9c0,6,string,mrYes,00507c6c
+0045c9e0,6,string,mrAll,00507c74
+0045c9f0,10,string,mrNoToAll,00507c78
+0045ca04,11,string,mrYesToAll,00507c7c
+0045cdc1,15,string,"TimeStampLoLo",
+0045ce0b,13,string,HasTimeStamp,
+0045ce32,8,string,HasAPIC,
+0045d030,40,string,"TCPUID V1.02 - A Freeware Component",
+0045d060,36,string,Methods: call ShowPublicMethods(),
+0045d09d,19,string,1998 Gordon Bamber,
+0045d0b8,32,string,Email: gbamber@mistral.co.uk,
+0045d0e0,40,string,Original CPUID code (c)1997 Alex Abreu,
+0045d110,28,string,Email: simonet@bhnet.com.br,
+0045d134,16,string,and NPS (c)1997,
+0045d14c,24,string,Email: kvk@estpak.ee,
+0045d16c,44,string,CPU Speed function coded by Tony Olekshy,
+0045d1a0,32,string,Other code (c)1995 Intel Corp.,
+0045d1c8,36,string,Latest source always available at:,
+0045d1f4,48,string,http://www.mistral.co.uk/gbamber/bin/CPUID.ZIP,
+0045d22c,48,string,=== Click YES to see TCPUID Public Methods ===,
+0045d25c,16,string,About TCPUID..,
+0045d3f8,40,string,"TCPUID Public Methods (Page 1 of 3)",
+0045d428,28,string,1) Procedure ShowAbout(),
+0045d458,36,string,2) Procedure ShowPublicMethods1(),
+0045d484,32,string,3) Procedure RefreshTimeStamp(),
+0045d4ac,44,string,   (Re-fetches the 4 TimeStamp Properties),
+0045d4e0,36,string,4) Function GetTimeStamp():int64,
+0045d50c,44,string,   (Retrieves the current 64-bit TimeStamp.,
+0045d540,48,string,   int64.QuadPart is an unsigned 64-bit value.,
+0045d578,32,string,   int64.HighPart is a LongInt,
+0045d5a0,32,string,   int64.LowPart is a DWORD),
+0045d5c8,44,string,Note: int64 is defined in the WINDOWS Unit,
+0045d5fc,44,string,=== Click YES for more Public Methods ===,
+0045d628,24,string,ShowPublicMethods(1),
+0045d7e8,40,string,"TCPUID Public Methods (Page 2 of 3)",
+0045d818,40,string,5) Function SupportsTimeStamp():Boolean,
+0045d854,28,string,6) Procedure StartTimer(),
+0045d878,28,string,7) Procedure StopTimer(),
+0045d89c,36,string,8) Function GetElapsedTicks():Comp,
+0045d8c8,56,string,   (This Timer has a resolution of the CPU Clock Speed),
+0045d908,52,string,9) Function GetTicksPerSecond(ITERATIONS:Word):Comp,
+0045d944,52,string,   Returns your CPU speed. ITERATIONS is the number,
+0045d980,52,string,"   of seconds it runs (the more, the more accurate)",
+0045d9bc,40,string,10)Function GetExactCpuSpeed():Double,
+0045d9ec,52,string,   Result is in MegaHertz. The test will take at,
+0045da28,60,string,   least 10 seconds where the System will be unresponsive!,
+0045da6c,44,string,=== Click YES for more Public Methods ===,
+0045da98,24,string,ShowPublicMethods(2),
+0045dbec,40,string,"TCPUID Public Methods (Page 3 of 3)",
+0045dc1c,32,string,11) Procedure ShowElapsedTime(),
+0045dc50,40,string,12) Function GetElapsedSeconds():Double,
+0045dc80,32,string,13) Function GetCPUSpeed():Comp,
+0045dca8,36,string,    (Result is in Cycles/Second),
+0045dcd4,92,string,"14) Function FormatSeconds(TotalSeconds:Double;WholeSecondsOnly,DisplayAll:Boolean):String",
+0045dd38,56,string,    (Use for displaying very large intervals of time.,
+0045dd78,48,string,     - The maximum display is over 2000 years),
+0045ddb0,48,string,15) Function FormatWithCommas(n:DWORD):String,
+0045dde8,52,string,    (Returns a string with Thousands seperators in),
+0045de1c,24,string,ShowPublicMethods(3),
+0045e074,15,string,Unknown Vendor,0045de34
+0045e08c,10,string,Not Intel,0045de34
+0045e3cc,16,string,80486 Processor,0045e13c
+0045e3e4,20,string,8086/8088 Processor,0045e13c
+0045e400,16,string,80286 Processor,0045e13c
+0045e418,16,string,80386 Processor,0045e13c
+0045e430,13,string,Unknown Type,0045e13c
+0045e448,10,string,Intel 486,0045e13c
+0045e45c,11,string, Overdrive,0045e13c
+0045e4b4,15,string, DX2 WriteBack,0045e13c
+0045e4dc,14,string,Intel Pentium,0045e13c
+0045e4f4,14,string, 60 or 66 Mhz,0045e13c
+0045e528,18,string,Intel Pentium Pro,0045e13c
+0045e544,17,string,Intel Pentium II,0045e13c
+0045e560,17,string,Intel Pentium P6,0045e13c
+0045e698,48,string,\HARDWARE\DESCRIPTION\System\CentralProcessor\0,0045e574
+0045eb94,6,string,.HTML,00507c88
+0045eba4,7,string,.SHTML,00507c8c
+0045ebb4,6,string,.SHTM,00507c90
+0045ef3c,20,string,\shell\open\command,0045ec9c
+0045ef50,19,string,shell\open\command,0045ec9c
+0045fec6,18,string,TFieldNotifyEvent,
+0045feee,19,string,TFieldGetTextEvent,
+0045ff18,7,string,String,
+0045ff3a,19,string,TFieldSetTextEvent,
+0045ff72,18,string,TLookupListEntry ,
+004602e7,11,string,	FieldName,
+004603ff,11,string,	KeyFields,
+0046046a,15,string,"ProviderFlags",
+00460493,9,string,ReadOnly,
+004604b6,9,string,Required,
+00460a19,18,string,"TIntegerField<	F",
+004610f1,12,string,TFloatField,
+0046246a,16,string,TObjectField`#F,
+00462719,15,string,TArrayField('F,
+0046272a,15,string,TArrayFieldD&F,
+00462b7f,13,string,ErrorMessage,
+00462c6e,21,string,"TCheckConstraints0,F",
+00462cb6,20,string,TDataSetNotifyEvent,
+00462ce6,19,string,TDataSetErrorEvent,
+00462d9e,19,string,TFilterRecordEvent,
+0046309e,12,string,TDataSetp.F,
+004630c0,8,string,Unknown,00507d0c
+004630d0,7,string,String,00507d10
+004630e0,9,string,SmallInt,00507d14
+004630f4,8,string,Integer,00507d18
+00463114,8,string,Boolean,00507d20
+00463124,6,string,Float,00507d24
+00463134,9,string,Currency,00507d28
+00463174,9,string,DateTime,00507d38
+00463188,6,string,Bytes,00507d3c
+00463198,9,string,VarBytes,00507d40
+004631ac,8,string,AutoInc,00507d44
+004631dc,8,string,Graphic,00507d50
+004631ec,8,string,FmtMemo,00507d54
+004631fc,11,string,ParadoxOle,00507d58
+00463210,9,string,dBaseOle,00507d5c
+00463224,12,string,TypedBinary,00507d60
+00463238,7,string,Cursor,00507d64
+00463248,10,string,FixedChar,00507d68
+0046325c,11,string,WideString,00507d6c
+00463270,9,string,LargeInt,00507d70
+00463290,6,string,Array,00507d78
+004632a0,10,string,Reference,00507d7c
+004632b4,8,string,DataSet,00507d80
+00463360,7,string,%s: %s,004632bc
+00463890,12,string,Required,
+00463e38,7,string,%s[%d],00463d08
+0046452c,7,string,%s[%d],00464378
+00464f7c,13,string,AttributeSet,00464eec
+00464f94,11,string,Calculated,00464eec
+00464fa8,7,string,Lookup,00464eec
+00465004,8,string,Boolean,00464fe0
+004650ec,9,string,DateTime,004650c0
+00465124,6,string,Float,004650f8
+00465150,8,string,Integer,0046512c
+00465190,8,string,Variant,0046516c
+0046531c,6,string,FIELD,004651e4
+00465914,8,string,Boolean,004658f0
+0046596c,9,string,DateTime,00465940
+004659a4,6,string,Float,00465978
+004659d0,8,string,Integer,004659ac
+004659fc,7,string,String,004659d8
+00466118,8,string,Variant,004660f4
+00466fec,8,string,Variant,00466fc8
+0046725c,8,string,Variant,00467240
+004691b0,8,string,UnNamed,00469164
+0046a964,6,string,%s.%s,0046a8b8
+0046d10c,14,string,SRMGR_STRINGS,0046d0dc
+0046d190,25,string,SYSTOOLS_STRINGS_ENGLISH,0046d160
+0046db78,12,string,"
+.Execute: ",0046d998
+0046db8c,30,string,C:\DelphiLib\FunctionList.pas,0046d998
+0046dbb4,44,string,Fout tijdens uitvoeren van functie nummer ,
+0046dbe8,12,string,.Execute: ,
+0046dd10,19,string,DaviMsgToWindows: ,0046dc2c
+0046dd2c,30,string,C:\DelphiLib\DaviMessages.pas,0046dc2c
+0046de30,22,string,DaviMsgBtnToWindows: ,0046dd4c
+0046de50,30,string,C:\DelphiLib\DaviMessages.pas,0046dd4c
+0046df9c,25,string,WindowsToDaviMsgResult: ,0046de80
+0046dfc0,30,string,C:\DelphiLib\DaviMessages.pas,0046de80
+0046e2b0,12,string,"
+.Destroy: ",0046e1f0
+0046e2f4,26,string,C:\DelphiLib\Finalize.pas,0046e1f0
+0046e404,36,string,Error during freeing all instances.,
+0046e430,12,string,.Finalize: ,
+0046e70c,28,string,C:\DelphiLib\DaviString.pas,0046e618
+0046e730,22,string,aStartPos must be > 0,0046e618
+0046e750,8,string,InStr,
+0046e76c,6,string,array,00507dd8
+0046e794,6,string,begin,00507de4
+0046e7b4,6,string,class,00507dec
+0046e7c4,6,string,const,00507df0
+0046e7d4,12,string,constructor,00507df4
+0046e7e8,11,string,destructor,00507df8
+0046e7fc,14,string,dispinterface,00507dfc
+0046e82c,7,string,downto,00507e08
+0046e858,7,string,except,00507e14
+0046e868,8,string,exports,00507e18
+0046e888,13,string,finalization,00507e20
+0046e8a0,8,string,finally,00507e24
+0046e8bc,9,string,function,00507e2c
+0046e8ec,15,string,implementation,00507e38
+0046e910,10,string,inherited,00507e40
+0046e924,15,string,initialization,00507e44
+0046e93c,7,string,inline,00507e48
+0046e94c,10,string,interface,00507e4c
+0046e96c,6,string,label,00507e54
+0046e97c,8,string,library,00507e58
+0046e9b0,7,string,object,00507e68
+0046e9e4,7,string,packed,00507e78
+0046e9f4,10,string,procedure,00507e7c
+0046ea08,8,string,program,00507e80
+0046ea18,9,string,property,00507e84
+0046ea2c,6,string,raise,00507e88
+0046ea3c,7,string,record,00507e8c
+0046ea4c,7,string,repeat,00507e90
+0046ea5c,15,string,resourcestring,00507e94
+0046ea98,7,string,string,00507ea4
+0046eab8,10,string,threadvar,00507eac
+0046eb04,6,string,until,00507ec0
+0046eb30,6,string,while,00507ecc
+0046eee0,24,string,C:\DelphiLib\UStack.pas,0046ee68
+0046ef00,19,string,Pop of empty stack,0046ee68
+0046f0e8,8,string,DaviObj,
+0046f2a8,8,string,Destroy,
+0046f960,8,string,method,
+0046f994,12,string,procedure,
+0046fce0,34,string, List cannot contain duplicates: ,0046fbdc
+00470298,23,string,C:\DelphiLib\Utils.pas,0047021c
+004702b8,18,string,Assertion failure,0047021c
+00470d2c,11,string,	.Create: ,00470bd0
+00470d40,10,string," (%d, %d)",00470bd0
+00470eac,11,string,	.GetPtr: ,00470db8
+004711ac,12,string,"
+Insert at ",00471048
+004711c0,30,string,C:\DelphiLib\DynamicArray.pas,00471048
+00471a0c,20,string,Unknown classname,
+00471a28,28,string,Notify to object of class ,
+00471a4c,8,string, failed,
+00471a5c,12,string,.Notify: ,
+00471b80,10,string,.Remove: ,00471a7c
+00471b94,18,string,Handler not found,00471a7c
+00471cb8,11,string,	.Enable: ,00471c10
+00471cc5,23,string,Unbalanced en/disable,
+00471ce4,26,string,C:\DelphiLib\UNevList.pas,00471c10
+00471db8,13,string,Deense kroon,005086dc
+00471dd0,19,string,Nederlandse gulden,005086e0
+00471dec,16,string,Belgische frank,005086e4;0050871c
+00471e04,19,string,Amerikaanse dollar,005086e8;005087ac
+00471e20,13,string,Engelse pond,005086ec
+00471e38,20,string,Australische dollar,005086f0
+00471e54,16,string,Canadese dollar,005086f4;00508720
+00471e6c,21,string,Nw. Zeelandse dollar,005086f8
+00471e8c,11,string,Ierse pond,005086fc
+00471ea0,21,string,Zuid-Afrikaanse rand,00508700
+00471ec0,17,string,Jamaicase dollar,00508704
+00471edc,18,string,Caribische dollar,00508708
+00471ef8,18,string,Belisische dollar,0050870c
+00471f14,18,string,Trinidadse dollar,00508710
+00471f30,11,string,Finse mark,00508714;005087b4
+00471f44,13,string,Franse frank,00508718
+00471f5c,16,string,Zwitserse frank,00508724;00508730;0050873c;0050874c
+00471f74,18,string,Luxemburgse frank,00508728;00508738
+00471f90,12,string,Duitse mark,0050872c
+00471fa4,22,string,Oostenrijkse shilling,00508734
+00471fc4,16,string,IJslandse kroon,00508740
+00471fdc,16,string,Italiaanse lire,00508748
+00471ff4,13,string,Noorse kroon,00508750;00508754
+0047200c,17,string,Portugese escudo,00508758
+00472028,20,string,Braziliaanse dollar,0050875c
+00472044,15,string,Spaanse peseta,00508760;00508768
+0047205c,18,string,Mexicaanse dollar,00508764
+00472078,20,string,Colombiaanse dollar,
+00472094,20,string,Argentijnse dollar,
+004720b0,20,string,Chilische dollar,
+004720cc,20,string,Uruguayse dollar,
+004720e8,19,string,Nicaraguase dollar,005087a8
+00472104,14,string,Zweedse kroon,005087b0
+004722e4,10,string,Apartment,005087d8
+004726cc,10,string,ole32.dll,00472658
+004726d8,19,string,CoCreateInstanceEx,00472658
+004726ec,15,string,CoInitializeEx,00472658
+004726fc,22,string,CoAddRefServerProcess,00472658
+00472714,23,string,CoReleaseServerProcess,00472658
+0047272c,21,string,CoResumeClassObjects,00472658
+00472744,22,string,CoSuspendClassObjects,00472658
+00473229,15,string,TAppObjBase82G,
+0047324f,13,string,"
+AppObjBase",
+00473498,28,string,C:\DelphiLib\AppObjBase.pas,00473434
+004734bc,18,string,Assertion failure,00473434
+00473534,28,string,C:\DelphiLib\AppObjBase.pas,004734d0
+00473558,18,string,Assertion failure,004734d0
+00473a04,26,string,.RemoveOnChangedHandler: ,004738b0
+00473a28,28,string,Event handler was not added,004738b0
+00473be5,19,string,.QueryInterface: ,
+00473c00,28,string,C:\DelphiLib\AppObjBase.pas,
+00473de9,11,string,Overflow,
+00473dfc,36,string,C:\DelphiLib\AppObjTypeStack.pas,
+00473eec,12,string,	Underflow,
+00473f00,36,string,C:\DelphiLib\AppObjTypeStack.pas,
+0047409d,15,string,.GetOffset: ,
+004740ad,15,string,Out of range,
+004740c4,36,string,C:\DelphiLib\AppObjTypeStack.pas,
+004741ad,19,string,.GetJoinPropNr: ,
+004741c1,15,string,Out of range,
+004741d8,36,string,C:\DelphiLib\AppObjTypeStack.pas,
+00474701,19,string,.GetContainedObj: ,
+00474715,23,string,Creation not allowed,
+00474734,31,string,C:\DelphiLib\PropContainer.pas,004745f0
+004749b1,35,string,".DoAnsiSQLDataStr: Not supported",
+00474aad,19,string,.DoGetAsVariant: ,
+00474ac0,15,string,"Not supported",00474a18
+00474b81,19,string,.DoSetAsVariant: ,
+00474b94,15,string,"Not supported",00474ad0
+00474ca4,32,string,Freeing GLOBAL_APP went wrong,
+00474ccc,20,string,GlobalAppDestroy,
+00474f28,15,string,.RemoveModel: ,00474e3c
+00474f40,10,string,Not found,00474e3c
+00475015,19,string,.GetModelByNum: ,
+00475028,15,string,"Invalid index",00474f4c
+00475040,21,string,C:\DelphiLib\App.pas,00474f4c
+004751b0,16,string,invalid pointer,
+004751c8,12,string,.AddModel: ,
+004751dc,12,string,cannot add ,
+00475474,25,string,C:\DelphiLib\PropRef.pas,0047525c
+00475498,29,string,GetProp: not a valid PropRef,0047525c
+004754f4,15,string, was expected),0047525c
+0047550c,28,string,Container property expected,0047525c
+004755fc,25,string,C:\DelphiLib\PropRef.pas,00475598
+00475620,29,string,PropRefPush: PropRef to deep,00475598
+004756a4,25,string,C:\DelphiLib\PropRef.pas,00475640
+004756c8,29,string,PropRefPop: PropRef is empty,00475640
+00475744,25,string,C:\DelphiLib\PropRef.pas,004756e8
+00475768,29,string,PropRefTop: PropRef is empty,004756e8
+004757cc,25,string,C:\DelphiLib\PropRef.pas,00475788
+004757f0,31,string,PropRefDepth: depth is invalid,00475788
+00479911,12,string,	TExprNode4,
+0047c2ec,6,string,count,0047bf54
+0047c2fc,9,string,COUNT(*),0047bf54
+0047c6d0,9,string,COUNT(*),0047c3d4
+0047c6e4,8,string,GETDATE,0047c3d4
+0047c724,6,string,COUNT,0047c3d4
+0047c744,6,string,MONTH,0047c3d4
+0047c770,7,string,MINUTE,0047c3d4
+0047c780,7,string,SECOND,0047c3d4
+0047c9a4,6,string,UPPER,0047c820
+0047c9b4,6,string,LOWER,0047c820
+0047c9c4,10,string,SUBSTRING,0047c820
+0047c9e8,9,string,TRIMLEFT,0047c820
+0047c9fc,10,string,TRIMRIGHT,0047c820
+0047ca20,6,string,MONTH,0047c820
+0047ca4c,7,string,MINUTE,0047c820
+0047ca5c,7,string,SECOND,0047c820
+0047ca6c,8,string,GETDATE,0047c820
+0047cacc,6,string,COUNT,0047c820
+0047ccbd,7,string,SMIntf,
+0047cd05,11,string,	IProvider,
+0047d432,15,string,TPasswordEvent,
+0047d52d,11,string,DBTables	,
+0047d552,7,string,Active,
+0047d573,16,string,AutoSessionName,
+0047d611,12,string,SessionName,
+0047d692,18,string,TFieldDescList>,
+0047d702,12,string,TLoginEvent,
+0047d7fe,10,string,"DBTables",
+0047d891,12,string,"
+DriverName",
+0047d8b6,11,string,	Exclusive,
+0047d8db,13,string,HandleShared,
+0047d902,15,string,KeepConnection,
+0047d951,7,string,Params,
+0047d9f2,18,string,TUpdateErrorEvent,
+0047da1b,15,string,EDatabaseError,
+0047da66,19,string,TUpdateRecordEvent,
+0047da84,9,string,TDataSet,
+0047dd75,7,string,Active,
+0047dd96,15,string,AutoCalcFields,
+0047ddbe,15,string,"CachedUpdates",
+0047e406,13,string,DataSetField,
+0047e727,7,string,Filter,
+0047e748,12,string,Filtered|-F,
+0047edd4,11,string,"%s%s:""%s"";",0047ec74
+0047f900,10,string,USER NAME,0047f714
+0047fc24,9,string,STANDARD,0047fb62
+0047fc38,22,string,\DATABASES\%s\DB INFO,0047fb62
+0047fc68,22,string,\DATABASES\%s\DB OPEN,0047fb62
+0047fdf8,6,string,%s=%s,0047fd1e
+0047ff58,9,string,STANDARD,0047fe00
+0047ff88,15,string,DEFAULT DRIVER,0047fe00
+0047ffa0,8,string,PARADOX,0047fe00
+0047ffb0,6,string,%s=%s,0047fe00
+0047ffc0,11,string,ENABLE BCD,0047fe00
+0047ffd4,6,string,FALSE,0047fe00
+0047ffe4,20,string,\DRIVERS\%s\DB OPEN,0047fe00
+004804e0,15,string,DEFAULT DRIVER,00480364
+004804f8,9,string,STANDARD,00480364
+0048050c,8,string,PARADOX,00480364
+00480608,14,string,\DATABASES\%s,00480514
+00480a24,9,string,SMBuffer,004807fc
+00480a48,6,string,%s.%s,004807fc
+004813b0,6,string,%s_%d,004812f4
+004818c4,9,string,STANDARD,0048185c
+00481aac,10,string,USER NAME,004819e0
+00481ac0,9,string,PASSWORD,004819e0
+00481bf8,9,string,PASSWORD,00481acc
+00481ef4,10,string,USER NAME,00481c04
+00481f08,9,string,PASSWORD,00481c04
+00482220,19,string,MTS CONTEXT OBJECT,00481f3c
+00483500,6,string,%s_%d,004831d0
+00485e04,11,string,SERVER_COL,00485c84
+00485e28,10,string,SQL_BASED,00485c84
+00485e3c,11,string,QUOTE_CHAR,00485c84
+0048692c,8,string,Default,004868c4
+00486c50,11,string,	.Create: ,00486ad8
+00486c5d,23,string,Default value too long,
+00486c7c,28,string,C:\DelphiLib\PropString.pas,00486ad8
+00486d5c,28,string,C:\DelphiLib\PropString.pas,00486cd0
+00486d80,18,string,Assertion failure,00486cd0
+00486f2c,11,string,DoValidate,00486de8
+004870ec,16,string,DoSetAsVariant,
+004873f4,20,string, is not initialized,004872bc
+00487410,28,string,C:\DelphiLib\PropString.pas,004872bc
+004876c9,15,string,.GetOldValue: ,
+00487704,28,string,C:\DelphiLib\PropString.pas,004875c0
+00487978,22,string, is already allocated,00487778
+00487998,28,string,C:\DelphiLib\PropString.pas,00487778
+004879bc,12,string,.Describe: ,
+00488588,11,string,.IndexOf: ,00488470
+00488774,24,string,C:\DelphiLib\AppObj.pas,00488700
+00488794,29,string, Parameter kan niet nil zijn,00488700
+00488d68,11,string,	.Assign: ,00488bf4
+00488d7c,24,string,C:\DelphiLib\AppObj.pas,00488bf4
+00489028,24,string,C:\DelphiLib\AppObj.pas,00488f60
+004898b1,27,string,.AddObjDescTypesFromList: ,
+004898e8,24,string,C:\DelphiLib\AppObj.pas,
+00489a78,15,string,".AddObjDesc: ",00489900
+00489a88,35,string,! already exists in another model.,00489900
+00489ab4,24,string,C:\DelphiLib\AppObj.pas,00489900
+00489ad4,16,string,.AddObjDesc: ,
+00489d60,24,string,C:\DelphiLib\AppObj.pas,00489c2c
+00489d80,18,string,Assertion failure,00489c2c
+0048a205,19,string,.DefineSortOrder: ,
+0048a220,24,string,C:\DelphiLib\AppObj.pas,0048a028
+0048a4a5,27,string,: PropRef can not be empty,
+0048a4c8,24,string,C:\DelphiLib\AppObj.pas,0048a238
+0048a4e0,40,string,&: PropRef has incompatible base type: ,0048a238
+0048a825,23,string,.CreateAppObj: no type,
+0048a844,24,string,C:\DelphiLib\AppObj.pas,
+0048a984,34,string, .GetPKPropNr: no Primary key in ,0048a880
+0048a9b0,24,string,C:\DelphiLib\AppObj.pas,0048a880
+0048aad4,16,string,.AddPropDesc: ,
+0048ad19,23,string,.GetPropDescByPropRef,
+0048ad31,27,string,: PropRef can not be empty,
+0048ad54,24,string,C:\DelphiLib\AppObj.pas,0048ab44
+0048ad6c,40,string,&: PropRef has incompatible base type: ,0048ab44
+0048ae54,16,string,.AddSortOrder: ,
+0048afad,23,string,: No sortorder defined,
+0048afcc,24,string,C:\DelphiLib\AppObj.pas,0048ae64
+0048afec,20,string,GetDefaultSortOrder,
+0048b2a5,23,string,.CreateProps: AppProp ,
+0048b2c4,17,string, already created,0048b078
+0048b2e0,24,string,C:\DelphiLib\AppObj.pas,0048b078
+0048b300,13,string, not created,0048b078
+0048b454,54,string,4.GetPropLocPtrByPropRef: Container property expected,0048b310
+0048b494,24,string,C:\DelphiLib\AppObj.pas,0048b310
+0048b5f8,54,string,4.GetPropLocPtrByPropRef: Container property expected,0048b4ac
+0048b638,24,string,C:\DelphiLib\AppObj.pas,0048b4ac
+0048b794,11,string,	.Create: ,0048b69c
+0048b7a1,23,string,AppObjDesc not found,
+0048b7c0,24,string,C:\DelphiLib\AppObj.pas,0048b69c
+0048b9a9,63,string,.GetDisplayString: *AppProp in default sortorder not allocated,
+0048b9f0,24,string,C:\DelphiLib\AppObj.pas,0048b86c
+0048bb88,11,string,	.Assign: ,0048ba08
+0048bb95,19,string,Other not assigned,
+0048bbb0,24,string,C:\DelphiLib\AppObj.pas,0048ba08
+0048c121,27,string,.GetNextAllocatedPropRef,
+0048c13c,74,string,H: propRef points to an AppProp that can not be found or is not allocated,0048bf9c
+0048c190,24,string,C:\DelphiLib\AppObj.pas,0048bf9c
+0048c610,15,string,".GetObjDesc: ",0048c568
+0048c621,15,string,No description,
+0048c638,24,string,C:\DelphiLib\AppObj.pas,0048c568
+0048c9f4,15,string,".GetPropByRef",0048c8b8
+0048ca05,27,string,: PropRef can not be empty,
+0048ca28,24,string,C:\DelphiLib\AppObj.pas,0048c8b8
+0048ca40,40,string,&: PropRef has incompatible base type: ,0048c8b8
+0048cbdd,27,string,: PropRef can not be empty,
+0048cc00,24,string,C:\DelphiLib\AppObj.pas,0048ca68
+0048cc18,40,string,&: PropRef has incompatible base type: ,0048ca68
+0048cdfc,32,string,TAppObj.FindPropNr: Can't find ,
+0048cf20,33,string,TAppObj.FindPropRef: Can't find ,0048ce2c
+0048d220,11,string,	.Create: ,0048cf54
+0048d22d,11,string,AppProp ,
+0048d240,14,string, not assigned,0048cf54
+0048d258,24,string,C:\DelphiLib\AppObj.pas,0048cf54
+0048d270,36,string,"""Default value is of incorrect type",0048cf54
+0048d294,56,string,6Default NULL value for required AppProp is not allowed,0048cf54
+0048d2cd,27,string,.Create: flow has changed,
+0048d514,12,string,.Validate: ,0048d41c
+0048d5e1,19,string,.GetDefaultValue: ,
+0048d5f5,27,string,There is no default value,
+0048d618,24,string,C:\DelphiLib\AppObj.pas,0048d530
+0048d841,27,string,OldValue not initialized,
+0048d864,24,string,C:\DelphiLib\AppObj.pas,0048d778
+0048ddd4,11,string,	.Assign: ,0048db08
+0048dde1,19,string,Other not assigned,
+0048ddfc,24,string,C:\DelphiLib\AppObj.pas,0048db08
+0048de15,23,string, is not of same type,
+0048de2c,16,string,"Can't assign ",
+0048de64,12,string,.Assign: ,
+0048e190,24,string,C:\DelphiLib\AppObj.pas,0048e0a0
+0048e2f9,15,string,.GetAsString: ,
+0048e310,24,string,C:\DelphiLib\AppObj.pas,0048e1a8
+0048e330,9,string, is NULL,0048e1a8
+0048e475,31,string, doesn't support SaveDetails,
+0048e5e0,11,string,	.IsNull: ,0048e4f8
+0048e5f4,24,string,C:\DelphiLib\AppObj.pas,0048e4f8
+0048e710,13,string,.FToString: ,0048e664
+0048e728,27,string,AppProp is not initialized,0048e664
+0048e74c,24,string,C:\DelphiLib\AppObj.pas,0048e664
+0048ec78,32,string,GetMessage_FieldMustHaveValue: ,
+0048eca0,36,string,C:\DelphiLib\CarthagoMessages.pas,
+0048edba,16,string,TOACNotifyEvent,
+0048edf6,18,string,TOACCopyDataEvent,
+0048ee24,9,string,TAppProp,
+0048ee46,15,string,TOACErrorEvent,
+0048ee87,9,string,TAppProp,
+0048ef3e,14,string,OACInterface,
+0048f3a0,32,string,C:\DelphiLib\OACInterface.pas,
+0048f3c8,56,string,OAC_DoValidateControls:  Parameter kan niet nil zijn,
+0048f418,28,string,OAC_DoValidateControls: ,
+0048f43c,20,string,Unhandled exception,
+0048f4a8,32,string,C:\DelphiLib\OACInterface.pas,
+0048f4d0,52,string,OAC_ValidateControls:  Parameter kan niet nil zijn,
+0048f5e0,32,string,C:\DelphiLib\OACInterface.pas,
+0048f608,56,string,OAC_DisconnectControls:  Parameter kan niet nil zijn,
+0048f738,32,string,C:\DelphiLib\OACInterface.pas,
+0048f760,52,string,CopyValueToAppProp:  Parameter kan niet nil zijn,
+0048f7ac,24,string,CopyValueToAppProp: ,
+0048f9a9,31,string,.SafeGetAppProp : no AppProp,
+0048f9d0,30,string,C:\DelphiLib\OACInterface.pas,0048f910
+0048fc50,30,string,C:\DelphiLib\OACInterface.pas,0048fa24
+0048fc78,18,string,Assertion failure,0048fa24
+0048fc8c,56,string,5.xxxBehavior property has a value that is not allowed,
+0048fcc4,42,string,(.SetPropValueAccording: invalid behavior,0048fa24
+0048fdb0,30,string,C:\DelphiLib\OACInterface.pas,0048fcf0
+0048ff18,16,string,.SetAppProp: ,
+0048ff30,32,string,Reference to AppProp not valid,
+00490104,30,string,C:\DelphiLib\OACInterface.pas,0048ffcc
+0049012c,40,string,There are still references to interface,0048ffcc
+0049015c,8,string,Destroy,
+0049016c,36,string,Reference to AppProp not valid (,
+004903d0,20,string,Unhandled exception,
+004903ec,12,string,.DoExit: ,
+004904c4,20,string,Unhandled exception,
+004904e0,8,string,DoEnter,
+00490654,20,string,Unhandled exception,
+00490670,12,string,DoChange,
+00490730,30,string,C:\DelphiLib\OACInterface.pas,004906d0
+00490758,45,string,TOACInterface.QueryInterface: Control is nil,004906d0
+00490e9a,8,string,OnError,
+00490f72,15,string,"EmptyBehavior",
+00490f9a,12,string,"
+AutoSelect",
+00490fc0,12,string,AutoSizeD0D,
+00490fe3,15,string,BorderStyle(ZB,
+0049102c,6,string,Color,
+00491091,9,string,DragMode,
+00491160,11,string,	MaxLength,
+00491184,12,string,"
+OEMConvert",
+004911aa,12,string,ParentColor,
+004911d0,12,string,ParentCtl3D,
+004911f5,12,string,"
+ParentFont",
+0049126a,11,string,	PopupMenu,
+0049128f,9,string,ReadOnly,
+004912d5,9,string,TabOrder,
+0049215c,16,string,DoSetAsVariant,
+004923c5,19,string,is not initialized,
+004923e0,32,string,C:\DelphiLib\PropLookupList.pas,004922ac
+00492939,19,string,.GetDefaultValue: ,
+0049294d,19,string,No default value,
+00492968,35,string,C:\DelphiLib\PropIndexedLookup.pas,00492858
+00492c3c,11,string,DoValidate,00492a28
+00492de4,16,string,DoSetAsVariant,
+00493039,23,string,.GetValue: 	AppProp <,
+00493058,21,string,> is not initialized,00492ec8
+00493078,35,string,C:\DelphiLib\PropIndexedLookup.pas,00492ec8
+004930a4,10,string,> is NULL,00492ec8
+0049363e,15,string,TOAComboBoxD5I,
+00493653,13,string,"
+OAComboBox/",
+0049372e,12,string,OnAfterExit,
+00493853,6,string,Color,
+004938da,15,string,"DropDownCount",
+004939cc,11,string,	MaxLength,
+004939f1,12,string,ParentColor,
+00493a17,12,string,ParentCtl3D,
+00493a3c,12,string,"
+ParentFont",
+00493a8a,11,string,	PopupMenu,
+00493aaf,9,string,ShowHint,
+00493af3,9,string,TabOrder,
+00493be4,15,string,"
+OnDragOverhfB",
+00494cb8,11,string,	.Create: ,00494b0c
+00494cfc,26,string,C:\DelphiLib\PropDate.pas,00494b0c
+00494f74,11,string,DoValidate,00494d48
+00495230,16,string,DoSetAsVariant,
+00495435,19,string,is not initialized,
+00495450,26,string,C:\DelphiLib\PropDate.pas,0049531c
+00495584,7,string,dddddd,00495528
+0049594c,22,string, is already allocated,004956d0
+0049596c,26,string,C:\DelphiLib\PropDate.pas,004956d0
+00495990,12,string,.Describe: ,
+00495c90,11,string,	.Create: ,00495b40
+00495c9c,43,string,)TrueString should differ from FalseString,00495b40
+00495cd0,29,string,C:\DelphiLib\PropBoolean.pas,00495b40
+00495fb0,16,string,DoSetAsVariant,
+004961b1,19,string,is not initialized,
+004961cc,29,string,C:\DelphiLib\PropBoolean.pas,004960a0
+00496388,14,string,.FToBoolean: ,004962e0
+004963a0,27,string,AppProp is not initialized,004962e0
+004963c4,29,string,C:\DelphiLib\PropBoolean.pas,004962e0
+004966d0,22,string, is already allocated,004964e0
+004966f0,29,string,C:\DelphiLib\PropBoolean.pas,004964e0
+00496718,12,string,.Describe: ,
+0049686a,18,string,TTabChangingEvent,
+00496925,15,string,"TDrawTabEvent",
+0049693f,18,string,TCustomTabControl,
+00496969,6,string,TRect,
+00496986,18,string,TTabGetImageEvent,
+004969a2,8,string,TObject,
+00496b5a,10,string,ComCtrls,
+00496d13,9,string,DragMode,
+00496e01,11,string,	PageIndex,
+00496e25,12,string,"
+ParentFont",
+00496e73,11,string,	PopupMenu,
+00496e98,9,string,ShowHint,
+0049724e,16,string,TPageControl qI,
+00497314,12,string,Constraints,
+004973a5,9,string,DragMode,
+0049742c,7,string,Images,
+0049744c,11,string,	MultiLine,
+00497470,11,string,	OwnerDraw,
+00497495,15,string,ParentBiDiMode,
+004974bd,12,string,"
+ParentFont",
+0049750b,11,string,	PopupMenu,
+00497530,12,string,RaggedRight,
+00497556,15,string,ScrollOpposite,
+00497609,12,string,TabPosition,
+00497651,9,string,TabWidth,
+00497696,12,string,OnChangedhI,
+0049774c,15,string,"
+OnDragOver iI",
+00497a62,16,string,TStatusPanel zI,
+00497ae2,9,string,BiDiMode,
+00497b05,18,string,ParentBiDiMode\yI,
+00497c12,10,string,ComCtrls,
+00497c22,16,string,TDrawPanelEvent,
+00497df3,10,string,ComCtrls',
+00497e18,7,string,Action,
+00497f4f,9,string,DragMode,
+00497fd9,7,string,Panels,
+00497ffa,15,string,ParentBiDiMode,
+00498023,12,string,ParentColor,
+00498048,12,string,"
+ParentFont",
+00498096,11,string,	PopupMenu,
+004980bb,9,string,ShowHint,
+00498103,12,string,"
+SimpleText",
+00498129,9,string,SizeGrip,
+0049814b,15,string,"UseSystemFont",
+00498529,10,string,ComCtrls ,
+004985fe,9,string,DragMode,
+004986c4,12,string,Orientation,
+00498737,9,string,Position,
+004987bd,9,string,TabOrder,
+004987e0,8,string,TabStop,
+00498a24,9,string,ComCtrls,
+00498ab8,9,string,ComCtrls,
+00498aca,21,string,TRichEditResizeEvent,
+00498af7,6,string,TRect,
+00498b02,23,string,TRichEditProtectChange,
+00498b23,8,string,TObject,
+00498b35,8,string,Integer,
+00498b6a,23,string,TRichEditSaveClipboard,
+00498b8b,8,string,TObject,
+00498b9f,8,string,Integer,
+00498df0,9,string,ComCtrls,
+00498f52,10,string,ComCtrls:,
+00498fdd,12,string,BiDiModeD0D,
+0049904c,6,string,Color,
+004990d4,9,string,DragMode,
+00499137,15,string,"HideSelection",
+00499212,11,string,	MaxLength,
+00499237,15,string,ParentBiDiMode,
+00499260,12,string,ParentColor,
+00499286,12,string,ParentCtl3D,
+004992ab,12,string,"
+ParentFont",
+004992d1,15,string,ParentShowHint,
+0049931d,11,string,	PopupMenu,
+00499342,12,string,ReadOnly<dB,
+00499364,12,string,"
+ScrollBars",
+004993ad,9,string,TabOrder,
+004993d0,8,string,TabStop,
+004993f2,8,string,Visible,
+00499414,9,string,WantTabs,
+00499437,12,string,WantReturns,
+0049988c,11,string,	Alignment,
+00499a05,9,string,ComCtrls,
+00499a9e,10,string,ComCtrls,
+00499b27,9,string,ComCtrls,
+00499c0e,12,string,Arrangement,
+00499c34,12,string,AutoArrange,
+00499d1a,16,string,TLVDeletedEvent,
+00499d52,16,string,TLVEditingEvent,
+00499d9e,15,string,TLVEditedEvent,
+00499dde,15,string,TLVChangeEvent,
+00499e00,15,string,Item	TListItem,
+00499e2a,17,string,TLVChangingEvent,
+00499e4e,15,string,Item	TListItem,
+00499e8e,20,string,TLVColumnClickEvent,
+00499ece,16,string,TLVCompareEvent,
+00499f02,16,string,Item2	TListItem,
+00499f36,15,string,TLVNotifyEvent,
+00499f6e,19,string,TLVSelectItemEvent,
+00499f94,15,string,Item	TListItem,
+00499fba,17,string,TLVDrawItemEvent,
+00499ffb,6,string,TRect,
+0049a01e,19,string,TLVCustomDrawEvent,
+0049a072,23,string,TLVCustomDrawItemEvent,
+0049a0a4,15,string,Item	TListItem,
+0049a0e6,26,string,TLVCustomDrawSubItemEvent,
+0049a11b,15,string,Item	TListItem,
+0049a133,8,string,Integer,
+0049a16e,18,string,TLVOwnerDataEvent,
+0049a1aa,22,string,TLVOwnerDataFindEvent,
+0049a1ca,8,string,TObject,
+0049a203,7,string,TPoint,
+0049a214,8,string,Pointer,
+0049a228,8,string,Integer,
+0049a23b,17,string,TSearchDirection,
+0049a26e,22,string,TLVOwnerDataHintEvent,
+0049a28e,8,string,TObject,
+0049a2a2,8,string,Integer,
+0049a2c2,29,string,TLVOwnerDataStateChangeEvent,
+0049a2e9,8,string,TObject,
+0049a2fd,8,string,Integer,
+0049a30f,8,string,Integer,
+0049a321,12,string,TItemStates,
+0049a518,9,string,ComCtrls,
+0049a672,10,string,ComCtrlsP,
+0049a6fb,12,string,BiDiModeD0D,
+0049a744,12,string,BorderWidth,
+0049a7af,8,string,Columns,
+0049a7f7,12,string,Constraints,
+0049a885,9,string,DragMode,
+0049a8e9,15,string,FlatScrollBars,
+0049a912,9,string,FullDrag,
+0049a934,11,string,	GridLines,
+0049a958,15,string,"HideSelection",
+0049aa13,12,string,LargeImages,
+0049aa39,12,string,MultiSelect,
+0049aa5e,11,string,	OwnerData,
+0049aa82,11,string,	OwnerDraw,
+0049aaa7,9,string,ReadOnly,
+0049aac9,11,string,	RowSelect,
+0049aaee,15,string,ParentBiDiMode,
+0049ab17,12,string,ParentColor,
+0049ab3c,12,string,"
+ParentFont",
+0049ab8a,11,string,	PopupMenu,
+0049abaf,18,string,ShowColumnHeaders,
+0049ac6d,9,string,TabOrder,
+0049acb1,11,string,	ViewStyle,
+0049b364,9,string,ComCtrls,
+0049bb40,16,string,SysTabControl32,0049ba4c
+0049d878,19,string,msctls_statusbar32,0049d808
+0049e34c,18,string,msctls_progress32,0049e2f4
+0049f199,9,string,ComCtrls,
+0049feb8,13,string,RICHED32.DLL,0049fe34
+0049fec8,9,string,RICHEDIT,0049fe34
+004a09bc,10,string,WidthType,004a0984
+004a0e42,10,string,ComCtrls,
+004a23c0,14,string,SysListView32,004a22a4
+004a513d,15,string,.DoCompare: ,
+004a5164,29,string,C:\DelphiLib\PropFileRef.pas,004a501c
+004a518c,18,string,Assertion failure,004a501c
+004a5254,29,string,C:\DelphiLib\PropFileRef.pas,004a51a0
+004a527c,18,string,Assertion failure,004a51a0
+004a52d4,32,string,C:\DelphiLib\PropFileRef.pas,
+004a52fc,20,string,Assertion failure,
+004a5534,22,string, is already allocated,004a5358
+004a5554,29,string,C:\DelphiLib\PropFileRef.pas,004a5358
+004a557c,12,string,.Describe: ,
+004a5838,65,string,ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/,004a587c;004a5abc;0050968c
+004a5910,18,string,Invalid Character,004a587c
+004a651c,23,string,Paragraph is too large,004a6334
+004a694c,23,string,Paragraph is too large,004a66c8
+004a6ce6,19,string,TMailAddressDlg@kJ,
+004a6d00,9,string,msaddred,
+004a6f5c,6,string,7 bit,00509690
+004a6f6c,7,string,Base64,00509694
+004a6f7c,17,string,Quoted-Printable,00509698
+004a7165,15,string,"
+TmsAttItemHqJ",
+004a72f1,15,string,"
+TmsHeaders`rJ",
+004a76ac,6,string,Items,004a7664
+004a7a7c,11,string,TEXT/PLAIN,004a78b8
+004a7a90,9,string,TEXT/RTF,004a78b8
+004a7aa4,10,string,TEXT/HTML,004a78b8
+004a7ab8,15,string,MESSAGE/RFC822,004a78b8
+004a7ea4,6,string,Items,004a7e5c
+004a8d80,13,string,Content Type,004a8c94
+004a8d98,25,string,application/octet-stream,004a8c94
+004a93d0,65,string,"`!""#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\]^_",004a964c;004a98f4;0050969c
+004a9528,6,string,BEGIN,004a9414
+004a96e0,18,string,Invalid Character,004a964c
+004aa05c,68,string,The following error has been occured while processing the message:,
+004aa0a8,56,string,The original message will be stored as an attachment,
+004aa0e1,15,string,original.eml,
+004aa0f1,15,string,message/rfc822,
+004aaa78,13,string,Content-type,004aa100
+004aaa88,12,string,"
+text/plain",004aa100
+004aaaac,26,string,Content-Transfer-Encoding,004aa100
+004aaad0,7,string,base64,004aa100
+004aaae0,6,string,x-uue,004aa100
+004aaaf0,17,string,quoted-printable,004aa100
+004aab0c,20,string,Content-Disposition,004aa100
+004aab28,9,string,filename,004aa100
+004aab3c,6,string,_alt.,004aa100
+004ab018,13,string,Content-Type,004aab6c
+004ab030,22,string,multipart/alternative,004aab6c
+004ab050,9,string,boundary,004aab6c
+004ab070,26,string,Content-Transfer-Encoding,004aab6c
+004ab094,7,string,base64,004aab6c
+004ab0a4,17,string,quoted-printable,004aab6c
+004ab0c0,34,string,Content-Transfer-Encoding: Base64,004aab6c
+004ab1dc,13,string,Content-Type,004ab0e4
+004ab1f4,9,string,Boundary,004ab0e4
+004ab8a0,13,string,Content-type,004ab20c
+004ab8c8,26,string,Content-Transfer-Encoding,004ab20c
+004ab8ec,7,string,base64,004ab20c
+004ab8fc,6,string,x-uue,004ab20c
+004ab90c,17,string,quoted-printable,004ab20c
+004ab928,20,string,Content-Disposition,004ab20c
+004ab944,9,string,filename,004ab20c
+004abc50,13,string,Content-Type,004ab978
+004abc78,26,string,Content-Transfer-Encoding,004ab978
+004abc9c,17,string,quoted-printable,004ab978
+004abcb8,7,string,base64,004ab978
+004abd48,13,string,Content-Type,004abcc0
+004abd60,9,string,Boundary,004abcc0
+004abe68,13,string,Content-type,004abd6c
+004abe80,22,string,multipart/alternative,004abd6c
+004abea0,10,string,multipart,004abd6c
+004abeb4,6,string,text/,004abd6c
+004ac2ec,13,string,MIME-VERSION,004ac208
+004ac5b0,8,string,Subject,004ac308
+004ac5c0,11,string,X-Priority,004ac308
+004ac5ec,18,string,Return-receipt-to,004ac308
+004ac9d8,18,string,Return-Receipt-To,004ac8f0
+004ac9f4,11,string,X-Priority,004ac8f0
+004aca08,8,string,Subject,004ac8f0
+004aca18,13,string,Mime-Version,004ac8f0
+004aca30,13,string,Content-Type,004ac8f0
+004aca48,11,string,X-Encoding,004ac8f0
+004aca5c,26,string,Content-Transfer-Encoding,004ac8f0
+004ad369,15,string,Content-Type: ,
+004ad379,15,string,"; boundary=""",
+004ad39c,17,string,X-Encoding: MIME,004acd60
+004ad3c4,6,string,_alt.,004acd60
+004ad3d4,49,string,"Content-Type:  multipart/alternative; boundary=""",004acd60
+004ad410,32,string,Content-Transfer-Encoding: 7bit,004acd60
+004ad438,45,string,"Content-Type: text/plain; charset=""us-ascii""",004acd60
+004ad470,44,string,Content-Transfer-Encoding: quoted-printable,004acd60
+004ad4a4,47,string,"Content-Type: text/plain; charset=""iso-8859-1""",004acd60
+004ad4dc,9,string,"; name=""",004acd60
+004ad4f0,28,string,Content-Transfer-Encoding: ,004acd60
+004ad514,44,string,"Content-Disposition: attachment; filename=""",004acd60
+004ad684,45,string,"Content-Type: text/plain; charset=""us-ascii""",004ad540
+004ad6bc,44,string,Content-Transfer-Encoding: quoted-printable,004ad540
+004ad6f0,32,string,Content-Transfer-Encoding: 7bit,004ad540
+004ad718,47,string,"Content-Type: text/plain; charset=""iso-8859-1""",004ad540
+004ad909,15,string,Content-Type: ,
+004ad919,11,string,"; name=""",
+004ad938,28,string,Content-Transfer-Encoding: ,004ad748
+004ad95c,44,string,"Content-Disposition: attachment; filename=""",004ad748
+004adbdc,11,string,begin 600 ,004ad988
+004ae038,11,string,          ,004adbfc
+004ae22d,27,string,"multipart/mixed
+text/plain",
+004ae249,23,string,multipart/alternative,
+004ae494,12,string,"
+From:     ",004ae260
+004ae4c1,23,string,Return-Receipt-To: <,
+004ae4e0,14,string,X-Priority: 1,004ae260
+004ae4f8,14,string,X-Priority: 5,004ae260
+004ae508,12,string,"
+Subject:  ",004ae260
+004ae51c,18,string,Mime-Version: 1.0,004ae260
+004ae878,12,string,"
+Recipients",
+004ae89d,18,string,"ReturnReceipt oJ",
+004ae9e4,12,string,"
+text/plain",004ae90c
+004aedbd,27,string,"multipart/mixed
+text/plain",
+004aeff8,6,string,_alt.,004aedd8
+004af001,23,string,multipart/alternative,
+004af019,27,string,"multipart/mixed
+text/plain",
+004af6f1,15,string,"TmsErrorEvent",
+004af726,17,string,TmsProgressEvent,
+004af741,8,string,TObject,
+004af9d2,16,string,TRASNotifyEvent,
+004af9ec,8,string,TObject,
+004afae4,8,string,Service,
+004afb06,13,string,ForceService,
+004afb59,9,string,Password,
+004afd6c,13,string,rasapi32.dll,004afc00
+004afd7c,19,string,RasGetErrorStringA,004afc00
+004afd98,14,string,RAS error no ,004afc00
+004afebc,13,string,RASDIALEVENT,004afda8
+004afecc,13,string,rasapi32.dll,004afda8
+004b0100,16,string,RasEnumEntriesA,004affd8
+004b0388,7,string,#32770,004b0344
+004b0498,60,string,"TagRas component was unable to detectRAS on your system.",
+004b04dc,68,string,"This property can be set only beforeestablishing the connection",
+004b0528,24,string,Invalid service name,
+004b081c,20,string,RasEnumConnectionsA,004b0540
+004b0830,22,string,RasGetProjectionInfoA,004b0540
+004b0ac4,23,string,RasGetEntryDialParamsA,004b0848
+004b0adc,23,string,RasSetEntryDialParamsA,004b0848
+004b0af4,9,string,RasDialA,004b0848
+004b0b64,11,string,RasHangUpA,004b0b00
+004b0d28,12,string,wsock32.dll,004b0cb8
+004b0e40,12,string,closesocket,004b0e14
+004b0e80,8,string,connect,004b0e4c
+004b0eb4,6,string,htons,004b0e88
+004b0f18,10,string,inet_addr,004b0ebc
+004b0f2c,10,string,inet_addr,004b0ebc
+004b0fec,7,string,socket,004b0fb8
+004b1024,12,string,gethostname,004b0ff4
+004b1060,11,string,WSAStartup,004b1030
+004b1094,11,string,WSACleanup,004b106c
+004b10c8,16,string,WSAGetLastError,004b10a0
+004b1100,14,string,WSAIsBlocking,004b10d8
+004b1138,22,string,WSACancelBlockingCall,004b1110
+004b1190,22,string,WSAAsyncGetServByName,004b1150
+004b11f0,22,string,WSAAsyncGetHostByName,004b11a8
+004b1234,22,string,WSACancelAsyncRequest,004b1208
+004b1284,15,string,WSAAsyncSelect,004b124c
+004b1af8,8,string,Error #,004b1a44
+004b254c,29,string,Suppressing the message body,004b2318
+004b2f35,15,string,TmsMailBaseD/K,
+004b36e8,6,string,HELO ,004b35c8
+004b3a90,11,string,	RCPT TO:<,004b378c
+004b4468,25,string,\VarFileInfo\Translation,004b3ea8
+004b448c,9,string,040904E4,004b3ea8
+004b44a0,19,string,\\StringFileInfo\\,004b3ea8
+004b44bc,14,string,\\CompanyName,004b3ea8
+004b44d4,18,string,\\FileDescription,004b3ea8
+004b44f0,14,string,\\FileVersion,004b3ea8
+004b4508,15,string,\\InternalName,004b3ea8
+004b4520,17,string,\\LegalCopyright,004b3ea8
+004b453c,19,string,\\OriginalFilename,004b3ea8
+004b4558,17,string,\\ProductVersion,004b3ea8
+004b4574,14,string,\\ProductName,004b3ea8
+004b47d8,49,string,D:\IAProjects\Service\Source\Common\techinfo.pas,004b46b8
+004b4814,27,string,[aModems] is not assigned.,004b46b8
+004b4a14,49,string,D:\IAProjects\Service\Source\Common\techinfo.pas,004b484c
+004b4a50,27,string,[aModems] is not assigned.,004b484c
+004b4bc0,12,string,%d.%s.%d %s,004b4a84
+004b4c7c,42,string,Software\Microsoft\Windows\CurrentVersion,004b4bd4
+004b4cb0,12,string,productname,004b4bd4
+004b4cc4,6,string,Error,004b4bd4
+004b4d54,6,string,%s %s,004b4ccc
+004b4e7c,49,string,D:\IAProjects\Service\Source\Common\techinfo.pas,004b4da8
+004b4eb8,34,string,GetSpaceUnitString:Unhandled case,004b4da8
+004b50c8,49,string,D:\IAProjects\Service\Source\Common\techinfo.pas,004b4ee4
+004b5104,18,string,Assertion failure,004b4ee4
+004b53c5,15,string,.GetInfoText: ,
+004b53dc,49,string,D:\IAProjects\Service\Source\Common\techinfo.pas,004b52fc
+004b5650,9,string,user.exe,004b54fc
+004b5664,9,string,user.exe,004b54fc
+004b5670,23,string,GetFreeSystemResources,004b54fc
+004b5690,23,string,GetFreeSystemResources,004b54fc
+004b56a8,13,string,KERNEL32.DLL,004b54fc
+004b56b8,9,string,QT_Thunk,004b54fc
+004b5748,14,string,WindowsMemory,004b56cc
+004b5828,6,string,%d %%,004b57b8
+004b63e0,9,string,Joystick,004b6358
+004b6e34,10,string,Soundcard,004b6d48
+004b9354,48,string,D:\IAProjects\Service\Source\Common\Country.pas,004b8d08
+004b938c,15,string,Unhandled else,004b8d08
+004b9a30,48,string,D:\IAProjects\Service\Source\Common\Country.pas,004b939c
+004b9a68,15,string,Unhandled else,004b939c
+004b9e20,65,string,Software\Microsoft\Windows\CurrentVersion\Explorer\Shell Folders,004b9ce4
+004b9e6c,8,string,StartUp,004b9ce4
+004b9f24,8,string,Windows,004b9e7c
+004ba1a4,48,string,Software\Microsoft\Windows\CurrentVersion\Run,
+004ba3b8,16,string,scandisk.log,
+004bac14,22,string,\par \plain\f3\fs16\b,004ba450
+004bac34,6,string,\par ,004ba450
+004bac44,20,string,\par \plain\f3\fs16,004ba450
+004bacd4,17,string,RegionalSettings,004bac60
+004bc534,11,string,\Enum\SCSI,004bc2b0
+004bc548,12,string,\Enum\SCSI\,004bc2b0
+004bc568,6,string,Class,004bc2b0
+004bc578,29,string,CurrentDriveLetterAssignment,004bc2b0
+004bc5a0,6,string,CDROM,004bc2b0
+004bc5d4,13,string,Manufacturer,004bc2b0
+004bc8c4,7,string,Drives,004bc83c
+004bdd68,28,string,"Letter, 8 1/2- by 11-inches",004bd908
+004bdd8c,27,string,"Legal, 8 1/2- by 14-inches",004bd908
+004bddb0,34,string,"A4 Sheet, 210- by 297-millimeters",004bd908
+004bdddc,26,string,"C Sheet, 17- by 22-inches",004bd908
+004bde00,26,string,"D Sheet, 22- by 34-inches",004bd908
+004bde24,26,string,"E Sheet, 34- by 44-inches",004bd908
+004bde48,34,string,"Letter Small, 8 1/2- by 11-inches",004bd908
+004bde74,26,string,"Tabloid, 11- by 17-inches",004bd908
+004bde98,25,string,"Ledger, 17- by 11-inches",004bd908
+004bdebc,34,string,"Statement, 5 1/2- by 8 1/2-inches",004bd908
+004bdee8,35,string,"Executive, 7 1/4- by 10 1/2-inches",004bd908
+004bdf14,34,string,"A3 sheet, 297- by 420-millimeters",004bd908
+004bdf40,40,string,"A4 small sheet, 210- by 297-millimeters",004bd908
+004bdf70,34,string,"A5 sheet, 148- by 210-millimeters",004bd908
+004bdf9c,34,string,"B4 sheet, 250- by 354-millimeters",004bd908
+004bdfc8,39,string,"B5 sheet, 182- by 257-millimeter paper",004bd908
+004bdff8,31,string,"Folio, 8 1/2- by 13-inch paper",004bd908
+004be020,37,string,"Quarto, 215- by 275-millimeter paper",004bd908
+004be050,21,string,10- by 14-inch sheet,004bd908
+004be070,21,string,11- by 17-inch sheet,004bd908
+004be090,26,string,"Note, 8 1/2- by 11-inches",004bd908
+004be0b4,36,string,"#9 Envelope, 3 7/8- by 8 7/8-inches",004bd908
+004be0e0,37,string,"#10 Envelope, 4 1/8- by 9 1/2-inches",004bd908
+004be110,38,string,"#11 Envelope, 4 1/2- by 10 3/8-inches",004bd908
+004be140,34,string,"#12 Envelope, 4 3/4- by 11-inches",004bd908
+004be16c,34,string,"#14 Envelope, 5- by 11 1/2-inches",004bd908
+004be198,37,string,"DL Envelope, 110- by 220-millimeters",004bd908
+004be1c8,37,string,"C5 Envelope, 162- by 229-millimeters",004bd908
+004be1f8,38,string,"C3 Envelope,  324- by 458-millimeters",004bd908
+004be228,38,string,"C4 Envelope,  229- by 324-millimeters",004bd908
+004be258,38,string,"C6 Envelope,  114- by 162-millimeters",004bd908
+004be288,38,string,"C65 Envelope, 114- by 229-millimeters",004bd908
+004be2b8,38,string,"B4 Envelope,  250- by 353-millimeters",004bd908
+004be2e8,38,string,"B5 Envelope,  176- by 250-millimeters",004bd908
+004be318,38,string,"B6 Envelope,  176- by 125-millimeters",004bd908
+004be348,40,string,"Italy Envelope, 110- by 230-millimeters",004bd908
+004be378,41,string,"Monarch Envelope, 3 7/8- by 7 1/2-inches",004bd908
+004be3ac,39,string,"6 3/4 Envelope, 3 5/8- by 6 1/2-inches",004bd908
+004be3dc,37,string,"US Std Fanfold, 14 7/8- by 11-inches",004bd908
+004be40c,40,string,"German Std Fanfold, 8 1/2- by 12-inches",004bd908
+004be43c,42,string,"German Legal Fanfold, 8 1/2- by 13-inches",004bd908
+004be5f8,7,string,%d DPI,004be4e8
+004bea74,8,string,Printer,004be9ec
+004bf60c,8,string,DirectX,004bf574
+004bf6a4,10,string,DDRAW.DLL,005096a0
+004bf6b8,12,string,DDRAW16.DLL,005096a4
+004bf6cc,11,string,DDHELP.EXE,005096a8
+004bf6e0,11,string,DSOUND.DLL,005096ac
+004bf6f4,11,string,DSOUND.VXD,005096b0
+004bf708,10,string,VMCPD.X86,005096b4
+004bf71c,10,string,VMCPD.NEC,005096b8
+004bf730,11,string,DINPUT.DLL,005096bc
+004bf744,11,string,DINPUT.VXD,005096c0
+004bf758,10,string,VJOYD.VXD,005096c4
+004bf76c,13,string,MSANALOG.VXD,005096c8
+004bf784,8,string,JOY.CPL,005096cc
+004bf794,11,string,DPLAYX.DLL,005096d0
+004bf7a8,13,string,DPMODEMX.DLL,005096d4
+004bf7c0,13,string,DPWSOCKX.DLL,005096d8
+004bf7d8,13,string,DPLAYSVR.EXE,005096dc
+004bf7f0,10,string,D3DRM.DLL,005096e0
+004bf804,11,string,D3DXOF.DLL,005096e4
+004bf818,13,string,D3DPMESH.DLL,005096e8
+004bf830,10,string,D3DIM.DLL,005096ec
+004bf844,12,string,D3DHALF.DLL,005096f0
+004bf858,13,string,D3DRAMPF.DLL,005096f4
+004bf870,12,string,D3DRGBF.DLL,005096f8
+004bf884,12,string,D3DRG8F.DLL,005096fc
+004bf898,13,string,D3DRG16F.DLL,00509700
+004bf8b0,13,string,D3DRG24F.DLL,00509704
+004bf8c8,13,string,D3DRG32F.DLL,00509708
+004bf8e0,12,string,D3DRM8F.DLL,0050970c
+004bf8f4,13,string,D3DRM16F.DLL,00509710
+004bf90c,13,string,D3DRM24F.DLL,00509714
+004bf924,13,string,D3DRM32F.DLL,00509718
+004bf93c,13,string,D3DRGBXF.DLL,0050971c
+004bf954,12,string,D3DRG8X.DLL,00509720
+004bf968,13,string,D3DRG55X.DLL,00509724
+004bf980,13,string,D3DRG56X.DLL,00509728
+004bf998,13,string,D3DRG24X.DLL,0050972c
+004bf9b0,13,string,D3DRG32X.DLL,00509730
+004bf9c8,8,string,ATI.VXD,00509734
+004bf9d8,12,string,ATI_D3D.DLL,00509738
+004bf9ec,13,string,ATI_DD16.DLL,0050973c
+004bfa04,13,string,ATI_DD32.DLL,00509740
+004bfa1c,12,string,ATI_HAL.DLL,00509744
+004bfa30,12,string,ATI_M64.DRV,00509748
+004bfa44,12,string,ATI_M64.VXD,0050974c
+004bfa58,12,string,ATI_VPE.DLL,00509750
+004bfa6c,11,string,ATIM32.DLL,00509754
+004bfa80,11,string,ATIM32.DRV,00509758
+004bfa94,11,string,ATIM64.DLL,0050975c
+004bfaa8,11,string,ATIM64.DRV,00509760
+004bfabc,10,string,ATIM8.DRV,00509764
+004bfad0,10,string,AZT16.VXD,00509768
+004bfae4,11,string,AZT16C.DRV,0050976c
+004bfaf8,11,string,AZT16W.DRV,00509770
+004bfb0c,11,string,CHIPMM.DRV,00509774
+004bfb20,11,string,CHIPMM.DLL,00509778
+004bfb34,11,string,CHIPMM.VXD,0050977c
+004bfb48,10,string,CHIPS.DLL,00509780
+004bfb5c,10,string,CHIPS.DRV,00509784
+004bfb70,10,string,CHIPS.VXD,00509788
+004bfb84,11,string,CIRRUS.DLL,0050978c
+004bfb98,11,string,CIRRUS.DRV,00509790
+004bfbac,11,string,CIRRUS.VXD,00509794
+004bfbc0,13,string,CIRRUSLG.DLL,00509798
+004bfbd8,13,string,CIRRUSLG.DRV,0050979c
+004bfbf0,13,string,CIRRUSLG.VXD,005097a0
+004bfc08,13,string,CIRRUSMM.DLL,005097a4
+004bfc20,13,string,CIRRUSMM.DRV,005097a8
+004bfc38,10,string,CLD3D.DLL,005097ac
+004bfc4c,11,string,CPQ_BB.DLL,005097b0
+004bfc60,11,string,CSPMAN.DLL,005097b4
+004bfc74,13,string,CT_65550.DLL,005097b8
+004bfc8c,13,string,CWBAUDIO.BIN,005097bc
+004bfca4,13,string,CWBAUDIO.DRV,005097c0
+004bfcbc,13,string,CWBAUDIX.VXD,005097c4
+004bfcd4,10,string,CWBFM.DRV,005097c8
+004bfce8,11,string,CWBJOY.VXD,005097cc
+004bfcfc,12,string,CWBMIDI.DRV,005097d0
+004bfd10,12,string,CWBMIDI.VXD,005097d4
+004bfd24,13,string,CWBPCPLE.DLL,005097d8
+004bfd3c,11,string,DX_VER.DLL,005097dc
+004bfd50,11,string,ES1488.DRV,005097e0
+004bfd64,11,string,ES1488.VXD,005097e4
+004bfd78,11,string,ES1688.DRV,005097e8
+004bfd8c,11,string,ES1688.VXD,005097ec
+004bfda0,11,string,ES1788.DRV,005097f0
+004bfdb4,11,string,ES1788.VXD,005097f4
+004bfdc8,10,string,ES488.DRV,005097f8
+004bfddc,10,string,ES488.VXD,005097fc
+004bfdf0,10,string,ES688.DRV,00509800
+004bfe04,10,string,ES688.VXD,00509804
+004bfe18,9,string,ESFM.DRV,00509808
+004bfe2c,10,string,ESSFM.DRV,0050980c
+004bfe40,13,string,ESSMPORT.DRV,00509810
+004bfe58,11,string,ESSMPU.DRV,00509814
+004bfe6c,11,string,ET6000.DLL,00509818
+004bfe80,11,string,ET6000.DRV,0050981c
+004bfe94,11,string,ET6000.VXD,00509820
+004bfea8,13,string,F3DRIVER.VXD,00509824
+004bfec0,13,string,F3DSOUND.VXD,00509828
+004bfed8,11,string,F3MIDI.DRV,0050982c
+004bfeec,12,string,F3VRTSB.VXD,00509830
+004bff00,13,string,F3WAVMIX.DRV,00509834
+004bff18,12,string,FINDMVI.DLL,00509838
+004bff2c,13,string,FRAMEBUF.DLL,0050983c
+004bff44,13,string,FRAMEBUF.DRV,00509840
+004bff5c,9,string,I128.DLL,00509844
+004bff70,9,string,I128.DRV,00509848
+004bff84,9,string,I128.VXD,0050984c
+004bff98,9,string,ISNA.DLL,00509850
+004bffac,13,string,ISS3_765.DLL,00509854
+004bffc4,11,string,MGAMIL.DLL,00509858
+004bffd8,11,string,MGAMIL.DRV,0050985c
+004bffec,11,string,MGAMIL.VXD,00509860
+004c0000,11,string,MM3DFX.DRV,00509864
+004c0014,13,string,MM3DFX16.DLL,00509868
+004c002c,13,string,MM3DFX32.DLL,0050986c
+004c0044,11,string,MM3DFX.VXD,00509870
+004c0058,12,string,MMMIXER.DLL,00509874
+004c006c,13,string,MSJSTICK.DRV,00509878
+004c0084,13,string,MSMPU401.DRV,0050987c
+004c009c,10,string,MSOP1.DRV,00509880
+004c00b0,12,string,MSSBLST.DRV,00509884
+004c00c4,12,string,MSSBLST.VXD,00509888
+004c00d8,13,string,MSSNDSYS.DRV,0050988c
+004c00f0,13,string,MSSNDSYS.VXD,00509890
+004c0108,13,string,MVI514MX.DRV,00509894
+004c0120,12,string,MVIWAVE.DRV,00509898
+004c0134,12,string,MVMIXER.DRV,0050989c
+004c0148,10,string,MVPAS.VXD,005098a0
+004c015c,13,string,MVPROAUD.DRV,005098a4
+004c0174,9,string,NEOM.DLL,005098a8
+004c0188,9,string,NEOM.DRV,005098ac
+004c019c,9,string,NEOM.VXD,005098b0
+004c01b0,8,string,OAK.VXD,005098b4
+004c01c0,12,string,PA3DMXD.DRV,005098b8
+004c01d4,11,string,PMEDIA.DRV,005098bc
+004c01e8,11,string,PMEDIA.VXD,005098c0
+004c01fc,13,string,PMEDIA32.DLL,005098c4
+004c0214,9,string,REND.DRV,005098c8
+004c0228,9,string,REND.VXD,005098cc
+004c023c,11,string,REND32.DLL,005098d0
+004c0250,11,string,RENDUC.DLL,005098d4
+004c0264,7,string,S3.DLL,005098d8
+004c0274,7,string,S3.DRV,005098dc
+004c0284,7,string,S3.VXD,005098e0
+004c0294,13,string,S3_CP3CQ.DLL,005098e4
+004c02ac,10,string,S3M65.DLL,005098e8
+004c02c0,10,string,S3M65.DRV,005098ec
+004c02d4,10,string,S3M65.VXD,005098f0
+004c02e8,9,string,S3MM.DLL,005098f4
+004c02fc,9,string,S3MM.DRV,005098f8
+004c0310,8,string,S3V.DLL,005098fc
+004c0320,8,string,S3V.DRV,00509900
+004c0330,9,string,SB16.VXD,00509904
+004c0344,12,string,SB16SND.DRV,00509908
+004c0358,10,string,SBAWE.VXD,0050990c
+004c036c,12,string,SBAWE32.DRV,00509910
+004c0380,9,string,SBFM.DRV,00509914
+004c0394,13,string,SUPERVGA.DRV,00509918
+004c03ac,13,string,TRID_PCI.DLL,0050991c
+004c03c4,13,string,TRID_BIO.DLL,00509920
+004c03dc,13,string,TRID_PCI.DRV,00509924
+004c03f4,13,string,TRID_PCI.VXD,00509928
+004c040c,10,string,TSD32.DLL,0050992c
+004c0420,10,string,TSENG.DLL,00509930
+004c0434,10,string,TSENG.DRV,00509934
+004c0448,10,string,TSENG.VXD,00509938
+004c045c,11,string,VIDEO7.VXD,0050993c
+004c0470,8,string,VGA.DRV,00509940
+004c0480,10,string,VMVID.VXD,00509944
+004c0494,10,string,VPASD.VXD,00509948
+004c04a8,13,string,VWSTREAM.VXD,0050994c
+004c04c0,7,string,WD.DLL,00509950
+004c04d0,7,string,WD.DRV,00509954
+004c04e0,7,string,WD.VXD,00509958
+004c04f0,12,string,WSTREAM.DLL,0050995c
+004c07f0,27,string,SOFTWARE\MICROSOFT\DirectX,004c04fc
+004c0814,8,string,Version,004c04fc
+004c1248,53,string,System\CurrentControlSet\Control\MediaResources\mci\,004c1168
+004c1288,12,string,Description,004c1168
+004c13dc,11,string,MCIdevices,004c1354
+004c1d5c,12,string,VideoSystem,004c1cd8
+004c2190,20,string,Config Manager\Enum,004c1edc
+004c21ac,21,string,Config Manager\Enum\,004c1edc
+004c21cc,12,string,HardWareKey,004c1edc
+004c21e0,6,string,Enum\,004c1edc
+004c21f0,6,string,Class,004c1edc
+004c2200,7,string,Driver,004c1edc
+004c2210,42,string,\System\CurrentControlSet\services\class\,004c1edc
+004c234c,31,string,.Default\Control Panel\Desktop,004c2248
+004c2374,18,string,ScreenSaveTimeOut,004c2248
+004c2390,17,string,ScreenSaveActive,004c2248
+004c290c,8,string,Monitor,004c27b4
+004c291c,11,string,DriverDesc,004c27b4
+004c2930,42,string,\System\CurrentControlSet\services\class\,004c27b4
+004c2964,14,string,MaxResolution,004c27b4
+004c297c,8,string,Display,004c27b4
+004c298c,8,string,DEFAULT,004c27b4
+004c299c,12,string,RefreshRate,004c27b4
+004c3078,14,string,SystemSummary,004c2fe0
+004c3264,6,string,%d Mb,004c31e8
+004c342c,20,string,\Enum\Root\*PNP0C01,004c326c
+004c3454,9,string,BIOSName,004c326c
+004c3468,12,string,BIOSVersion,004c326c
+004c347c,9,string,BIOSDate,004c326c
+004c3490,10,string,%s %s  %s,004c326c
+004c3604,20,string,\Enum\Root\*PNP0C01,004c349c
+004c362c,17,string,SetupMachineType,004c349c
+004c3648,12,string,MachineType,004c349c
+004c37b8,42,string,\System\CurrentControlSet\services\class\,004c3654
+004c37f8,11,string,driverdesc,004c3654
+004c39e4,47,string,\System\CurrentControlSet\services\class\ports,004c3804
+004c3a28,13,string,PortSubClass,004c3804
+004c3a40,16,string,%d COM / %d LPT,004c3804
+004c3ae4,41,string,\htmlfile\shell\open\ddeexec\Application,004c3a58
+004c3d04,9,string,Keyboard,004c3b10
+004c3d18,6,string,Mouse,004c3b10
+004c475c,9,string,LogFiles,004c46d8
+004c48d8,6,string,\par ,004c47e8
+004c4b5c,6,string,*.log,004c48f8
+004c4c38,12,string,SystemFiles,004c4b6c
+004c4e18,13,string,autoexec.bat,004c4cdc
+004c4e30,11,string,config.sys,004c4cdc
+004c4e50,12,string,davilex.ini,004c4cdc
+004c4e64,11,string,system.ini,004c4cdc
+004c4e78,8,string,win.ini,004c4cdc
+004c5288,22,string,\par \plain\f3\fs16\b,004c4e80
+004c52a8,17,string,\par davilex.ini,004c4e80
+004c52c4,20,string,\par \plain\f3\fs16,004c4e80
+004c52e0,6,string,\par ,004c4e80
+004c5300,18,string,\par autoexec.bat,004c4e80
+004c531c,16,string,\par config.sys,004c4e80
+004c5334,16,string,\par system.ini,004c4e80
+004c534c,13,string,\par win.ini,004c4e80
+004c5f00,12,string,ServiceItem,004c5958
+004c5f2c,9,string,HelpFile,004c5958
+004c5f44,11,string,ReadmeFile,004c5958
+004c5f58,6,string,Build,004c5958
+004c5f68,10,string,Uninstall,004c5958
+004c5f7c,12,string,HelpdeskURL,004c5958
+004c5f90,8,string,ShopURL,004c5958
+004c5fa0,12,string,ReleaseDate,004c5958
+004c5fb4,9,string,yyyymmdd,004c5958
+004c5fc8,11,string,InstallLog,004c5958
+004c5fdc,11,string,ProgramLog,004c5958
+004c5ff0,21,string,HelpDeskEmailAddress,004c5958
+004c6010,20,string,HelpDeskPostAddress,004c5958
+004c602c,18,string,HelpDeskFaxNumber,004c5958
+004c6048,16,string,HelpDeskZipcode,004c5958
+004c6060,20,string,HelpDeskDescription,004c5958
+004c6304,8,string,%s (%s),004c626c
+004c6700,15,string,HelpdeskReport,004c6590
+004c6730,11,string,ReportText,004c6590
+004c69e0,9,string,CASE.RTF,004c6858
+004c723c,9,string,CASE.INI,004c7140
+004c798c,9,string,CASE.INI,004c7650
+004c7b00,9,string,CASE.RTF,004c7998
+004c7b14,9,string,CASE.INI,004c7998
+004c8658,234,string,{\rtf1\ansi\deff0\deftab720{\fonttbl{\f0\fswiss MS Sans Serif;}{\f1\froman\fcharset2{\*\fname Symbol;}MT Symbol;}{\f2\fswiss\fcharset1 MS Sans Serif;}{\f3\fswiss\fprq2 Arial;}{\f4\fnil\fprq2\fcharset2 Wingdings;}{\f5\fswiss Tahoma;}},004c7dbc
+004c874c,31,string,{\colortbl\red0\green0\blue0;},004c7dbc
+004c8774,60,string,\deflang1033\pard\plain\f3\fs32\cf0\b %s\plain\f3\fs20\cf0 ,004c7dbc
+004c87c8,74,string,\par \pard\tx4828\tx6816\plain\f3\fs24\cf0 %s\tab \plain\f3\fs24\cf0\i %s,004c7dbc
+004c881c,14,string,\par \tab %s ,004c7dbc
+004c8834,30,string,\par \plain\f3\fs24\cf0\b %s ,004c7dbc
+004c885c,147,string,\par \pard\tx4828\tx6816\tx6930\plain\lang1043\f3\fs24\cf0\b %s\plain\f3\fs24\cf0\b \tab \plain\f3\fs24\cf0 %s\tab :\plain\lang1043\f3\fs24\cf0\b ,004c7dbc
+004c88f8,9,string,\par %s ,004c7dbc
+004c890c,109,string,\par \tab \plain\lang1033\f3\fs24\cf0 %s\tab :\tab \plain\lang1033\f4\fs24\cf0 o\plain\lang1033\f3\fs24\cf0 ,004c7dbc
+004c8984,130,string,\par \plain\f3\fs24\cf0\b \tab \plain\lang1033\f3\fs24\cf0 %s\tab :\tab \plain\lang1033\f4\fs24\cf0 o\plain\lang1033\f3\fs24\cf0 ,004c7dbc
+004c8a10,132,string,\par \plain\f3\fs24\cf0\b %s\plain\lang1033\f3\fs24\cf0 \tab %s\tab :\tab \plain\lang1033\f4\fs24\cf0 o\plain\lang1033\f3\fs24\cf0 ,004c7dbc
+004c8a9c,74,string,\par \tab %s\tab :\tab \plain\lang1033\f4\fs24\cf0 o\plain\f3\fs24\cf0\b ,004c7dbc
+004c8af0,38,string,\par \plain\f3\fs24\cf0 \tab %s\tab :,004c7dbc
+004c8b20,19,string,\par \tab %s\tab :,004c7dbc
+004c8b3c,84,string,\par \tab %s\tab :\tab \plain\lang1033\f4\fs24\cf0 o\plain\lang1033\f3\fs24\cf0  %s,004c7dbc
+004c8b98,81,string,\par \tab \tab \tab \plain\lang1033\f4\fs24\cf0 o\plain\lang1033\f3\fs24\cf0  %s,004c7dbc
+004c8bf4,43,string,\par \tab \plain\f3\fs24\cf0 %s\tab :\tab ,004c7dbc
+004c8c28,90,string,\plain\lang1033\f4\fs24\cf0 o\plain\lang1033\f3\fs24\cf0  \plain\lang1033\f3\fs20\cf0 NL ,004c7dbc
+004c8c8c,90,string,\plain\lang1033\f4\fs24\cf0 o\plain\lang1033\f3\fs24\cf0  \plain\lang1033\f3\fs20\cf0 EN ,004c7dbc
+004c8cf0,89,string,\plain\lang1033\f4\fs24\cf0 o\plain\lang1033\f3\fs24\cf0  \plain\lang1033\f3\fs20\cf0 DU,004c7dbc
+004c8d54,107,string,\par \pard\li6958\fi-2130\tx4828\tx6816\tx6930\plain\f3\fs24 %s\tab :\tab\b %s\plain\lang1033\f3\fs24\cf0 ,004c7dbc
+004c8dc8,86,string,\par \pard\tx4828\tx6816\tx6930\plain\lang1033\f3\fs24\cf0 %s: %d\tab %s\tab :\tab %s,004c7dbc
+004c8e28,162,string,\par \pard\tx2556\plain\lang1033\f3\fs24\cf0 --------------------------------------------------------------------------------------------------------------------,004c7dbc
+004c9148,60,string,\par \pard\tx1846\plain\f3\fs24\cf0\b %s\plain\f3\fs24\cf0 ,
+004c918c,36,string,\par \pard\plain\lang1043\f3\fs24 ,
+004c91fc,8,string,\par %s,
+004c920c,32,string,\par \plain\lang1043\f3\fs24 ,
+004c9234,60,string,\par \plain\lang1043\f3\fs24\b %s\plain\lang1043\f3\fs24 ,
+004c9278,32,string,\par %s\plain\lang1043\f5\fs24 ,
+004c92a0,40,string,\par \pard\tx1846\plain\f3\fs24\cf0 ,
+004c92d0,32,string,\par \pard\plain\f3\fs20\cf0 ,
+004c92f8,20,string,\par \pard\tx2560,
+004c9314,12,string,\par \page,
+004c9474,24,string,\par \plain\f3\fs16\b,
+004c9494,20,string,\par \plain\f3\fs16,
+004c95a4,188,string,{\rtf1\ansi\deff0\deftab720{\fonttbl{\f0\fswiss MS Sans Serif;}{\f1\froman\fcharset2{\*\fname Symbol;}MT Symbol;}{\f2\fswiss\fcharset1 MS Sans Serif;}{\f3\fswiss\fprq2 MS Sans Serif;}},
+004c9668,32,string,{\colortbl\red0\green0\blue0;},
+004c9690,44,string,\deflang1033\pard\tx2880\plain\f3\fs16\b,
+004c98d0,9,string,CASE.RTF,004c9840
+004ca074,9,string,LastName,004c9a50
+004ca08c,9,string,Initials,004c9a50
+004ca0a4,7,string,Prefix,004c9a50
+004ca0b4,13,string,Organization,004c9a50
+004ca0cc,7,string,Street,004c9a50
+004ca0dc,12,string,HouseNumber,004c9a50
+004ca0f0,8,string,ZipCode,004c9a50
+004ca110,8,string,Country,004c9a50
+004ca120,7,string,E-mail,004c9a50
+004ca13c,14,string,ReachableFrom,004c9a50
+004ca154,6,string,08:00,004c9a50
+004ca164,15,string,ReachableUntil,004c9a50
+004ca17c,6,string,17:00,004c9a50
+004ca198,14,string,CallBeforeFax,004c9a50
+004ca1c0,6,string,False,004c9a50
+004ca1d0,9,string,Internet,004c9a50
+004ca1e4,11,string,Mailserver,004c9a50
+004ca1f8,22,string,EXCHANGE19.DAVILEX.NL,004c9a50
+004ca2a8,11,string,Achternaam,004ca210
+004ca47c,37,string,Software\Davilex\Shared\Registration,004ca2b4
+004ca5fc,40,string,Software\Davilex\Shared\Registration,
+004ca8e8,6,string,%d.%s,004ca854
+004cabfc,10,string,PRINT.RTF,004caa8c
+004cb7d8,22,string,EXCHANGE19.DAVILEX.NL,004cb4a8
+004cb7f8,7,string,WXS.NL,004cb4a8
+004cb808,12,string,mail.wxs.nl,004cb4a8
+004cb81c,10,string,HETNET.NL,004cb4a8
+004cb830,19,string,mailhost.hetnet.nl,004cb4a8
+004cb84c,17,string,CAPITOLONLINE.NL,004cb4a8
+004cb868,22,string,mail.capitolonline.nl,004cb4a8
+004cb888,11,string,CISTRON.NL,004cb4a8
+004cb89c,16,string,smtp.cistron.nl,004cb4a8
+004cbb5c,32,string,Software\Davilex\Shared\Service,004cbad8
+004cbb84,15,string,CurrentVersion,004cbad8
+004cbc68,33,string,Software\Davilex\Shared\Service\,004cbb94
+004cbc94,16,string,CurrentLanguage,004cbb94
+004cc34c,68,string,\par \pard\tx2272\plain\f3\fs32\cf0\b %s:\tab %s\plain\f3\fs32\cf0 ,
+004cc3bc,48,string,\par \plain\f3\fs24\cf0\b %s\plain\f3\fs24\cf0 ,
+004cc3f4,20,string,\par   %s:\tab %s,
+004cc420,20,string,\par   %s\tab %s %s,
+004cc43c,24,string,\par   %s\tab %s  %s,
+004cc45c,20,string,\par   %s\tab %s,
+004cc478,24,string,\par   %s\tab %s\tab ,
+004cc498,24,string,\par   %s\tab %s\tab %s,
+004cc4b8,156,string,\par \pard\tx2556\plain\f3\fs24\cf0 --------------------------------------------------------------------------------------------------------------------,
+004ccaa8,36,string,""".Create: aControl must be assigned",004cc998
+004ccad4,28,string,C:\DelphiLib\DaviColors.pas,004cc998
+004ccdd5,31,string,.Assign: aSource not assigned.,
+004ccdfc,28,string,C:\DelphiLib\DaviColors.pas,004ccc50
+004cd3c4,32,string,C:\DelphiLib\DaviWin32Utils.pas,004cd1a4
+004cd3ec,58,string,CreateDisabledMask: The source bitmap must be transparent,004cd1a4
+004cd6cc,32,string,C:\DelphiLib\DaviWin32Utils.pas,004cd428
+004cd6f4,36,string,DaviDrawGlyph: aGlyph not assigned.,004cd428
+004cd720,43,string,DaviDrawGlyph: aGlyph must be transparent.,004cd428
+004cd754,52,string,DaviDrawGlyph: aGlyph does not have a correct size.,004cd428
+004ce14e,6,string,Align,
+004ce192,12,string,"
+GroupIndex",
+004ce1d8,12,string,"
+DaviColors",
+004ce1fe,8,string,Default,
+004ce23f,8,string,Caption,
+004ce261,8,string,Enabled,
+004ce341,11,string,	NumGlyphs,
+004ce365,12,string,"
+ParentFont",
+004ce38b,15,string,ParentShowHint,
+004ce3d7,8,string,Spacing,
+004ce3f9,20,string,TransparentWhenFlat,
+004ce67c,6,string,Align,
+004ce6bd,8,string,Caption,
+004ce6df,8,string,Default,
+004ce7c9,11,string,	NumGlyphs,
+004ce7ee,15,string,ParentShowHint,
+004ce87c,9,string,TabOrder,
+004ce89f,8,string,TabStop,
+004ce90c,6,string,DB_OK,0050999c
+004ce914,13,string,DB_ANNULEREN,005099a0
+004ce924,8,string,DB_HELP,005099a4
+004ce92c,17,string,DB_ALLESMARKEREN,005099a8
+004ce940,17,string,DB_NIETSMARKEREN,005099ac
+004ce954,15,string,DB_LIJSTACTIES,005099b0
+004ce964,22,string,DB_LIJSTEIGENSCHAPPEN,005099b4
+004ce97c,16,string,DB_LIJSTSLUITEN,005099b8
+004ce98c,13,string,DB_LIJSTHELP,005099bc
+004ce99c,18,string,DB_LIJSTTOEVOEGEN,005099c0
+004ce9b0,17,string,DB_LIJSTWIJZIGEN,005099c4
+004ce9c4,20,string,DB_LIJSTVERWIJDEREN,005099c8
+004ce9d8,9,string,DB_LINKS,005099cc
+004ce9e4,10,string,DB_RECHTS,005099d0
+004ce9f0,10,string,DB_VORIGE,005099d4
+004ce9fc,12,string,DB_VOLGENDE,005099d8
+004cea08,10,string,DB_OPENEN,005099dc
+004cea14,11,string,DB_OPSLAAN,005099e0
+004cea20,23,string,DB_PRINTERINSTELLINGEN,005099e4
+004cea38,16,string,DB_REKENMACHINE,005099e8
+004cea48,12,string,DB_KALENDER,005099ec
+004cea54,13,string,DB_DIRECTORY,005099f0
+004cea64,8,string,DB_FONT,005099f4
+004cea6c,9,string,DB_KLEUR,005099f8
+004cea78,13,string,DB_STANDAARD,005099fc
+004cea88,10,string,DB_ZOEKEN,00509a00
+004cea94,13,string,DB_AFDRUKKEN,00509a04
+004ceaa4,11,string,DB_SLUITEN,00509a08
+004ceab0,19,string,DB_LIST_LARGEICONS,00509a0c
+004ceac4,19,string,DB_LIST_SMALLICONS,00509a10
+004cead8,13,string,DB_LIST_LIST,00509a14
+004ceae8,16,string,DB_LIST_DETAILS,00509a18
+004ceaf8,17,string,DB_ZOEKEN_EERSTE,00509a1c
+004ceb0c,19,string,DB_ZOEKEN_VOLGENDE,00509a20
+004ceb20,17,string,DB_ZOEKEN_VORIGE,00509a24
+004ceb34,11,string,DB_KNIPPEN,00509a28
+004ceb40,12,string,DB_KOPIEREN,00509a2c
+004ceb4c,11,string,DB_PLAKKEN,00509a30
+004ceb58,23,string,DB_LIJSTTOEVOEGEN_MENU,00509a34
+004ceb70,14,string,DB_STATUS_NEG,00509a38
+004ceb80,16,string,DB_STATUS_NEUTR,00509a3c
+004ceb90,14,string,DB_STATUS_POS,00509a40
+004ceba0,13,string,DB_VERVANGEN,00509a44
+004cebb0,19,string,DB_ALLES_VERVANGEN,00509a48
+004ced1b,13,string,DaviButtons,
+004d20ba,15,string,TOleGraphic4 M,
+004d3254,13,string,olepro32.dll,004d319c
+004d3264,23,string,OleCreatePropertyFrame,004d319c
+004d327c,22,string,OleCreateFontIndirect,004d319c
+004d3294,25,string,OleCreatePictureIndirect,004d319c
+004d32b0,15,string,OleLoadPicture,004d319c
+004d3c6d,15,string,TOleControl|<M,
+004d3c7e,15,string,TOleControl$;M,
+004d3c94,9,string,OleCtrls,
+004d48ac,12,string,ControlData,004d4870
+004d6871,15,string,"INMOleControl",
+004d68cd,12,string,"
+THTTPError",
+004d68e3,8,string,TObject,
+004d68fd,23,string,"Description
+WideString",
+004d6937,20,string,"HelpFile
+WideString",
+004d697e,13,string,THTTPTimeout,
+004d6995,8,string,TObject,
+004d69c6,18,string,THTTPStateChanged,
+004d69e2,8,string,TObject,
+004d6a02,26,string,THTTPProtocolStateChanged,
+004d6a26,8,string,TObject,
+004d6a4d,11,string,	THTTPBusy,
+004d6a62,8,string,TObject,
+004d6a81,15,string,"THTTPDocInput",
+004d6aba,15,string,THTTPDocOutput,
+004d6c17,9,string,THTTP lM,
+004d6d55,12,string,DocumentL5M,
+004d6db7,11,string,OnErrorxiM,
+004d6e49,26,string,OnProtocolStateChangedHjM,
+004d71d2,14,string,DownloadForm,
+004d7a80,7,string,Action,004d7758
+004d7ab8,9,string,EmailOld,004d7758
+004d7acc,9,string,EmailNew,004d7758
+004d7af8,12,string,DaviService,004d7758
+004d7b0c,8,string,Version,004d7758
+004d7b1c,9,string,Language,004d7758
+004d7b48,11,string,Script.ini,004d7758
+004d7c0c,9,string,geslaagd,004d7b54
+004d7c20,9,string,e-nieuws,004d7b54
+004d819c,19,string,RegSateStrToDate: ,004d7f94
+004d82b8,53,string,Software\Microsoft\Windows\CurrentVersion\Uninstall\,004d81b0
+004d82f8,16,string,UninstallString,004d81b0
+004d83e8,8,string,False,
+004d8668,9,string,TechInfo,004d84d0
+004d8b2c,15,string,CurrentVersion,004d8674
+004d8b50,16,string,CurrentLanguage,004d8674
+004d8b68,9,string,HelpFile,004d8674
+004d8b7c,11,string,ReadMeFile,004d8674
+004d8b90,11,string,InstallLog,004d8674
+004d8ba4,11,string,ProgramLog,004d8674
+004d8bb8,15,string,ReleaseVersion,004d8674
+004d8bdc,12,string,ReleaseDate,004d8674
+004d8bf0,13,string,UninstallKey,004d8674
+004d8c08,12,string,URLHelpdesk,004d8674
+004d8c1c,21,string,HelpdeskEmailAddress,004d8674
+004d8c3c,20,string,HelpdeskPostAddress,004d8674
+004d8c58,18,string,HelpdeskFaxNumber,004d8674
+004d8c74,16,string,HelpdeskZipcode,004d8674
+004d8c8c,20,string,Helpdeskdescription,004d8674
+004d8ef0,17,string,Software\Davilex,004d8ca0
+004d8f0c,7,string,Shared,004d8ca0
+004d8f1c,18,string,Software\Davilex\,004d8ca0
+004d8f38,15,string,AddedByService,004d8ca0
+004d91f8,20,string,Software\Davilex\,
+004d9214,16,string,CurrentVersion,
+004d9238,16,string,CurrentLanguage,
+004d9250,16,string,ReleaseVersion,
+004d9684,11,string,InstallLog,004d92a4
+004d9698,33,string,C:\WINDOWS\DAVILEX\UNINSTAL.EXE ,004d92a4
+004d96c4,9,string,Helpfile,004d92a4
+004d96d8,18,string,Systeem directory,004d92a4
+004d96f4,17,string,System directory,004d92a4
+004d9710,7,string,\*.hlp,004d92a4
+004d972c,8,string,LeesMij,004d92a4
+004d973c,15,string,ReleaseVersion,004d92a4
+004d9754,12,string,ReleaseDate,004d92a4
+004d9768,14,string,SystemSummary,004d92a4
+004d9780,11,string,CPUandBIOS,004d92a4
+004d9794,12,string,VideoSystem,004d92a4
+004d97a8,14,string,WindowsMemory,004d92a4
+004d97c0,7,string,Drives,004d92a4
+004d97d0,8,string,Printer,004d92a4
+004d97e0,8,string,Windows,004d92a4
+004d97f0,12,string,SystemFiles,004d92a4
+004d9948,6,string,*.hlp,004d97fc
+004d9bd0,53,string,D:\IAProjects\Service\Source\Common\Service16bit.Pas,004d9a8c
+004d9c10,18,string,Assertion failure,004d9a8c
+004d9d88,12,string,DAVILEX.INI,004d9c30
+004d9d9c,9,string,ProgInfo,004d9c30
+004d9f40,8,string,Printer,004d9ea0
+004d9f50,17,string,RegionalSettings,004d9ea0
+004d9f6c,18,string,Systeem directory,004d9ea0
+004da044,6,string,6.0.5,004d9f80
+004da054,15,string,Davi-Account 6,004d9f80
+004da06c,85,string,http://www.davilex.nl/cgi-davilex/frames/produkt_inlog.cgi?set=davaccwin&item=hlpdsk,004d9f80
+004da188,6,string,6.0.0,004da0c4
+004da198,23,string,Davi-Account 6 Express,004da0c4
+004da1b8,86,string,http://www.davilex.nl/cgi-davilex/frames/produkt_inlog.cgi?set=davaccexpr&item=hlpdsk,004da0c4
+004da2d4,6,string,6.0.4,004da210
+004da2e4,22,string,Davi-Account 6 Totaal,004da210
+004da304,88,string,http://www.davilex.nl/cgi-davilex/frames/produkt_inlog.cgi?set=davaccwintot&item=hlpdsk,004da210
+004da420,19,string,Davi-Account 6 Pro,004da35c
+004da43c,6,string,6.0.5,004da35c
+004da44c,85,string,http://www.davilex.nl/cgi-davilex/frames/produkt_inlog.cgi?set=davaccpro&item=hlpdsk,004da35c
+004da534,15,string,Business Box 6,004da4a4
+004da54c,85,string,http://www.davilex.nl/cgi-davilex/frames/produkt_inlog.cgi?set=davbusbox&item=hlpdsk,004da4a4
+004da634,15,string,Davi-Factuur 6,004da5a4
+004da64c,85,string,http://www.davilex.nl/cgi-davilex/frames/produkt_inlog.cgi?set=davaccwin&item=hlpdsk,004da5a4
+004da734,15,string,Davi-Account 7,004da6a4
+004da74c,85,string,http://www.davilex.nl/cgi-davilex/frames/produkt_inlog.cgi?set=davaccwin&item=hlpdsk,004da6a4
+004da868,6,string,7.0.0,004da7a4
+004da878,22,string,Davi-Account 7 Totaal,004da7a4
+004da898,88,string,http://www.davilex.nl/cgi-davilex/frames/produkt_inlog.cgi?set=davaccwintot&item=hlpdsk,004da7a4
+004da980,12,string,Davi-Club 7,004da8f0
+004da994,83,string,http://www.davilex.nl/cgi-davilex/frames/produkt_inlog.cgi?set=davclub&item=hlpdsk,004da8f0
+004daa78,15,string,Davi-Factuur 7,004da9e8
+004daa90,85,string,http://www.davilex.nl/cgi-davilex/frames/produkt_inlog.cgi?set=davaccwin&item=hlpdsk,004da9e8
+004dab78,14,string,Davi-Layout 7,004daae8
+004dab90,85,string,http://www.davilex.nl/cgi-davilex/frames/produkt_inlog.cgi?set=davaccwin&item=hlpdsk,004daae8
+004dac78,19,string,Davi-Account 7 Pro,004dabe8
+004dac94,85,string,http://www.davilex.nl/cgi-davilex/frames/produkt_inlog.cgi?set=davaccpro&item=hlpdsk,004dabe8
+004dad7c,15,string,Business Box 7,004dacec
+004dad94,85,string,http://www.davilex.nl/cgi-davilex/frames/produkt_inlog.cgi?set=davbusbox&item=hlpdsk,004dacec
+004daf44,19,string,Davi-Account 6.0.4,004dae1c
+004daf60,19,string,Davi-Account 6.0.5,004dae1c
+004daf7c,38,string,Davi-Account Express 6.0 voor Windows,004dae1c
+004dafac,23,string,Davi-Account Pro 6.0.4,004dae1c
+004dafcc,23,string,Davi-Account Pro 6.0.5,004dae1c
+004dafec,22,string,Davi-Account Pro 6.0c,004dae1c
+004db00c,26,string,Davi-Account Totaal 6.0.4,004dae1c
+004db030,18,string,Businessbox 6.0.4,004dae1c
+004db04c,26,string,Davi-Business Box (6.0.5),004dae1c
+004db070,38,string,Davi-Factuur Express 6.0 voor Windows,004dae1c
+004db0a0,15,string,Davi-Account 7,004dae1c
+004db0b8,28,string,Davi-Account 7  (Standaard),004dae1c
+004db0dc,19,string,Davi-Account 7 Pro,004dae1c
+004db0f8,22,string,Davi-Account 7 Totaal,004dae1c
+004db118,15,string,Davi-Factuur 7,004dae1c
+004db130,14,string,Davi-Layout 7,004dae1c
+004db148,12,string,Davi-Club 7,004dae1c
+004db15c,23,string,Business Box 7 (7.0.0),004dae1c
+004db1ec,8,string,Printer,004db174
+004db1fc,17,string,RegionalSettings,004db174
+004db28c,20,string,Davi-Adres 7 DeLuxe,004db210
+004db2a8,84,string,http://www.davilex.nl/cgi-davilex/frames/produkt_inlog.cgi?set=davadrdl&item=hlpdsk,004db210
+004db378,13,string,Davi-Adres 7,004db2fc
+004db390,82,string,http://www.davilex.nl/cgi-davilex/frames/produkt_inlog.cgi?set=davadr&item=hlpdsk,004db2fc
+004db460,21,string,Davi-Adres 7 Express,004db3e4
+004db480,85,string,http://www.davilex.nl/cgi-davilex/frames/produkt_inlog.cgi?set=davadrexp&item=hlpdsk,004db3e4
+004db588,6,string,6.0.0,004db4d8
+004db598,20,string,Davi-Adres 6 DeLuxe,004db4d8
+004db5b4,84,string,http://www.davilex.nl/cgi-davilex/frames/produkt_inlog.cgi?set=davadrdl&item=hlpdsk,004db4d8
+004db6b8,6,string,6.0.2,004db608
+004db6c8,20,string,Davi-Adres 6 DeLuxe,004db608
+004db6e4,84,string,http://www.davilex.nl/cgi-davilex/frames/produkt_inlog.cgi?set=davadrdl&item=hlpdsk,004db608
+004db804,6,string,5.1.0,004db738
+004db814,13,string,Davi-Adres 5,004db738
+004db82c,82,string,http://www.davilex.nl/cgi-davilex/frames/produkt_inlog.cgi?set=davadr&item=hlpdsk,004db738
+004db894,21,string,Davi-Adres directory,004db738
+004db934,6,string,5.1.3,004db8ac
+004db950,21,string,Davi-Adres directory,004db8ac
+004db9ec,21,string,Davi-Adres directory,004db968
+004dbab4,9,string,6.0.0 UK,004dba04
+004dbac8,15,string,Davi-Address 6,004dba04
+004dbae0,40,string,http://www.davilex.nl/uk/address_uk.htm,004dba04
+004dbbb8,9,string,7.0.0 DE,004dbb08
+004dbbcc,14,string,Davi-Adress 7,004dbb08
+004dbbe4,45,string,http://www.davilex.nl/de/adress/ads_indx.stm,004dbb08
+004dbce0,9,string,5.1.0 DE,004dbc14
+004dbcf4,14,string,Davi-Adress 5,004dbc14
+004dbd0c,45,string,http://www.davilex.nl/de/adress/ads_indx.stm,004dbc14
+004dbd50,21,string,Davi-Adres directory,004dbc14
+004dbe68,33,string,Davi-Adres 7 DeLuxe voor Windows,004dbd98
+004dbe94,26,string,Davi-Adres 7 voor Windows,004dbd98
+004dbeb8,13,string,Davi-Adres 7,004dbd98
+004dbed0,34,string,Davi-Adres 7 Express voor Windows,004dbd98
+004dbefc,35,string,Davi-Adres DeLuxe 6.0 voor Windows,004dbd98
+004dbf28,31,string,Davi-Adres DeLuxe 6.0.2 Update,004dbd98
+004dbf50,28,string,Davi-Adres 5.1 voor Windows,004dbd98
+004dbf74,24,string,Davi-Adres 5.1.3 Update,004dbd98
+004dbf94,29,string,Davi-Adres 5.1.3/Businessbox,004dbd98
+004dbfbc,17,string,Davi-Address 6.0,004dbd98
+004dbfd8,14,string,Davi-Adress 7,004dbd98
+004dc002,10,string,r Windows,
+004dc124,20,string,Davi-Cash directory,004dc00c
+004dc140,7,string,\*.hlp,004dc00c
+004dc1fc,8,string,Printer,004dc154
+004dc20c,17,string,RegionalSettings,004dc154
+004dc2d0,6,string,6.0.1,004dc220
+004dc2e0,12,string,Davi-Cash 6,004dc220
+004dc2f4,83,string,http://www.davilex.nl/cgi-davilex/frames/produkt_inlog.cgi?set=davcash&item=hlpdsk,004dc220
+004dc3f8,6,string,6.0.4,004dc348
+004dc408,19,string,Davi-Cash 6 DeLuxe,004dc348
+004dc424,83,string,http://www.davilex.nl/cgi-davilex/frames/produkt_inlog.cgi?set=davcash&item=hlpdsk,004dc348
+004dc528,6,string,7.0.0,004dc478
+004dc538,20,string,Davi-Cash 7 Express,004dc478
+004dc554,86,string,http://www.davilex.nl/cgi-davilex/frames/produkt_inlog.cgi?set=davcashexp&item=hlpdsk,004dc478
+004dc65c,6,string,7.0.3,004dc5ac
+004dc66c,20,string,Davi-Cash 7 Express,004dc5ac
+004dc688,86,string,http://www.davilex.nl/cgi-davilex/frames/produkt_inlog.cgi?set=davcashexp&item=hlpdsk,004dc5ac
+004dc790,6,string,7.0.0,004dc6e0
+004dc7a0,12,string,Davi-Cash 7,004dc6e0
+004dc7b4,83,string,http://www.davilex.nl/cgi-davilex/frames/produkt_inlog.cgi?set=davcash&item=hlpdsk,004dc6e0
+004dc8b8,6,string,7.0.3,004dc808
+004dc8c8,12,string,Davi-Cash 7,004dc808
+004dc8dc,83,string,http://www.davilex.nl/cgi-davilex/frames/produkt_inlog.cgi?set=davcash&item=hlpdsk,004dc808
+004dc9e0,6,string,7.0.0,004dc930
+004dc9f0,19,string,Davi-Cash 7 DeLuxe,004dc930
+004dca0c,85,string,http://www.davilex.nl/cgi-davilex/frames/produkt_inlog.cgi?set=davcashdl&item=hlpdsk,004dc930
+004dcb14,6,string,7.0.3,004dca64
+004dcb24,19,string,Davi-Cash 7 DeLuxe,004dca64
+004dcb40,85,string,http://www.davilex.nl/cgi-davilex/frames/produkt_inlog.cgi?set=davcashdl&item=hlpdsk,004dca64
+004dccc4,14,string,Davi-Cash 6.0,004dcbc8
+004dccdc,21,string,Davi-Cash DeLuxe 6.0,004dcbc8
+004dccfc,15,string,Davi-Cash 6.01,004dcbc8
+004dcd14,24,string,Davi-Cash 6.01 (update),004dcbc8
+004dcd34,23,string,Davi-Cash DeLuxe 6.0.3,004dcbc8
+004dcd54,34,string,Davi-Cash DeLuxe 6.0.3 (I-Update),004dcbc8
+004dcd80,32,string,Davi-Cash DeLuxe 6.0.4 (Update),004dcbc8
+004dcda8,22,string,Davi-Cash Express 7.0,004dcbc8
+004dcdc8,14,string,Davi-Cash 7.0,004dcbc8
+004dcde0,34,string,Davi-Cash 7.0.2 (Internet Update),004dcbc8
+004dce0c,16,string,Davi-Cash 7.0.3,004dcbc8
+004dce24,34,string,Davi-Cash 7.0.3 (Internet Update),004dcbc8
+004dce50,33,string,Davi-Cash Express 7.0.3 (Update),004dcbc8
+004dce7c,21,string,Davi-Cash DeLuxe 7.0,004dcbc8
+004dce9c,40,string,Davi-Cash DeLuxe 7.0.3 (InternetUpdate),004dcbc8
+004dd034,8,string,RunPath,004dcec4
+004dd044,7,string,\*.hlp,004dcec4
+004dd060,8,string,Printer,004dcec4
+004dd070,10,string,Soundcard,004dcec4
+004dd084,11,string,MCIdevices,004dcec4
+004dd10c,18,string,Cursus Windows 95,004dd090
+004dd128,83,string,http://www.davilex.nl/cgi-davilex/frames/produkt_inlog.cgi?set=wincurs&item=hlpdsk,004dd090
+004dd1f8,25,string,Cursus Windows 95 deel 1,004dd17c
+004dd21c,83,string,http://www.davilex.nl/cgi-davilex/frames/produkt_inlog.cgi?set=wincurs&item=hlpdsk,004dd17c
+004dd2ec,25,string,Cursus Windows 95 deel 2,004dd270
+004dd310,84,string,http://www.davilex.nl/cgi-davilex/frames/produkt_inlog.cgi?set=wincurs2&item=hlpdsk,004dd270
+004dd3e0,24,string,Cursus Omgaan met de PC,004dd364
+004dd400,82,string,http://www.davilex.nl/cgi-davilex/frames/produkt_inlog.cgi?set=pccurs&item=hlpdsk,004dd364
+004dd4d0,13,string,Cursus Excel,004dd454
+004dd4e8,85,string,http://www.davilex.nl/cgi-davilex/frames/produkt_inlog.cgi?set=excelcurs&item=hlpdsk,004dd454
+004dd5bc,12,string,Cursus Word,004dd540
+004dd5d0,84,string,http://www.davilex.nl/cgi-davilex/frames/produkt_inlog.cgi?set=wordcurs&item=hlpdsk,004dd540
+004dd6a0,16,string,Cursus Internet,004dd624
+004dd6b8,83,string,http://www.davilex.nl/cgi-davilex/frames/produkt_inlog.cgi?set=intcurs&item=hlpdsk,004dd624
+004dd7bc,26,string,Davilex Cursus Windows 95,004dd73c
+004dd7e0,33,string,Davilex Cursus Windows 95 Deel 1,004dd73c
+004dd80c,33,string,Davilex Cursus Windows 95 Deel 2,004dd73c
+004dd838,32,string,Davilex Cursus Omgaan met de PC,004dd73c
+004dd860,21,string,Davilex Cursus Excel,004dd73c
+004dd880,20,string,Davilex Cursus Word,004dd73c
+004dd89c,24,string,Davilex Cursus Internet,004dd73c
+004dd9e0,8,string,Printer,004dd8b4
+004dd9f0,10,string,Soundcard,004dd8b4
+004dda04,17,string,RegionalSettings,004dd8b4
+004dda20,11,string,MCIdevices,004dd8b4
+004ddadc,6,string,7.0.4,004dda2c
+004ddaec,14,string,Davi-Music 97,004dda2c
+004ddb04,82,string,http://www.davilex.nl/cgi-davilex/frames/produkt_inlog.cgi?set=davmus&item=hlpdsk,004dda2c
+004ddc08,6,string,7.1.1,004ddb58
+004ddc18,16,string,Davi-Music 97.1,004ddb58
+004ddc30,82,string,http://www.davilex.nl/cgi-davilex/frames/produkt_inlog.cgi?set=davmus&item=hlpdsk,004ddb58
+004ddd34,6,string,8.0.0,004ddc84
+004ddd44,14,string,Davi-Music 98,004ddc84
+004ddd5c,82,string,http://www.davilex.nl/cgi-davilex/frames/produkt_inlog.cgi?set=davmus&item=hlpdsk,004ddc84
+004dde60,6,string,8.0.1,004dddb0
+004dde70,14,string,Davi-Music 98,004dddb0
+004dde88,82,string,http://www.davilex.nl/cgi-davilex/frames/produkt_inlog.cgi?set=davmus&item=hlpdsk,004dddb0
+004ddf8c,9,string,7.0.3 DE,004ddedc
+004ddfa0,14,string,Davi-Musik 97,004ddedc
+004ddfb8,71,string,http://www.davilex.nl/cgi-davilex/frames/produkt_inlog.cgi?set=davmusk,004ddedc
+004de0b0,9,string,7.0.5 DE,004de000
+004de0c4,14,string,Davi-Musik 97,004de000
+004de0dc,71,string,http://www.davilex.nl/cgi-davilex/frames/produkt_inlog.cgi?set=davmusk,004de000
+004de1d4,9,string,7.1.2 DE,004de124
+004de1e8,14,string,Davi-Musik 98,004de124
+004de200,71,string,http://www.davilex.nl/cgi-davilex/frames/produkt_inlog.cgi?set=davmusk,004de124
+004de2f8,9,string,7.1.3 DE,004de248
+004de30c,14,string,Davi-Musik 98,004de248
+004de324,71,string,http://www.davilex.nl/cgi-davilex/frames/produkt_inlog.cgi?set=davmusk,004de248
+004de41c,9,string,7.1.2 UK,004de36c
+004de430,14,string,Davi-Music 98,004de36c
+004de448,38,string,http://www.davilex.nl/uk/music_uk.htm,004de36c
+004de520,9,string,7.1.3 UK,004de470
+004de534,14,string,Davi-Music 98,004de470
+004de54c,38,string,http://www.davilex.nl/uk/music_uk.htm,004de470
+004de674,14,string,Davi-Music 97,004de5a4
+004de68c,27,string,Davi-Music 97.0.4 (Update),004de5a4
+004de6b0,28,string,Davi-Music 97  Versie 7.1.0,004de5a4
+004de6d4,28,string,Davi-Music 98  Versie 8.0.0,004de5a4
+004de6f8,37,string,Davi-Music 98  Versie 8.0.1 (Update),004de5a4
+004de728,28,string,Davi-Music 98  Versie 8.0.1,004de5a4
+004de74c,18,string,Davi-Musik 97.0.3,004de5a4
+004de768,29,string,Davi-Musik 97  Version 7.0.5,004de5a4
+004de790,29,string,Davi-Musik 98  Version 7.1.2,004de5a4
+004de7b8,29,string,Davi-Musik 98  Version 7.1.3,004de5a4
+004de7e0,29,string,Davi-Music 98  Version 8.0.0,004de5a4
+004de808,29,string,Davi-Music 98  Version 7.1.3,004de5a4
+004de855,12,string,IntfService,
+004ded4e,8,string,OnError,
+004df414,47,string,-.SetAppProp: anAppProp must be a TStringProp.,004df368
+004df44c,55,string,D:\IAProjects\Service\Source\Common\OATimeSpinEdit.pas,004df368
+004df770,9,string,DaviMemo,
+004dfda0,16,string,DoSetAsVariant,
+004e004d,19,string,is not initialized,
+004e0068,26,string,C:\DelphiLib\PropMemo.pas,004dff34
+004e072a,8,string,OnError,
+004e084a,14,string,	AlignmentD0D,
+004e0895,6,string,Color,
+004e08fa,9,string,DragMode,
+004e095d,15,string,"HideScrollBar",
+004e0a11,11,string,	MaxLength,
+004e0a35,12,string,"
+OEMConvert",
+004e0a5b,12,string,ParentColor,
+004e0a81,12,string,ParentCtl3D,
+004e0aa6,12,string,"
+ParentFont",
+004e0af4,11,string,	PopupMenu,
+004e0b19,12,string,ReadOnly<dB,
+004e0b3b,12,string,"
+ScrollBars",
+004e0b84,9,string,TabOrder,
+004e0ba7,8,string,TabStop,
+004e0bc9,8,string,Visible,
+004e0beb,12,string,WantReturns,
+004e0c11,9,string,WantTabs,
+004e13b4,62,string,<.SetAppProp: anAppProp must be a TStringProp or a TMemoProp.,004e12f4
+004e13fc,24,string,C:\DelphiLib\OAMemo.pas,004e12f4
+004e1a6b,13,string,"
+OACheckBox+",
+004e1b6c,12,string,DisplayKind,
+004e1c71,11,string,	Alignment,
+004e1cbc,8,string,Caption,
+004e1d00,6,string,Color,
+004e1d65,9,string,DragMode,
+004e1dc9,12,string,ParentColor,
+004e1def,12,string,ParentCtl3D,
+004e1e14,12,string,"
+ParentFont",
+004e1e62,11,string,	PopupMenu,
+004e1e87,12,string,ShowHint$yB,
+004e1eca,9,string,TabOrder,
+004e1eed,8,string,TabStop,
+004e25d8,16,string,".SetAppProp: ",
+004e25e8,40,string,%AppProp-type not supported by control,
+004e2618,28,string,C:\DelphiLib\OACheckBox.pas,
+004e2634,40,string,&.SetAppProp: Wrong CheckBoxDisplayKind,
+004e2e5d,9,string,OALabel',
+004e3029,11,string,	Alignment,
+004e30d8,9,string,DragMode,
+004e3163,12,string,ParentColor,
+004e3188,12,string,"
+ParentFont",
+004e31d6,11,string,	PopupMenu,
+004e31fa,15,string,"ShowAccelChar",
+004e3223,9,string,ShowHint,
+004e326c,7,string,Layout,
+004e328d,8,string,Visible,
+004e3635,27,string,: Wrong LabelDisplayKind,
+004e3658,25,string,C:\DelphiLib\OALabel.pas,004e34f4
+004e3e35,14,string,	TDaviFormP=N,
+004e3e4a,10,string,DaviForm,
+004e405d,6,string,Align,
+004e40bf,12,string,"
+DaviColors",
+004e40e5,8,string,Default,
+004e416d,12,string,ModalResult,
+004e4193,15,string,ParentShowHint,
+004e41df,9,string,TabOrder,
+004e4202,8,string,TabStop,
+004e4d4f,17,string,DaviGlyphButton2,
+004e52cc,10,string,DK_CUSTOM,004e523c
+004e536c,10,string,DK_CUSTOM,004e533c
+004e53c4,10,string,DK_CUSTOM,004e5378
+004e549c,10,string,DK_CUSTOM,004e53d0
+004e57d8,46,string,",.LoadPropertiesFromKind: Index out of range.",004e56e0
+004e5810,34,string,C:\DelphiLib\DaviGlyphButton2.pas,004e56e0
+004e586c,12,string,DK_CUSTOM,
+004e5b5b,9,string,DragMode,
+004e5c1c,12,string,ParentColor,
+004e5c8e,15,string,SeperatorWidth,
+004e5cf9,12,string,Transparent,
+004e67d8,13,string,DaviGradient,
+004e6919,18,string,"TDaviGradient4hN",
+004e6932,14,string,DaviGradient',
+004e6a0d,6,string,Color,
+004e6a96,9,string,DragMode,
+004e6af9,11,string,	FromColor,
+004e6b44,7,string,Height,
+004e6b65,7,string,Locked,
+004e6b86,12,string,ParentColor,
+004e6bac,12,string,ParentCtl3D,
+004e6bd1,12,string,"
+ParentFont",
+004e6c1f,11,string,	PopupMenu,
+004e6c67,9,string,TabOrder,
+004e6c8a,8,string,TabStop,
+004e6cac,12,string,Transparent,
+004e7f4e,16,string,TEnterPageEvent,
+004e7f71,21,string,	aTabSheet	TTabSheet,
+004e7faa,15,string,TExitPageEvent,
+004e7fcc,21,string,	aTabSheet	TTabSheet,
+004e801a,19,string,TImageRequestEvent,
+004e82b8,18,string,OnImageRequestHrI,
+004e84d8,8,string,DoShow,
+004e9170,32,string,C:\DelphiLib\DaviWizardForm.pas,004e84e0
+004e9198,13,string,FPages = nil,004e84e0
+004e91b4,8,string,DK_LEFT,004e84e0
+004e91c4,8,string,DK_HELP,004e84e0
+004e9274,32,string,C:\DelphiLib\DaviWizardForm.pas,004e91cc
+004e929c,13,string,FPages = nil,004e91cc
+004e92b4,24,string,FPages.ActivePage = nil,004e91cc
+004e93d8,32,string,C:\DelphiLib\DaviWizardForm.pas,004e92cc
+004e9400,13,string,FPages = nil,004e92cc
+004e9578,32,string,C:\DelphiLib\DaviWizardForm.pas,004e9410
+004e95a0,13,string,FPages = nil,004e9410
+004e95b8,24,string,FPages.ActivePage = nil,004e9410
+004e97e4,32,string,C:\DelphiLib\DaviWizardForm.pas,004e95d0
+004e980c,13,string,FPages = nil,004e95d0
+004e9824,24,string,FPages.ActivePage = nil,004e95d0
+004e98e8,32,string,C:\DelphiLib\DaviWizardForm.pas,004e983c
+004e9910,13,string,FPages = nil,004e983c
+004e9928,24,string,FPages.ActivePage = nil,004e983c
+004e99ec,32,string,C:\DelphiLib\DaviWizardForm.pas,004e9940
+004e9a14,13,string,FPages = nil,004e9940
+004e9b98,10,string,DK_CANCEL,004e9b50
+004e9bec,12,string,DK_CLOSE,
+004e9c40,9,string,DK_RIGHT,004e9bf8
+004e9cec,6,string,DK_OK,004e9c54
+004e9e68,10,string,Thousand ,00509d7c
+004e9e7c,9,string,Million ,00509d80
+004e9e90,9,string,Billion ,00509d84
+004e9ea4,10,string,Trillion ,00509d88
+004e9eb8,13,string,Quadrillion ,00509d8c
+004e9ed0,7,string,Twenty,00509d98
+004e9ee0,7,string,Thirty,00509d9c
+004e9ef0,6,string,Forty,00509da0
+004e9f00,6,string,Fifty,00509da4
+004e9f10,6,string,Sixty,00509da8
+004e9f20,8,string,Seventy,00509dac
+004e9f30,7,string,Eighty,00509db0
+004e9f40,7,string,Ninety,00509db4
+004e9f68,6,string,Three,00509dc4
+004e9fa4,6,string,Seven,00509dd4
+004e9fb4,6,string,Eight,00509dd8
+004e9fe0,7,string,Eleven,00509de4
+004e9ff0,7,string,Twelve,00509de8
+004ea000,9,string,Thirteen,00509dec
+004ea014,9,string,Fourteen,00509df0
+004ea028,8,string,Fifteen,00509df4
+004ea038,8,string,Sixteen,00509df8
+004ea048,10,string,Seventeen,00509dfc
+004ea05c,9,string,Eighteen,00509e00
+004ea070,9,string,Nineteen,00509e04
+004ebc48,15,string,Path not found,004eb954
+004ec155,9,string,AbArcTyp,
+004ec252,16,string,TAbArchiveEvent,
+004ec27a,23,string,TAbArchiveConfirmEvent,
+004ec2ba,24,string,TAbArchiveProgressEvent,
+004ec2dc,8,string,TObject,
+004ec30a,27,string,TAbArchiveItemConfirmEvent,
+004ec33d,15,string,TAbArchiveItem,
+004ec37e,27,string,TAbArchiveItemFailureEvent,
+004ec3cd,15,string,TAbProcessType,
+004ec3dc,26,string,"
+ErrorClassTAbErrorClass",
+004ec40e,28,string,TAbArchiveItemProgressEvent,
+004ec442,15,string,TAbArchiveItem,
+004ec476,20,string,TAbRequestDiskEvent,
+004ec4b2,23,string,TAbRequestNthDiskEvent,
+004ec4d3,8,string,TObject,
+004ed4f4,19,string,AB_STRINGS_ENGLISH,004ed4c4
+004f42f2,19,string,TAbCustomZipperpBO,
+004f430c,9,string,AbZipper,
+004f43cd,14,string,	TAbZipperdCO,
+004f4483,16,string,DeflationOption,
+004f4e32,24,string,TServiceItemComboBox@MO,
+004f5209,19,string,.SetServiceItem: ,
+004f5224,60,string,D:\IAProjects\Service\Source\Common\ServiceInterface.pas,
+004f57a8,60,string,D:\IAProjects\Service\Source\Common\ServiceInterface.pas,
+004f57ec,20,string,Assertion failure,
+004f5aa4,57,string,D:\IAProjects\Service\Source\Common\ServiceInterface.pas,004f58ac
+004f5ae8,18,string,Assertion failure,004f58ac
+004f5b04,18,string,.AddServiceItem: ,004f58ac
+004f5ce5,27,string,.SetCurrentServiceItem: ,
+004f5d08,57,string,D:\IAProjects\Service\Source\Common\ServiceInterface.pas,004f5b18
+004f5f32,12,string,"
+FormSplash",
+004f614b,21,string,TDaviVersionLabel`aO,
+004f617e,18,string,"DaviVersionLabel",
+004f6201,12,string,"
+InfoPrefix",
+004f6250,12,string,LangCharset,
+004f631a,11,string,	Alignment,
+004f633e,12,string,"
+ParentFont",
+004f6378,12,string,CompanyName,0050a430
+004f638c,14,string,Bedrijfsnaam:,0050a434
+004f63a4,16,string,FileDescription,0050a438
+004f63bc,14,string,Omschrijving:,0050a43c
+004f63d4,12,string,FileVersion,0050a440
+004f63e8,8,string,Versie:,0050a444
+004f63f8,13,string,InternalName,0050a448
+004f6410,14,string,Interne naam:,0050a44c
+004f6428,15,string,LegalCopyright,0050a450
+004f6440,11,string,Copyright:,0050a454
+004f6454,17,string,OriginalFilename,0050a458
+004f6470,23,string,Originele Betandsnaam:,0050a45c
+004f6490,12,string,ProductName,0050a460
+004f64a4,13,string,Productnaam:,0050a464
+004f64bc,15,string,ProductVersion,0050a468
+004f64d4,15,string,Productversie:,0050a46c
+004f64ec,9,string,Comments,0050a470
+004f6500,13,string,Opmerkingen:,0050a474
+004f6518,6,string,Flags,0050a478
+004f6528,9,string,Vlaggen:,0050a47c
+004f67f0,14,string,", Debug Build",004f66c0
+004f6808,20,string,", Pre-Release Build",004f66c0
+004f6824,16,string,", Patched Build",004f66c0
+004f683c,16,string,", Private Build",004f66c0
+004f6854,15,string,", InfoInferred",004f66c0
+004f686c,16,string,", Special Build",004f66c0
+004f6884,34,string,< Error retrieving version info >,004f66c0
+004f6a34,25,string,\VarFileInfo\Translation,004f68a8
+004f6a58,38,string,< Error retrieving translation info >,004f68a8
+004f6a88,17,string,\StringFileInfo\,004f68a8
+004f6ab0,34,string,< Error retrieving version info >,004f68a8
+004f6c60,19,string,< No design info >,004f6ad4
+004f6c7c,34,string,< Error retrieving version info >,004f6ad4
+004f70f9,14,string,	TfrmAboutHoO,
+004f710d,11,string,	FormAbout,
+004f7562,18,string,TfrmMailserverlsO,
+004f757b,15,string,FormMailserver,
+004f76b8,24,string,EXCHANGE19.DAVILEX.NL,
+004f7993,15,string,"mnuBeeldLijst",
+004f7c9c,13,string,FormDestroy%,
+004f7d70,25,string,mnuBeeldStatusbalkClick),
+004f7d8d,37,string,"""mnuBestandPrinterinstellingenClick!",
+004f7e0d,25,string,"mnuContextSelectiePopup""",
+004f7e2b,29,string,mnuHelpHelponderwerpenClick(,
+004f7e4c,36,string,!mnuHelpDavilexOnlineHomepageClick(,
+004f7ec1,14,string,mnuHelpClick*,
+004f7f51,9,string,FormMain,
+004f82e8,16,string,Davi-Service,
+004f89c8,44,string,Software\Microsoft\Windows\CurrentVersion,
+004f89fc,12,string,SystemRoot,
+004f8a1c,12,string,WinHelp.Exe,
+004f8d80,24,string,Software\Davilex\Shared,004f8ba8
+004f8da0,16,string,CurrentLanguage,004f8ba8
+004f8db8,25,string,Software\Davilex\Shared\,004f8ba8
+004f8ddc,12,string,URLHelpdesk,004f8ba8
+004f8df0,8,string,URLSHOP,004f8ba8
+004f9134,44,string,Software\Davilex\Shared\Service\MainForm,
+004f9168,12,string,Maximized,
+004f9198,8,string,Width,
+004f91a8,8,string,Height,
+004f91b8,12,string,StatusBar,
+004f91cc,12,string,ListView,
+004f91e0,32,string,Invalid view style in registry,
+004f93b4,44,string,Software\Davilex\Shared\Service\MainForm,
+004f93e8,12,string,Maximized,
+004f9418,8,string,Width,
+004f9428,8,string,Height,
+004f9438,12,string,StatusBar,
+004f944c,12,string,ListView,
+004f986e,18,string,FormHelpdeskFiles,
+004f9aac,6,string,%d kB,004f9994
+004f9c90,12,string,CASE.RTF,
+004f9ca4,12,string,CASE.INI,
+004f9cb8,12,string,CASE.ZIP,
+004f9ff7,15,string,FormUnknownApp,
+004fab50,16,string,btnUpdateOnline,
+004fafa2,18,string,FormProblemSolver,
+004fb228,17,string,%d %s (%d Kb)...,004fb0a0
+004fc0f0,8,string,\Report,
+004fc434,12,string,PRINT.RTF,
+004fc59c,16,string,Reports\Unknown,
+004fc5b4,12,string,Reports\,
+004fd4f0,12,string,CASE.ZIP,
+004fe5dc,12,string,FormClose,
+004fea2d,25,string,FormOnlineUpdateDownload,
+004fefc0,12,string,"	lstSetups
+",
+004ff0e5,17,string,FormOnlineUpdate,
+004ff6e0,24,string,Software\Davilex\Shared,
+004ff700,16,string,CurrentLanguage,
+004ff718,28,string,Software\Davilex\Shared\,
+004ff73c,12,string,UpdateIni,
+004ff760,12,string,Update2.ini,
+004ffe68,16,string,ReleaseVersion,
+004ffe94,12,string,UpdateSize,
+004ffea8,12,string,UpdateInfo,
+004ffebc,12,string,UpdateExe,
+004ffed0,12,string,ReleaseDate,
+004ffee4,12,string,setup.exe,
+004ffef8,12,string,UpgradeExe,
+004fff0c,12,string,UpgradeSize,
+004fff20,12,string,UpgradeInfo,
+004fff34,8,string,Upgrade,
+004fff44,12,string,demo.exe,
+005003c4,9,string,Updates\,00500224
+005005fc,50,string,Software\MicroSoft\Windows\CurrentVersion\RunOnce,00500500
+0050086c,16,string,.FormExitPage: ,
+00500c2f,18,string,txtOldHouseNumber,
+00500ed4,19,string,"TfrmAddressChange
+",
+00500f16,21,string,"TfrmAddressChangeL
+P",
+00500f32,18,string,FormAddressChange,
+00501a18,12,string,PrintReport,
+00501c2c,236,string,{\rtf1\ansi\deff0\deftab720{\fonttbl{\f0\fswiss MS Sans Serif;}{\f1\froman\fcharset2{\*\fname Symbol;}MT Symbol;}{\f2\fswiss\fcharset1 MS Sans Serif;}{\f3\fswiss\fprq2 Arial;}{\f4\fnil\fprq2\fcharset2 Wingdings;}{\f5\fswiss Tahoma;}},
+00501d20,32,string,{\colortbl\red0\green0\blue0;},
+00501d48,60,string,\deflang1033\pard\plain\f3\fs32\cf0\b %s\plain\f3\fs20\cf0 ,
+00501d9c,48,string,\par \pard\tx4828\tx6816\plain\f3\fs24\cf0 %s,
+00501dd4,32,string,\par \plain\f3\fs24\cf0\b %s,
+00501dfc,48,string,\par \plain\lang1043\f3\fs24\cf0\b\protect %s,
+00501e34,8,string,\par %s,
+00501e44,16,string,\par Fax: %s,
+00501e5c,156,string,\par \pard\tx2556\plain\f3\fs24\cf0 --------------------------------------------------------------------------------------------------------------------,
+005021d8,68,string,\par \pard\tx2272\plain\f3\fs32\cf0\b %s\tab %s\plain\f3\fs32\cf0 ,
+00502248,48,string,\par \plain\f3\fs24\cf0\b %s\plain\f3\fs24\cf0,
+00502290,20,string,\par   %s\tab %s,
+005026de,12,string,chkPersonal,
+0050281d,11,string,	FormENews,
+00502a40,40,string,Software\Davilex\Shared\Registration,
+00502a70,20,string,BusinessSoftware,
+00502a8c,20,string,PersonalSoftware,
+00502aa8,16,string,HobbySoftware,
+00502ac0,16,string,CourseSoftware,
+00502ad8,16,string,GamesSoftware,
+00502af0,16,string,KidsSoftware,
+00502d7c,40,string,Software\Davilex\Shared\Registration,
+00502dac,20,string,BusinessSoftware,
+00502dc8,20,string,PersonalSoftware,
+00502de4,16,string,HobbySoftware,
+00502dfc,16,string,CourseSoftware,
+00502e14,16,string,GamesSoftware,
+00502e2c,16,string,KidsSoftware,
+00503080,12,string,abonneren,
+00503094,12,string,annuleren,
+005030a8,20,string,BusinessSoftware,
+005030c4,20,string,PersonalSoftware,
+005030e0,16,string,HobbySoftware,
+005030f8,16,string,CourseSoftware,
+00503110,16,string,GamesSoftware,
+00503128,16,string,KidsSoftware,
+0050332c,20,string,.ValidateControls :,
+00503348,44,string,One of the option buttons must be checked.,
+00503dc0,11,string,	.Delete: ,00503cf8
+00503dd4,49,string,D:\IAProjects\Service\Source\Common\Services.pas,00503cf8
+00503edd,11,string,.Print: ,
+00503ef0,49,string,D:\IAProjects\Service\Source\Common\Services.pas,00503e10
+005047d4,49,string,D:\IAProjects\Service\Source\Common\Services.pas,005046d8
+00504810,18,string,Assertion failure,005046d8
+00504ae8,11,string,	.Create: ,005049c4
+00504afc,49,string,D:\IAProjects\Service\Source\Common\Services.pas,005049c4
+00504cf0,25,string,Software\Davilex\Shared\,00504b74
+00505028,49,string,D:\IAProjects\Service\Source\Common\Services.pas,00504ef8
+00505064,18,string,Assertion failure,00504ef8
+00505ae0,9,string,Reports\,00505918
+00505af4,9,string,\Report*,00505918
+00505cbc,9,string,Updates\,00505b0c
+00505cdc,6,string,*.exe,00505b0c
+00506464,13,string,Davi-Service,00506404
+0050702c,30,string,Runtime error     at 00000000,00403ce4
+0050704c,6,string,Error,00403ce4
+00507054,17,string,0123456789ABCDEF,00403c60
+005073db,17,string,"MS Sans Serif",0041b6ec;00422bd8
+00509332,14,string,idapi32.DLL,
+00509396,33,string,Software\Borland\Database Engine,00479117
+005093b7,8,string,DLLPATH,00479117
+005093bf,10,string,LIBLDRMUX,004791b4
+005093c9,18,string,Not Enough Memory,
+005093db,16,string,DLLINITFUNCTION,00479652
+005093eb,12,string,IDAPI32.DLL,00479652
+005093f7,16,string,DLLEXITFUNCTION,00479688
+00509407,17,string,DLLEXITFUNCTION2,00479688
+00509418,12,string,IDAPI32.DLL,004796f2
+00509424,10,string,DbiInitFn,004796f2
+0050942e,8,string,DbiExit,004797ed
+0050c988,13,TerminatedCString,kernel32.dll,
+0050c998,19,TerminatedCString,GetCurrentThreadId,
+0050c9ae,22,TerminatedCString,DeleteCriticalSection,
+0050c9c6,21,TerminatedCString,LeaveCriticalSection,
+0050c9de,21,TerminatedCString,EnterCriticalSection,
+0050c9f6,26,TerminatedCString,InitializeCriticalSection,
+0050ca12,12,TerminatedCString,VirtualFree,
+0050ca20,13,TerminatedCString,VirtualAlloc,
+0050ca30,10,TerminatedCString,LocalFree,
+0050ca3c,11,TerminatedCString,LocalAlloc,
+0050ca4a,21,TerminatedCString,InterlockedDecrement,
+0050ca62,21,TerminatedCString,InterlockedIncrement,
+0050ca7a,13,TerminatedCString,VirtualQuery,
+0050ca8a,20,TerminatedCString,WideCharToMultiByte,
+0050caa0,21,TerminatedCString,SetCurrentDirectoryA,
+0050cab8,17,TerminatedCString,RemoveDirectoryA,
+0050cacc,20,TerminatedCString,MultiByteToWideChar,
+0050cae2,9,TerminatedCString,lstrlenA,
+0050caee,9,TerminatedCString,lstrcpyA,
+0050cafa,15,TerminatedCString,LoadLibraryExA,
+0050cb0c,16,TerminatedCString,GetThreadLocale,
+0050cb1e,16,TerminatedCString,GetStartupInfoA,
+0050cb30,19,TerminatedCString,GetModuleFileNameA,
+0050cb46,15,TerminatedCString,GetLocaleInfoA,
+0050cb58,13,TerminatedCString,GetLastError,
+0050cb68,21,TerminatedCString,GetCurrentDirectoryA,
+0050cb80,16,TerminatedCString,GetCommandLineA,
+0050cb92,12,TerminatedCString,FreeLibrary,
+0050cba0,12,TerminatedCString,ExitProcess,
+0050cbae,10,TerminatedCString,WriteFile,
+0050cbba,15,TerminatedCString,SetFilePointer,
+0050cbcc,13,TerminatedCString,SetEndOfFile,
+0050cbdc,10,TerminatedCString,RtlUnwind,
+0050cbe8,9,TerminatedCString,ReadFile,
+0050cbf4,15,TerminatedCString,RaiseException,
+0050cc06,13,TerminatedCString,GetStdHandle,
+0050cc16,12,TerminatedCString,GetFileSize,
+0050cc24,14,TerminatedCString,GetSystemTime,
+0050cc34,12,TerminatedCString,GetFileType,
+0050cc42,12,TerminatedCString,DeleteFileA,
+0050cc50,12,TerminatedCString,CreateFileA,
+0050cc5e,12,TerminatedCString,CloseHandle,
+0050cc6a,11,TerminatedCString,user32.dll,
+0050cc78,16,TerminatedCString,GetKeyboardType,
+0050cc8a,12,TerminatedCString,LoadStringA,
+0050cc98,12,TerminatedCString,MessageBoxA,
+0050cca4,13,TerminatedCString,advapi32.dll,
+0050ccb4,17,TerminatedCString,RegQueryValueExA,
+0050ccc8,14,TerminatedCString,RegOpenKeyExA,
+0050ccd8,12,TerminatedCString,RegCloseKey,
+0050cce4,13,TerminatedCString,oleaut32.dll,
+0050ccf4,20,TerminatedCString,SafeArrayPutElement,
+0050cd0a,20,TerminatedCString,SafeArrayPtrOfIndex,
+0050cd20,20,TerminatedCString,SafeArrayGetElement,
+0050cd36,22,TerminatedCString,SafeArrayUnaccessData,
+0050cd4e,20,TerminatedCString,SafeArrayAccessData,
+0050cd64,19,TerminatedCString,SafeArrayGetUBound,
+0050cd7a,19,TerminatedCString,SafeArrayGetLBound,
+0050cd90,16,TerminatedCString,SafeArrayCreate,
+0050cda2,20,TerminatedCString,VariantChangeTypeEx,
+0050cdb8,15,TerminatedCString,VariantCopyInd,
+0050cdca,13,TerminatedCString,VariantClear,
+0050cdda,13,TerminatedCString,SysStringLen,
+0050cdea,14,TerminatedCString,SysFreeString,
+0050cdfa,20,TerminatedCString,SysReAllocStringLen,
+0050ce10,18,TerminatedCString,SysAllocStringLen,
+0050ce22,13,TerminatedCString,kernel32.dll,
+0050ce32,12,TerminatedCString,TlsSetValue,
+0050ce40,12,TerminatedCString,TlsGetValue,
+0050ce4e,11,TerminatedCString,LocalAlloc,
+0050ce5c,17,TerminatedCString,GetModuleHandleA,
+0050ce70,19,TerminatedCString,GetModuleFileNameA,
+0050ce84,13,TerminatedCString,advapi32.dll,
+0050ce94,15,TerminatedCString,RegSetValueExA,
+0050cea6,17,TerminatedCString,RegQueryValueExA,
+0050ceba,17,TerminatedCString,RegQueryInfoKeyA,
+0050cece,14,TerminatedCString,RegOpenKeyExA,
+0050cede,12,TerminatedCString,RegFlushKey,
+0050ceec,14,TerminatedCString,RegEnumValueA,
+0050cefc,14,TerminatedCString,RegEnumKeyExA,
+0050cf0c,16,TerminatedCString,RegDeleteValueA,
+0050cf1e,16,TerminatedCString,RegCreateKeyExA,
+0050cf30,12,TerminatedCString,RegCloseKey,
+0050cf3e,13,TerminatedCString,GetUserNameA,
+0050cf4c,13,TerminatedCString,kernel32.dll,
+0050cf5c,9,TerminatedCString,lstrcpyA,
+0050cf68,9,TerminatedCString,lstrcmpA,
+0050cf74,27,TerminatedCString,WritePrivateProfileStringA,
+0050cf92,10,TerminatedCString,WriteFile,
+0050cf9e,20,TerminatedCString,WideCharToMultiByte,
+0050cfb4,20,TerminatedCString,WaitForSingleObject,
+0050cfca,13,TerminatedCString,VirtualQuery,
+0050cfda,13,TerminatedCString,VirtualAlloc,
+0050cfea,6,TerminatedCString,Sleep,
+0050cff2,15,TerminatedCString,SizeofResource,
+0050d004,16,TerminatedCString,SetVolumeLabelA,
+0050d016,16,TerminatedCString,SetThreadLocale,
+0050d028,15,TerminatedCString,SetFilePointer,
+0050d03a,9,TerminatedCString,SetEvent,
+0050d046,13,TerminatedCString,SetErrorMode,
+0050d056,13,TerminatedCString,SetEndOfFile,
+0050d066,12,TerminatedCString,SearchPathA,
+0050d074,13,TerminatedCString,ReleaseMutex,
+0050d084,9,TerminatedCString,ReadFile,
+0050d090,26,TerminatedCString,QueryPerformanceFrequency,
+0050d0ac,24,TerminatedCString,QueryPerformanceCounter,
+0050d0c6,17,TerminatedCString,OpenFileMappingA,
+0050d0da,20,TerminatedCString,MultiByteToWideChar,
+0050d0f0,7,TerminatedCString,MulDiv,
+0050d0fa,13,TerminatedCString,LockResource,
+0050d10a,13,TerminatedCString,LoadResource,
+0050d11a,13,TerminatedCString,LoadLibraryA,
+0050d12a,21,TerminatedCString,LeaveCriticalSection,
+0050d142,15,TerminatedCString,IsDBCSLeadByte,
+0050d154,26,TerminatedCString,InitializeCriticalSection,
+0050d170,13,TerminatedCString,GlobalUnlock,
+0050d180,11,TerminatedCString,GlobalSize,
+0050d18e,14,TerminatedCString,GlobalReAlloc,
+0050d19e,19,TerminatedCString,GlobalMemoryStatus,
+0050d1b4,13,TerminatedCString,GlobalHandle,
+0050d1c4,11,TerminatedCString,GlobalLock,
+0050d1d2,11,TerminatedCString,GlobalFree,
+0050d1e0,17,TerminatedCString,GlobalDeleteAtom,
+0050d1f4,12,TerminatedCString,GlobalAlloc,
+0050d202,15,TerminatedCString,GlobalAddAtomA,
+0050d214,21,TerminatedCString,GetWindowsDirectoryA,
+0050d22c,22,TerminatedCString,GetVolumeInformationA,
+0050d244,14,TerminatedCString,GetVersionExA,
+0050d254,11,TerminatedCString,GetVersion,
+0050d262,19,TerminatedCString,GetUserDefaultLCID,
+0050d278,13,TerminatedCString,GetTickCount,
+0050d288,16,TerminatedCString,GetThreadLocale,
+0050d29a,13,TerminatedCString,GetTempPathA,
+0050d2aa,17,TerminatedCString,GetTempFileNameA,
+0050d2be,14,TerminatedCString,GetSystemInfo,
+0050d2ce,20,TerminatedCString,GetSystemDirectoryA,
+0050d2e4,18,TerminatedCString,GetProfileStringA,
+0050d2f8,15,TerminatedCString,GetProcAddress,
+0050d30a,25,TerminatedCString,GetPrivateProfileStringA,
+0050d326,9,TerminatedCString,GetOEMCP,
+0050d332,17,TerminatedCString,GetNumberFormatA,
+0050d346,17,TerminatedCString,GetModuleHandleA,
+0050d35a,19,TerminatedCString,GetModuleFileNameA,
+0050d370,15,TerminatedCString,GetLocaleInfoA,
+0050d382,13,TerminatedCString,GetLocalTime,
+0050d392,13,TerminatedCString,GetLastError,
+0050d3a2,17,TerminatedCString,GetFullPathNameA,
+0050d3b6,12,TerminatedCString,GetFileTime,
+0050d3c4,19,TerminatedCString,GetFileAttributesA,
+0050d3da,24,TerminatedCString,GetEnvironmentVariableA,
+0050d3f4,14,TerminatedCString,GetDriveTypeA,
+0050d404,18,TerminatedCString,GetDiskFreeSpaceA,
+0050d418,15,TerminatedCString,GetDateFormatA,
+0050d42a,19,TerminatedCString,GetCurrentThreadId,
+0050d440,20,TerminatedCString,GetCurrentProcessId,
+0050d456,21,TerminatedCString,GetCurrentDirectoryA,
+0050d46e,19,TerminatedCString,GetCurrencyFormatA,
+0050d484,17,TerminatedCString,GetComputerNameA,
+0050d498,10,TerminatedCString,GetCPInfo,
+0050d4a4,7,TerminatedCString,GetACP,
+0050d4ae,13,TerminatedCString,FreeResource,
+0050d4be,21,TerminatedCString,InterlockedIncrement,
+0050d4d6,21,TerminatedCString,InterlockedDecrement,
+0050d4ee,12,TerminatedCString,FreeLibrary,
+0050d4fc,15,TerminatedCString,FormatMessageA,
+0050d50e,14,TerminatedCString,FindResourceA,
+0050d51e,14,TerminatedCString,FindNextFileA,
+0050d52e,15,TerminatedCString,FindFirstFileA,
+0050d540,10,TerminatedCString,FindClose,
+0050d54c,24,TerminatedCString,FileTimeToLocalFileTime,
+0050d566,22,TerminatedCString,FileTimeToDosDateTime,
+0050d57e,14,TerminatedCString,FatalAppExitA,
+0050d58e,18,TerminatedCString,EnumCalendarInfoA,
+0050d5a2,21,TerminatedCString,EnterCriticalSection,
+0050d5ba,12,TerminatedCString,DeleteFileA,
+0050d5c8,22,TerminatedCString,DeleteCriticalSection,
+0050d5e0,13,TerminatedCString,CreateThread,
+0050d5f0,13,TerminatedCString,CreateMutexA,
+0050d600,12,TerminatedCString,CreateFileA,
+0050d60e,13,TerminatedCString,CreateEventA,
+0050d61e,17,TerminatedCString,CreateDirectoryA,
+0050d632,15,TerminatedCString,CompareStringA,
+0050d644,12,TerminatedCString,CloseHandle,
+0050d650,12,TerminatedCString,version.dll,
+0050d65e,15,TerminatedCString,VerQueryValueA,
+0050d670,24,TerminatedCString,GetFileVersionInfoSizeA,
+0050d68a,20,TerminatedCString,GetFileVersionInfoA,
+0050d69e,10,TerminatedCString,gdi32.dll,
+0050d6aa,16,TerminatedCString,UnrealizeObject,
+0050d6bc,11,TerminatedCString,StretchBlt,
+0050d6ca,10,TerminatedCString,StartPage,
+0050d6d6,10,TerminatedCString,StartDocA,
+0050d6e2,15,TerminatedCString,SetWindowOrgEx,
+0050d6f4,19,TerminatedCString,SetWinMetaFileBits,
+0050d70a,17,TerminatedCString,SetViewportOrgEx,
+0050d71e,13,TerminatedCString,SetTextColor,
+0050d72e,18,TerminatedCString,SetStretchBltMode,
+0050d742,8,TerminatedCString,SetROP2,
+0050d74c,9,TerminatedCString,SetPixel,
+0050d758,11,TerminatedCString,SetMapMode,
+0050d766,19,TerminatedCString,SetEnhMetaFileBits,
+0050d77c,17,TerminatedCString,SetDIBColorTable,
+0050d790,14,TerminatedCString,SetBrushOrgEx,
+0050d7a0,10,TerminatedCString,SetBkMode,
+0050d7ac,11,TerminatedCString,SetBkColor,
+0050d7ba,13,TerminatedCString,SetAbortProc,
+0050d7ca,14,TerminatedCString,SelectPalette,
+0050d7da,13,TerminatedCString,SelectObject,
+0050d7ea,7,TerminatedCString,SaveDC,
+0050d7f4,10,TerminatedCString,RoundRect,
+0050d800,10,TerminatedCString,RestoreDC,
+0050d80c,10,TerminatedCString,Rectangle,
+0050d818,12,TerminatedCString,RectVisible,
+0050d826,15,TerminatedCString,RealizePalette,
+0050d838,9,TerminatedCString,Polyline,
+0050d844,8,TerminatedCString,Polygon,
+0050d84e,16,TerminatedCString,PlayEnhMetaFile,
+0050d860,7,TerminatedCString,PatBlt,
+0050d86a,9,TerminatedCString,MoveToEx,
+0050d876,8,TerminatedCString,MaskBlt,
+0050d880,7,TerminatedCString,LineTo,
+0050d88a,7,TerminatedCString,LPtoDP,
+0050d894,18,TerminatedCString,IntersectClipRect,
+0050d8a8,15,TerminatedCString,GetWindowOrgEx,
+0050d8ba,19,TerminatedCString,GetWinMetaFileBits,
+0050d8d0,16,TerminatedCString,GetTextMetricsA,
+0050d8e2,20,TerminatedCString,GetTextExtentPointA,
+0050d8f8,24,TerminatedCString,GetSystemPaletteEntries,
+0050d912,15,TerminatedCString,GetStockObject,
+0050d924,9,TerminatedCString,GetPixel,
+0050d930,18,TerminatedCString,GetPaletteEntries,
+0050d944,11,TerminatedCString,GetObjectA,
+0050d952,29,TerminatedCString,GetEnhMetaFilePaletteEntries,
+0050d972,21,TerminatedCString,GetEnhMetaFileHeader,
+0050d98a,27,TerminatedCString,GetEnhMetaFileDescriptionA,
+0050d9a8,19,TerminatedCString,GetEnhMetaFileBits,
+0050d9be,14,TerminatedCString,GetDeviceCaps,
+0050d9ce,10,TerminatedCString,GetDIBits,
+0050d9da,17,TerminatedCString,GetDIBColorTable,
+0050d9ee,11,TerminatedCString,GetDCOrgEx,
+0050d9fc,21,TerminatedCString,GetCurrentPositionEx,
+0050da14,11,TerminatedCString,GetClipBox,
+0050da22,14,TerminatedCString,GetBrushOrgEx,
+0050da32,14,TerminatedCString,GetBitmapBits,
+0050da42,12,TerminatedCString,ExtTextOutA,
+0050da50,13,TerminatedCString,ExtFloodFill,
+0050da60,16,TerminatedCString,ExcludeClipRect,
+0050da72,11,TerminatedCString,EnumFontsA,
+0050da80,20,TerminatedCString,EnumFontFamiliesExA,
+0050da96,8,TerminatedCString,EndPage,
+0050daa0,7,TerminatedCString,EndDoc,
+0050daaa,8,TerminatedCString,Ellipse,
+0050dab4,13,TerminatedCString,DeleteObject,
+0050dac4,18,TerminatedCString,DeleteEnhMetaFile,
+0050dad8,9,TerminatedCString,DeleteDC,
+0050dae4,17,TerminatedCString,CreateSolidBrush,
+0050daf8,14,TerminatedCString,CreateRectRgn,
+0050db08,18,TerminatedCString,CreatePenIndirect,
+0050db1c,14,TerminatedCString,CreatePalette,
+0050db2c,10,TerminatedCString,CreateICA,
+0050db38,22,TerminatedCString,CreateHalftonePalette,
+0050db50,20,TerminatedCString,CreateFontIndirectA,
+0050db66,19,TerminatedCString,CreateEnhMetaFileA,
+0050db7c,15,TerminatedCString,CreateDIBitmap,
+0050db8e,17,TerminatedCString,CreateDIBSection,
+0050dba2,10,TerminatedCString,CreateDCA,
+0050dbae,19,TerminatedCString,CreateCompatibleDC,
+0050dbc4,23,TerminatedCString,CreateCompatibleBitmap,
+0050dbde,20,TerminatedCString,CreateBrushIndirect,
+0050dbf4,13,TerminatedCString,CreateBitmap,
+0050dc04,17,TerminatedCString,CopyEnhMetaFileA,
+0050dc18,17,TerminatedCString,CloseEnhMetaFile,
+0050dc2c,7,TerminatedCString,BitBlt,
+0050dc34,11,TerminatedCString,user32.dll,
+0050dc42,16,TerminatedCString,WindowFromPoint,
+0050dc54,9,TerminatedCString,WinHelpA,
+0050dc60,12,TerminatedCString,WaitMessage,
+0050dc6e,13,TerminatedCString,UpdateWindow,
+0050dc7e,17,TerminatedCString,UnregisterClassA,
+0050dc92,20,TerminatedCString,UnhookWindowsHookEx,
+0050dca8,17,TerminatedCString,TranslateMessage,
+0050dcbc,21,TerminatedCString,TranslateMDISysAccel,
+0050dcd4,15,TerminatedCString,TrackPopupMenu,
+0050dce6,22,TerminatedCString,SystemParametersInfoA,
+0050dcfe,11,TerminatedCString,ShowWindow,
+0050dd0c,14,TerminatedCString,ShowScrollBar,
+0050dd1c,16,TerminatedCString,ShowOwnedPopups,
+0050dd2e,11,TerminatedCString,ShowCursor,
+0050dd3c,13,TerminatedCString,SetWindowRgn,
+0050dd4c,18,TerminatedCString,SetWindowsHookExA,
+0050dd60,15,TerminatedCString,SetWindowTextA,
+0050dd72,13,TerminatedCString,SetWindowPos,
+0050dd82,19,TerminatedCString,SetWindowPlacement,
+0050dd98,15,TerminatedCString,SetWindowLongA,
+0050ddaa,9,TerminatedCString,SetTimer,
+0050ddb6,15,TerminatedCString,SetScrollRange,
+0050ddc8,13,TerminatedCString,SetScrollPos,
+0050ddd8,14,TerminatedCString,SetScrollInfo,
+0050dde8,8,TerminatedCString,SetRect,
+0050ddf2,9,TerminatedCString,SetPropA,
+0050ddfe,17,TerminatedCString,SetMenuItemInfoA,
+0050de12,8,TerminatedCString,SetMenu,
+0050de1c,17,TerminatedCString,SetKeyboardState,
+0050de30,20,TerminatedCString,SetForegroundWindow,
+0050de46,9,TerminatedCString,SetFocus,
+0050de52,10,TerminatedCString,SetCursor,
+0050de5e,17,TerminatedCString,SetClipboardData,
+0050de72,11,TerminatedCString,SetCapture,
+0050de80,16,TerminatedCString,SetActiveWindow,
+0050de92,13,TerminatedCString,SendMessageA,
+0050dea2,13,TerminatedCString,ScrollWindow,
+0050deb2,15,TerminatedCString,ScreenToClient,
+0050dec4,12,TerminatedCString,RemovePropA,
+0050ded2,11,TerminatedCString,RemoveMenu,
+0050dee0,10,TerminatedCString,ReleaseDC,
+0050deec,15,TerminatedCString,ReleaseCapture,
+0050defe,23,TerminatedCString,RegisterWindowMessageA,
+0050df18,25,TerminatedCString,RegisterClipboardFormatA,
+0050df34,15,TerminatedCString,RegisterClassA,
+0050df46,13,TerminatedCString,RedrawWindow,
+0050df56,9,TerminatedCString,PtInRect,
+0050df62,16,TerminatedCString,PostQuitMessage,
+0050df74,13,TerminatedCString,PostMessageA,
+0050df84,13,TerminatedCString,PeekMessageA,
+0050df94,14,TerminatedCString,OpenClipboard,
+0050dfa4,11,TerminatedCString,OffsetRect,
+0050dfb2,15,TerminatedCString,OemToCharBuffA,
+0050dfc4,11,TerminatedCString,OemToCharA,
+0050dfd2,12,TerminatedCString,MessageBoxA,
+0050dfe0,12,TerminatedCString,MessageBeep,
+0050dfee,16,TerminatedCString,MapWindowPoints,
+0050e000,15,TerminatedCString,MapVirtualKeyA,
+0050e012,12,TerminatedCString,LoadStringA,
+0050e020,10,TerminatedCString,LoadIconA,
+0050e02c,12,TerminatedCString,LoadCursorA,
+0050e03a,12,TerminatedCString,LoadBitmapA,
+0050e048,10,TerminatedCString,KillTimer,
+0050e054,9,TerminatedCString,IsZoomed,
+0050e060,16,TerminatedCString,IsWindowVisible,
+0050e072,16,TerminatedCString,IsWindowEnabled,
+0050e084,9,TerminatedCString,IsWindow,
+0050e090,12,TerminatedCString,IsRectEmpty,
+0050e09e,9,TerminatedCString,IsIconic,
+0050e0aa,17,TerminatedCString,IsDialogMessageA,
+0050e0be,8,TerminatedCString,IsChild,
+0050e0c8,20,TerminatedCString,IsCharAlphaNumericA,
+0050e0de,13,TerminatedCString,IsCharAlphaA,
+0050e0ee,15,TerminatedCString,InvalidateRect,
+0050e100,14,TerminatedCString,IntersectRect,
+0050e110,16,TerminatedCString,InsertMenuItemA,
+0050e122,12,TerminatedCString,InsertMenuA,
+0050e130,12,TerminatedCString,InflateRect,
+0050e13e,25,TerminatedCString,GetWindowThreadProcessId,
+0050e15a,15,TerminatedCString,GetWindowTextA,
+0050e16c,13,TerminatedCString,GetWindowRgn,
+0050e17c,14,TerminatedCString,GetWindowRect,
+0050e18c,19,TerminatedCString,GetWindowPlacement,
+0050e1a2,15,TerminatedCString,GetWindowLongA,
+0050e1b4,12,TerminatedCString,GetWindowDC,
+0050e1c2,14,TerminatedCString,GetUpdateRect,
+0050e1d2,13,TerminatedCString,GetTopWindow,
+0050e1e2,17,TerminatedCString,GetSystemMetrics,
+0050e1f6,14,TerminatedCString,GetSystemMenu,
+0050e206,12,TerminatedCString,GetSysColor,
+0050e214,11,TerminatedCString,GetSubMenu,
+0050e222,15,TerminatedCString,GetScrollRange,
+0050e234,13,TerminatedCString,GetScrollPos,
+0050e244,14,TerminatedCString,GetScrollInfo,
+0050e254,9,TerminatedCString,GetPropA,
+0050e260,10,TerminatedCString,GetParent,
+0050e26c,10,TerminatedCString,GetWindow,
+0050e278,15,TerminatedCString,GetMessageTime,
+0050e28a,15,TerminatedCString,GetMenuStringA,
+0050e29c,13,TerminatedCString,GetMenuState,
+0050e2ac,17,TerminatedCString,GetMenuItemInfoA,
+0050e2c0,14,TerminatedCString,GetMenuItemID,
+0050e2d0,17,TerminatedCString,GetMenuItemCount,
+0050e2e4,8,TerminatedCString,GetMenu,
+0050e2ee,19,TerminatedCString,GetLastActivePopup,
+0050e304,17,TerminatedCString,GetKeyboardState,
+0050e318,22,TerminatedCString,GetKeyboardLayoutList,
+0050e330,18,TerminatedCString,GetKeyboardLayout,
+0050e344,12,TerminatedCString,GetKeyState,
+0050e352,16,TerminatedCString,GetKeyNameTextA,
+0050e364,12,TerminatedCString,GetIconInfo,
+0050e372,20,TerminatedCString,GetForegroundWindow,
+0050e388,9,TerminatedCString,GetFocus,
+0050e394,11,TerminatedCString,GetDlgItem,
+0050e3a2,17,TerminatedCString,GetDesktopWindow,
+0050e3b6,8,TerminatedCString,GetDCEx,
+0050e3c0,6,TerminatedCString,GetDC,
+0050e3c8,13,TerminatedCString,GetCursorPos,
+0050e3d8,10,TerminatedCString,GetCursor,
+0050e3e4,17,TerminatedCString,GetClipboardData,
+0050e3f8,14,TerminatedCString,GetClientRect,
+0050e408,14,TerminatedCString,GetClassInfoA,
+0050e418,11,TerminatedCString,GetCapture,
+0050e426,16,TerminatedCString,GetActiveWindow,
+0050e438,10,TerminatedCString,FrameRect,
+0050e444,12,TerminatedCString,FindWindowA,
+0050e452,9,TerminatedCString,FillRect,
+0050e45e,10,TerminatedCString,EqualRect,
+0050e46a,12,TerminatedCString,EnumWindows,
+0050e478,18,TerminatedCString,EnumThreadWindows,
+0050e48c,21,TerminatedCString,EnumDisplaySettingsA,
+0050e4a4,21,TerminatedCString,EnumClipboardFormats,
+0050e4bc,9,TerminatedCString,EndPaint,
+0050e4c8,13,TerminatedCString,EnableWindow,
+0050e4d8,16,TerminatedCString,EnableScrollBar,
+0050e4ea,15,TerminatedCString,EnableMenuItem,
+0050e4fc,15,TerminatedCString,EmptyClipboard,
+0050e50e,12,TerminatedCString,DrawTextExA,
+0050e51c,10,TerminatedCString,DrawTextA,
+0050e528,12,TerminatedCString,DrawMenuBar,
+0050e536,9,TerminatedCString,DrawIcon,
+0050e542,17,TerminatedCString,DrawFrameControl,
+0050e556,14,TerminatedCString,DrawFocusRect,
+0050e566,9,TerminatedCString,DrawEdge,
+0050e572,17,TerminatedCString,DispatchMessageA,
+0050e586,14,TerminatedCString,DestroyWindow,
+0050e596,12,TerminatedCString,DestroyMenu,
+0050e5a4,12,TerminatedCString,DestroyIcon,
+0050e5b2,14,TerminatedCString,DestroyCursor,
+0050e5c2,11,TerminatedCString,DeleteMenu,
+0050e5d0,15,TerminatedCString,DefWindowProcA,
+0050e5e2,17,TerminatedCString,DefMDIChildProcA,
+0050e5f6,14,TerminatedCString,DefFrameProcA,
+0050e606,16,TerminatedCString,CreateWindowExA,
+0050e618,16,TerminatedCString,CreatePopupMenu,
+0050e62a,11,TerminatedCString,CreateMenu,
+0050e638,11,TerminatedCString,CreateIcon,
+0050e646,15,TerminatedCString,CloseClipboard,
+0050e658,15,TerminatedCString,ClientToScreen,
+0050e66a,14,TerminatedCString,CheckMenuItem,
+0050e67a,16,TerminatedCString,CallWindowProcA,
+0050e68c,15,TerminatedCString,CallNextHookEx,
+0050e69e,11,TerminatedCString,BeginPaint,
+0050e6ac,15,TerminatedCString,CharLowerBuffA,
+0050e6be,11,TerminatedCString,CharLowerA,
+0050e6cc,15,TerminatedCString,CharUpperBuffA,
+0050e6de,15,TerminatedCString,CharToOemBuffA,
+0050e6f0,11,TerminatedCString,CharToOemA,
+0050e6fe,19,TerminatedCString,AdjustWindowRectEx,
+0050e714,23,TerminatedCString,ActivateKeyboardLayout,
+0050e72c,10,TerminatedCString,ole32.dll,
+0050e738,22,TerminatedCString,CreateStreamOnHGlobal,
+0050e750,14,TerminatedCString,IsAccelerator,
+0050e760,8,TerminatedCString,OleDraw,
+0050e76a,21,TerminatedCString,OleSetMenuDescriptor,
+0050e782,17,TerminatedCString,CoCreateInstance,
+0050e796,17,TerminatedCString,CoGetClassObject,
+0050e7aa,15,TerminatedCString,CoUninitialize,
+0050e7bc,13,TerminatedCString,CoInitialize,
+0050e7cc,12,TerminatedCString,IsEqualGUID,
+0050e7d8,13,TerminatedCString,oleaut32.dll,
+0050e7e8,13,TerminatedCString,GetErrorInfo,
+0050e7f8,14,TerminatedCString,SysFreeString,
+0050e806,13,TerminatedCString,comctl32.dll,
+0050e816,23,TerminatedCString,ImageList_GetImageInfo,
+0050e830,22,TerminatedCString,ImageList_SetIconSize,
+0050e848,22,TerminatedCString,ImageList_GetIconSize,
+0050e860,15,TerminatedCString,ImageList_Read,
+0050e872,23,TerminatedCString,ImageList_GetDragImage,
+0050e88c,25,TerminatedCString,ImageList_DragShowNolock,
+0050e8a8,29,TerminatedCString,ImageList_SetDragCursorImage,
+0050e8c8,19,TerminatedCString,ImageList_DragMove,
+0050e8de,20,TerminatedCString,ImageList_DragLeave,
+0050e8f4,20,TerminatedCString,ImageList_DragEnter,
+0050e90a,18,TerminatedCString,ImageList_EndDrag,
+0050e91e,20,TerminatedCString,ImageList_BeginDrag,
+0050e934,17,TerminatedCString,ImageList_Remove,
+0050e948,17,TerminatedCString,ImageList_DrawEx,
+0050e95c,18,TerminatedCString,ImageList_Replace,
+0050e970,15,TerminatedCString,ImageList_Draw,
+0050e982,21,TerminatedCString,ImageList_GetBkColor,
+0050e99a,21,TerminatedCString,ImageList_SetBkColor,
+0050e9b2,22,TerminatedCString,ImageList_ReplaceIcon,
+0050e9ca,14,TerminatedCString,ImageList_Add,
+0050e9da,24,TerminatedCString,ImageList_GetImageCount,
+0050e9f4,18,TerminatedCString,ImageList_Destroy,
+0050ea08,17,TerminatedCString,ImageList_Create,
+0050ea1c,19,TerminatedCString,InitCommonControls,
+0050ea30,13,TerminatedCString,winspool.drv,
+0050ea40,13,TerminatedCString,OpenPrinterA,
+0050ea50,14,TerminatedCString,EnumPrintersA,
+0050ea60,20,TerminatedCString,DocumentPropertiesA,
+0050ea76,13,TerminatedCString,ClosePrinter,
+0050ea84,13,TerminatedCString,comdlg32.dll,
+0050ea94,10,TerminatedCString,PrintDlgA,
+0050eaa0,17,TerminatedCString,GetSaveFileNameA,
+0050eab4,17,TerminatedCString,GetOpenFileNameA,
+0050eac6,12,TerminatedCString,shell32.dll,
+0050ead4,14,TerminatedCString,ShellExecuteA,
+0050eae2,10,TerminatedCString,winmm.dll,
+0050eaee,18,TerminatedCString,waveOutGetNumDevs,
+0050eb02,19,TerminatedCString,waveOutGetDevCapsA,
+0050eb18,17,TerminatedCString,waveInGetNumDevs,
+0050eb2c,18,TerminatedCString,waveInGetDevCapsA,
+0050eb40,16,TerminatedCString,mixerGetNumDevs,
+0050eb52,17,TerminatedCString,mixerGetDevCapsA,
+0050eb66,18,TerminatedCString,midiOutGetNumDevs,
+0050eb7a,19,TerminatedCString,midiOutGetDevCapsA,
+0050eb90,17,TerminatedCString,midiInGetNumDevs,
+0050eba4,18,TerminatedCString,midiInGetDevCapsA,
+0050ebb8,16,TerminatedCString,mciSendCommandA,
+0050ebca,19,TerminatedCString,mciGetErrorStringA,
+0050ebe0,10,TerminatedCString,joyGetPos,
+0050ebec,14,TerminatedCString,joyGetNumDevs,
+0050ebfc,15,TerminatedCString,joyGetDevCapsA,
+0050ec0e,14,TerminatedCString,auxGetNumDevs,
+0050ec1e,15,TerminatedCString,auxGetDevCapsA,
+0050ec2e,13,TerminatedCString,kernel32.dll,
+0052f548,26,PascalUnicode,[0] No Error,
+0052f562,2,PascalUnicode,,
+0052f564,2,PascalUnicode,,
+0052f566,2,PascalUnicode,,
+0052f568,68,PascalUnicode,[10004] Interrupted function call,
+0052f5ac,2,PascalUnicode,,
+0052f5ae,2,PascalUnicode,,
+0052f5b0,2,PascalUnicode,,
+0052f5b2,2,PascalUnicode,,
+0052f5b4,48,PascalUnicode,[10009] Bad file number,
+0052f5e4,2,PascalUnicode,,
+0052f5e6,2,PascalUnicode,,
+0052f5e8,2,PascalUnicode,,
+0052f5ea,54,PascalUnicode,[10013] Permission denied.,
+0052f620,40,PascalUnicode,[10014] Bad address,
+0052f648,2,PascalUnicode,,
+0052f64c,2,PascalUnicode,,
+0052f64e,2,PascalUnicode,,
+0052f650,2,PascalUnicode,,
+0052f652,2,PascalUnicode,,
+0052f654,2,PascalUnicode,,
+0052f656,2,PascalUnicode,,
+0052f658,50,PascalUnicode,[10022] Invalid argument,
+0052f68a,2,PascalUnicode,,
+0052f68c,56,PascalUnicode,[10024] Too many open files,
+0052f6c4,2,PascalUnicode,,
+0052f6c6,2,PascalUnicode,,
+0052f6c8,2,PascalUnicode,,
+0052f6ca,2,PascalUnicode,,
+0052f6cc,2,PascalUnicode,,
+0052f6ce,2,PascalUnicode,,
+0052f6d0,2,PascalUnicode,,
+0052f6d4,2,PascalUnicode,,
+0052f6d6,2,PascalUnicode,,
+0052f6d8,2,PascalUnicode,,
+0052f6da,86,PascalUnicode,[10035] Resource temporarily not available,
+0052f730,68,PascalUnicode,[10036] Operation now in progress,
+0052f774,76,PascalUnicode,[10037] Operation already in progress,
+0052f7c0,78,PascalUnicode,[10038] Socket operation on non-socket,
+0052f80e,74,PascalUnicode,[10039] Destination address required,
+0052f858,50,PascalUnicode,[10040] Message too long,
+0052f88a,78,PascalUnicode,[10041] Protocol wrong type for socket,
+0052f8d8,56,PascalUnicode,[10042] Bad protocol option,
+0052f910,62,PascalUnicode,[10043] Protocol not supported,
+0052f94e,68,PascalUnicode,[10044] Socket type not supported,
+0052f992,64,PascalUnicode,[10045] Operation not supported,
+0052f9d2,76,PascalUnicode,[10046] Protocol family not supported,
+0052fa1e,112,PascalUnicode,[10047] Address family not supported by protocol family,
+0052fa90,62,PascalUnicode,[10048] Address already in use,
+0052face,80,PascalUnicode,[10049] Cannot assign requested address,
+0052fb1e,48,PascalUnicode,[10050] Network is down,
+0052fb4e,62,PascalUnicode,[10051] Network is unreachable,
+0052fb8c,88,PascalUnicode,[10052] Network dropped connection or reset,
+0052fbe4,82,PascalUnicode,[10053] Software caused connection abort,
+0052fc36,66,PascalUnicode,[10054] Connection reset by peer,
+0052fc78,68,PascalUnicode,[10055] No buffer space available,
+0052fcbc,72,PascalUnicode,[10056] Socket is already connected,
+0052fd04,64,PascalUnicode,[10057] Socket is not connected,
+0052fd44,82,PascalUnicode,[10058] Can't send after socket shutdown,
+0052fd96,84,PascalUnicode,"[10059] Too many references, can't splice",
+0052fdea,58,PascalUnicode,[10060] Connection timed out,
+0052fe24,54,PascalUnicode,[10061] Connection refused,
+0052fe5a,84,PascalUnicode,[10062] Too many levels of symbolic links,
+0052feae,54,PascalUnicode,[10063] File name too long,
+0052fee4,42,PascalUnicode,[10064] Host is down,
+0052ff0e,50,PascalUnicode,[10065] No Route to Host,
+0052ff40,56,PascalUnicode,[10066] Directory not empty,
+0052ff78,54,PascalUnicode,[10067] Too many processes,
+0052ffae,46,PascalUnicode,[10068] Too many users,
+0052ffdc,56,PascalUnicode,[10069] Disc Quota Exceeded,
+00530014,60,PascalUnicode,[10070] Stale NFS file handle,
+00530050,84,PascalUnicode,[10071] Too many levels of remote in path,
+005300a4,2,PascalUnicode,,
+005300a6,2,PascalUnicode,,
+005300a8,2,PascalUnicode,,
+005300aa,2,PascalUnicode,,
+005300ac,2,PascalUnicode,,
+005300ae,2,PascalUnicode,,
+005300b0,2,PascalUnicode,,
+005300b2,2,PascalUnicode,,
+005300b4,2,PascalUnicode,,
+005300b6,2,PascalUnicode,,
+005300b8,2,PascalUnicode,,
+005300ba,2,PascalUnicode,,
+005300bc,2,PascalUnicode,,
+005300be,2,PascalUnicode,,
+005300c0,2,PascalUnicode,,
+005300c2,2,PascalUnicode,,
+005300c4,2,PascalUnicode,,
+005300c6,2,PascalUnicode,,
+005300c8,2,PascalUnicode,,
+005300ca,82,PascalUnicode,[10091] Network subsystem is unavailable,
+0053011c,82,PascalUnicode,[10092] WINSOCK DLL Version out of range,
+0053016e,100,PascalUnicode,[10093] Successful WSAStartup() not yet performed,
+005301d2,76,PascalUnicode,[10094] Graceful shutdown in progress,
+0053021e,2,PascalUnicode,,
+00530220,2,PascalUnicode,,
+00530222,2,PascalUnicode,,
+00530224,2,PascalUnicode,,
+00530226,2,PascalUnicode,,
+00530228,2,PascalUnicode,,
+0053022a,2,PascalUnicode,,
+0053022c,2,PascalUnicode,,
+0053022e,2,PascalUnicode,,
+00530230,2,PascalUnicode,,
+00530232,46,PascalUnicode,[11001] Host not found,
+00530260,82,PascalUnicode,[11002] Non-Authoritative Host not found,
+005302b2,114,PascalUnicode,"[11003] Non-Recoverable errors: FORMERR, REFUSED, NOTIMP",
+00530324,106,PascalUnicode,"[11004] Valid name, no data record of requested type",
+0053038e,2,PascalUnicode,,
+00530390,2,PascalUnicode,,
+00530392,2,PascalUnicode,,
+00530394,6,PascalUnicode,OK,
+0053039a,20,PascalUnicode,Annuleren,
+005303ae,22,PascalUnicode,Af&drukken,
+005303c4,32,PascalUnicode,Alles &Markeren,
+005303e4,36,PascalUnicode,Alles &Demarkeren,
+00530408,16,PascalUnicode,&Acties,
+00530418,30,PascalUnicode,&Eigenschappen,
+00530436,20,PascalUnicode,Help (F1),
+0053044a,36,PascalUnicode,Sluiten (Ctrl-F4),
+0053046e,20,PascalUnicode,Toevoegen,
+00530482,24,PascalUnicode,Verwijderen,
+0053049a,18,PascalUnicode,Wijzigen,
+005304ac,14,PascalUnicode,Vorige,
+005304ba,18,PascalUnicode,Volgende,
+005304cc,36,PascalUnicode,Alles &Demarkeren,
+005304f0,14,PascalUnicode,Openen,
+00530500,16,PascalUnicode,Opslaan,
+00530510,42,PascalUnicode,Printer instellingen,
+0053053a,20,PascalUnicode,Standaard,
+0053054e,14,PascalUnicode,Zoeken,
+0053055c,2,PascalUnicode,,
+0053055e,2,PascalUnicode,,
+00530560,2,PascalUnicode,,
+00530562,2,PascalUnicode,,
+00530564,2,PascalUnicode,,
+00530566,2,PascalUnicode,,
+00530568,2,PascalUnicode,,
+0053056a,2,PascalUnicode,,
+0053056c,2,PascalUnicode,,
+0053056e,2,PascalUnicode,,
+00530570,2,PascalUnicode,,
+00530572,2,PascalUnicode,,
+00530574,2,PascalUnicode,,
+00530576,2,PascalUnicode,,
+00530578,2,PascalUnicode,,
+0053057a,2,PascalUnicode,,
+0053057c,2,PascalUnicode,,
+0053057e,2,PascalUnicode,,
+00530580,2,PascalUnicode,,
+00530582,2,PascalUnicode,,
+00530584,40,PascalUnicode,Operation timed out,
+005305ac,56,PascalUnicode,Operation has been canceled,
+005305e4,56,PascalUnicode,Server property is required,
+0053061c,48,PascalUnicode,Invalid Winsock version,
+0053064c,56,PascalUnicode,Error resolving remote host,
+00530684,50,PascalUnicode,Service name is required,
+005306b6,46,PascalUnicode,Proxy port is required,
+005306e4,24,PascalUnicode,Invalid URL,
+005306fc,80,PascalUnicode,You have to connect to the server first,
+0053074c,30,PascalUnicode,Server is busy,
+0053076a,44,PascalUnicode,Function %s not found,
+00530796,44,PascalUnicode,Winsock is not loaded,
+005307c2,36,PascalUnicode,Winsock not found,
+005307e6,2,PascalUnicode,,
+005307e8,2,PascalUnicode,,
+005307ea,2,PascalUnicode,,
+005307ec,2,PascalUnicode,,
+005307ee,2,PascalUnicode,,
+005307f0,2,PascalUnicode,,
+005307f2,2,PascalUnicode,,
+005307f4,2,PascalUnicode,,
+005307f6,2,PascalUnicode,,
+005307f8,2,PascalUnicode,,
+005307fa,2,PascalUnicode,,
+005307fc,2,PascalUnicode,,
+005307fe,2,PascalUnicode,,
+00530800,2,PascalUnicode,,
+00530802,2,PascalUnicode,,
+00530804,2,PascalUnicode,,
+00530806,2,PascalUnicode,,
+00530808,2,PascalUnicode,,
+0053080a,2,PascalUnicode,,
+0053080c,2,PascalUnicode,,
+0053080e,2,PascalUnicode,,
+00530810,2,PascalUnicode,,
+00530812,2,PascalUnicode,,
+00530814,68,PascalUnicode,The address of sender is required,
+00530858,100,PascalUnicode,"At least one Recipient, CC or BCC must be entered",
+005308bc,76,PascalUnicode,MailMessage property must be assigned,
+00530908,60,PascalUnicode,UserName property is required,
+00530944,60,PascalUnicode,Password property is required,
+00530980,36,PascalUnicode,IDs are different,
+005309a4,86,PascalUnicode,This is a multipart message in MIME format,
+005309fa,54,PascalUnicode,Unable to retrieve headers,
+00530a30,74,PascalUnicode,Missing required field: Content-Type,
+00530a7a,58,PascalUnicode,Cannot find closing boundary,
+00530ab4,42,PascalUnicode,Cannot find boundary,
+00530ade,60,PascalUnicode,Error decoding the attachment,
+00530b1a,120,PascalUnicode,"Unable to execute attachment #%d
+because file name is blank",
+00530b92,84,PascalUnicode,Error executing ShellExec.  Error code %d,
+00530be6,68,PascalUnicode,Article property must be assigned,
+00530c2a,58,PascalUnicode,Newsgroup header is required,
+00530c64,54,PascalUnicode,Subject header is required,
+00530c9a,2,PascalUnicode,,
+00530c9c,2,PascalUnicode,,
+00530c9e,2,PascalUnicode,,
+00530ca0,38,PascalUnicode,Online Helpdesk %s,
+00530cc6,118,PascalUnicode,Een overzicht op Internet van veelgestelde vragen over %s.,
+00530d3c,24,PascalUnicode,Online Shop,
+00530d54,70,PascalUnicode,De Davilex-winkel op het Internet.,
+00530d9a,2,PascalUnicode,,
+00530d9c,2,PascalUnicode,,
+00530d9e,2,PascalUnicode,,
+00530da0,2,PascalUnicode,,
+00530da2,2,PascalUnicode,,
+00530da4,2,PascalUnicode,,
+00530da6,2,PascalUnicode,,
+00530da8,2,PascalUnicode,,
+00530daa,2,PascalUnicode,,
+00530dac,2,PascalUnicode,,
+00530dae,2,PascalUnicode,,
+00530db0,2,PascalUnicode,,
+00530dbc,102,PascalUnicode,"Helpdeskrapport weergeven, afdrukken en verzenden.",
+00530e22,62,PascalUnicode,Geen Internetbrowser gevonden.,
+00530e60,30,PascalUnicode,Davilex Online,
+00530e7e,106,PascalUnicode,Informatie op het Internet over Davilex programma's.,
+00530ee8,46,PascalUnicode,http://www.davilex.nl/,
+00530f16,6,PascalUnicode,NL,
+00530f1c,20,PascalUnicode,%s update,
+00530f30,54,PascalUnicode,Update installeren voor %s,
+00530f66,30,PascalUnicode,Helpbestand %s,
+00530f84,152,PascalUnicode,Raadpleeg het helpbestand voor uitleg over alle functies van het programma.,
+0053101c,22,PascalUnicode,LeesMij %s,
+00531032,158,PascalUnicode,Raadpleeg het 'leesmij'-bestand voor de laatste informatie over het programma.,
+005310d0,36,PascalUnicode,%s de-installeren,
+005310f4,86,PascalUnicode,Het programma verwijderen van uw computer.,
+0053114a,32,PascalUnicode,Online Helpdesk,
+0053116a,148,PascalUnicode,Een overzicht op Internet van veelgestelde vragen over Davilex-producten.,
+00531220,50,PascalUnicode,Uw opdracht is verwerkt.,
+00531252,90,PascalUnicode,Het verzenden van uw opdacht is niet gelukt.,
+005312ac,126,PascalUnicode,"Geef minimaal één onderwerp aan, waarin u geïnteresseerd bent.",
+0053132a,72,PascalUnicode,Service kan niet worden verwijderd.,
+00531372,70,PascalUnicode,Service kan niet worden afgedrukt.,
+005313b8,34,PascalUnicode,Probleemoplosser,
+005313da,178,PascalUnicode,De probleemoplosser loodst u langs de meest efficiënte manier om problemen op te lossen.,
+0053148c,28,PascalUnicode,Online Update,
+005314a8,140,PascalUnicode,Download de meest recente versie van uw programma's van het Internet.,
+00531534,34,PascalUnicode,Online Update %s,
+00531556,82,PascalUnicode,Download de meest recente versie van %s.,
+005315a8,30,PascalUnicode,Adreswijziging,
+005315c6,148,PascalUnicode,Verstuur uw adreswijziging per e-mail naar de klantenservice van Davilex.,
+0053165a,34,PascalUnicode,Davilex E-Nieuws,
+0053167c,102,PascalUnicode,Abonneer u op de e-mail nieuwsservice van Davilex.,
+005316e2,38,PascalUnicode,Helpdeskrapport %s,
+00531728,64,PascalUnicode,De adreswijziging is verzonden.,
+00531768,104,PascalUnicode,Het verzenden van de adreswijziging is niet gelukt.,
+005317d0,134,PascalUnicode,Er is een fout opgetreden bij het afdrukken van de adreswijziging.,
+00531856,30,PascalUnicode,Adreswijziging,
+00531874,66,PascalUnicode,Stuur of fax dit formulier naar:,
+005318b6,40,PascalUnicode,Davilex Software bv,
+005318de,24,PascalUnicode,Postbus 257,
+005318f6,38,PascalUnicode,6660 AG Elst (Gld),
+0053191c,32,PascalUnicode,(0481) 37 84 94,
+0053193c,38,PascalUnicode,Oude adresgegevens,
+00531962,30,PascalUnicode,Klantennummer:,
+00531980,18,PascalUnicode,Postcode,
+00531992,22,PascalUnicode,Huisnummer,
+005319a8,14,PascalUnicode,Straat,
+005319b6,14,PascalUnicode,Plaats,
+005319c4,10,PascalUnicode,Land,
+005319f0,100,PascalUnicode,Er moet minstens één onderdeel geselecteerd zijn.,
+00531a54,46,PascalUnicode,Selecteer deze alsnog.,
+00531a82,30,PascalUnicode,Unhandled case,
+00531aa0,90,PascalUnicode,Onjuiste afsluiting van de Probleemoplosser.,
+00531afa,74,PascalUnicode,Plaats een lege diskette in drive %s,
+00531b44,48,PascalUnicode,Dit bestand bestaat al.,
+00531b74,30,PascalUnicode,Overschrijven?,
+00531b92,102,PascalUnicode,Uw PC kan geen verbinding maken met Davilex Online,
+00531bf8,166,PascalUnicode,http://www.davilex.nl/cgi-davilex/select/fileopen.cgi?open_bestand=iupdate2_nl.dat,
+00531c9e,48,PascalUnicode,Geen updates gemarkeerd,
+00531cce,104,PascalUnicode,1 update gemarkeerd. Totale download-grootte: %d kB,
+00531d36,108,PascalUnicode,%d updates gemarkeerd. Totale download-grootte: %d kB,
+00531da2,86,PascalUnicode,Internal error: Unknown status for updates,
+00531df8,62,PascalUnicode,Internal error: Unhandled case,
+00531e36,42,PascalUnicode,adresinfo@davilex.nl,
+00531e60,50,PascalUnicode,Versturen adreswijziging,
+00531eb4,112,PascalUnicode,Het Helpdeskrapport is niet opgeslagen voor verzending.,
+00531f24,40,PascalUnicode,helpdesk@davilex.nl,
+00531f4c,68,PascalUnicode,Het helpdeskrapport is verzonden.,
+00531f90,108,PascalUnicode,Het verzenden van het helpdeskrapport is niet gelukt.,
+00531ffc,466,PascalUnicode,LET OP : u staat op het punt een helpdeskrapport via e-mail te versturen. De Davilex Helpdesk zal het door u opgegeven e-mailadres gebruiken om met u te communiceren.Weet u zeker dat het door u opgegeven e-mailadres '%s' correct is?,
+005321ce,170,PascalUnicode,Het Helpdeskrapport is niet verzonden omdat het ZIP-bestand niet gemaakt kon worden.,
+00532278,222,PascalUnicode,Probeer daarna in %s of de gevonden oplossing werkt. Het is daarvoor niet nodig om Davi-Service af te sluiten.,
+00532356,136,PascalUnicode,Klik op 'Voltooien' om het helpdeskrapport per e-mail te verzenden.,
+005323de,72,PascalUnicode,Controleer of de printer aan staat.,
+00532426,116,PascalUnicode,Klik op 'Voltooien' om het helpdeskrapport af te drukken.,
+0053249a,78,PascalUnicode,Plaats een lege diskette in station A:,
+005324e8,136,PascalUnicode,Klik op 'Voltooien' om het helpdeskrapport op te slaan op diskette.,
+00532570,70,PascalUnicode,Beschrijf wat u wilde &doen in %s.,
+005325b6,206,PascalUnicode,Online Update maakt verbinding met het Internet om te controleren of er een nieuwere versie is van %s.,
+00532684,110,PascalUnicode,De omschrijving van het probleem is nog niet ingevuld.,
+005326f2,40,PascalUnicode,Vul deze alsnog in.,
+0053273c,86,PascalUnicode,De service '%s' kon niet afgedrukt worden.,
+00532792,66,PascalUnicode,"Ongeldig type service item: ""%s""",
+005327d4,104,PascalUnicode,Selecteer een pictogram om de beschrijving te zien.,
+0053283c,130,PascalUnicode,www.davilex.nl/cgi-davilex/frames/produkt_inlog.cgi?set=helpdesk,
+005328be,122,PascalUnicode,www.davilex.nl/cgi-davilex/frames/produkt_inlog.cgi?set=shop,
+00532938,50,PascalUnicode,Alle bestanden (*.*)|*.*,
+0053296a,16,PascalUnicode,Bijlage,
+0053297a,18,PascalUnicode,Bijlagen,
+0053298c,150,PascalUnicode,Er is een fout opgetreden waardoor het rapport misschien niet volledig is.,
+00532a22,88,PascalUnicode,Fout bij het laden van het helpdeskrapport.,
+00532a7a,66,PascalUnicode,Zoektekst '%s' is niet gevonden.,
+00532abc,134,PascalUnicode,Er is een fout opgetreden bij het printen van het Helpdeskrapport.,
+00532b42,122,PascalUnicode,Er is een fout opgetreden bij het maken van het ZIP-bestand.,
+00532bbc,76,PascalUnicode,Bestand kon niet worden overschreven.,
+00532c08,52,PascalUnicode,ZIP-bestand (*.zip)|*.ZIP,
+00532c3c,102,PascalUnicode,Het Helpdeskrapport is opgeslagen voor verzending.,
+00532cc4,60,PascalUnicode,OLE control activation failed,
+00532d00,86,PascalUnicode,Could not obtain OLE control window handle,
+00532d56,76,PascalUnicode,License information for %s is invalid,
+00532da2,162,PascalUnicode,License information for %s not found. You cannot use this control in design mode,
+00532e44,138,PascalUnicode,http://www.davilex.nl/cgi-davilex/formmail/nwsbrf_abb_nl_produkt.cgi,
+00532ece,20,PascalUnicode,Anders...,
+00532ee2,8,PascalUnicode,???,
+00532eea,50,PascalUnicode,%s is geen geldige datum,
+00532f1c,76,PascalUnicode,Het veld %s kan alleen tekst bevatten,
+00532f68,50,PascalUnicode,%s property out of range,
+00532f9a,20,PascalUnicode,Voltooien,
+00532fae,52,PascalUnicode,ServiceItem bestaat niet.,
+00532fe2,64,PascalUnicode,ServiceItem '%s' niet gevonden.,
+00533022,82,PascalUnicode,De service '%s' kon niet gestart worden.,
+00533074,88,PascalUnicode,De service '%s' kon niet verwijderd worden.,
+005330cc,66,PascalUnicode,Wilt u service '%s' verwijderen?,
+00533130,38,PascalUnicode,Grote pictogrammen,
+00533156,40,PascalUnicode,Kleine pictogrammen,
+0053317e,12,PascalUnicode,Lijst,
+0053318a,16,PascalUnicode,Details,
+0053319a,40,PascalUnicode,Zoeken... (Ctrl+F3),
+005331c2,42,PascalUnicode,Volgende zoeken (F3),
+005331ec,50,PascalUnicode,Vorige zoeken (Shift+F3),
+0053321e,34,PascalUnicode,Knippen (Ctrl+X),
+00533240,34,PascalUnicode,Kopiëren Ctrl+C),
+00533262,34,PascalUnicode,Plakken (Ctrl+V),
+00533284,20,PascalUnicode,Toevoegen,
+00533298,44,PascalUnicode,Negatieve beoordeling,
+005332c4,42,PascalUnicode,Neutrale beoordeling,
+005332ee,44,PascalUnicode,Positieve beoordeling,
+0053331a,20,PascalUnicode,Vervangen,
+0053332e,32,PascalUnicode,Alles vervangen,
+00533370,20,PascalUnicode,Annuleren,
+00533384,30,PascalUnicode,Alles Markeren,
+005333a2,34,PascalUnicode,Alles Demarkeren,
+005333c4,14,PascalUnicode,Acties,
+005333d2,28,PascalUnicode,Eigenschappen,
+005333ee,10,PascalUnicode,Help,
+005333f8,16,PascalUnicode,Sluiten,
+00533408,32,PascalUnicode,Toevoegen (Ins),
+00533428,28,PascalUnicode,Wijzigen (F2),
+00533444,14,PascalUnicode,Vorige,
+00533452,18,PascalUnicode,Volgende,
+00533464,38,PascalUnicode,Openen... (Ctrl+O),
+0053348a,34,PascalUnicode,Opslaan (Ctrl+S),
+005334ac,42,PascalUnicode,Printer instellingen,
+005334d6,20,PascalUnicode,Standaard,
+005334ea,40,PascalUnicode,Zoeken... (Ctrl+F3),
+00533534,14,PascalUnicode,Zoeken,
+00533542,24,PascalUnicode,Zoek eerste,
+0053355a,28,PascalUnicode,Zoek volgende,
+00533576,24,PascalUnicode,Zoek vorige,
+0053358e,16,PascalUnicode,Knippen,
+0053359e,18,PascalUnicode,Kopiëren,
+005335b0,16,PascalUnicode,Plakken,
+005335c0,20,PascalUnicode,Toevoegen,
+005335d4,18,PascalUnicode,Negatief,
+005335e6,18,PascalUnicode,Neutraal,
+005335f8,18,PascalUnicode,Positief,
+0053360a,16,PascalUnicode,Vervang,
+0053361a,28,PascalUnicode,Vervang alles,
+00533636,6,PascalUnicode,OK,
+0053363c,36,PascalUnicode,Verwijderen (Del),
+00533660,44,PascalUnicode,Afdrukken... (Ctrl+P),
+005336ac,22,PascalUnicode,Af&drukken,
+005336c2,20,PascalUnicode,Annuleren,
+005336d6,32,PascalUnicode,Alles &Markeren,
+005336f6,36,PascalUnicode,Alles &Demarkeren,
+0053371a,16,PascalUnicode,&Acties,
+0053372a,30,PascalUnicode,&Eigenschappen,
+00533748,10,PascalUnicode,Help,
+00533752,16,PascalUnicode,Sluiten,
+00533762,20,PascalUnicode,Toevoegen,
+00533776,18,PascalUnicode,Wijzigen,
+00533788,14,PascalUnicode,Vorige,
+00533796,18,PascalUnicode,Volgende,
+005337a8,14,PascalUnicode,Openen,
+005337b6,16,PascalUnicode,Opslaan,
+005337c6,42,PascalUnicode,Printer instellingen,
+005337f0,20,PascalUnicode,Standaard,
+00533824,24,PascalUnicode,Klantnummer,
+0053383c,28,PascalUnicode,Klantgegevens,
+00533858,26,PascalUnicode,Bedrijfsnaam,
+00533872,24,PascalUnicode,Voorletters,
+0053388a,28,PascalUnicode,Tussenvoegsel,
+005338a6,22,PascalUnicode,Achternaam,
+005338bc,28,PascalUnicode,Adresgegevens,
+005338d8,20,PascalUnicode,PC+Plaats,
+005338ec,20,PascalUnicode,Straat+Nr,
+00533900,10,PascalUnicode,Land,
+0053390a,26,PascalUnicode,Communicatie,
+00533924,18,PascalUnicode,Telefoon,
+00533936,8,PascalUnicode,Fax,
+0053393e,14,PascalUnicode,E-mail,
+0053394c,6,PascalUnicode,OK,
+00533952,24,PascalUnicode,Verwijderen,
+0053398c,104,PascalUnicode,Tijd vanaf de gebruiker per telefoon bereikbaar is.,
+005339f4,30,PascalUnicode,Bereikbaar tot,
+00533a12,106,PascalUnicode,Tijd totdat de gebruiker per telefoon bereikbaar is.,
+00533a7c,10,PascalUnicode,&Fax,
+00533a86,64,PascalUnicode,Het faxnummer van de gebruiker.,
+00533ac6,84,PascalUnicode,Bellen alvorens &naar dit nummer te faxen,
+00533b1a,144,PascalUnicode,Gebruiker moet eerst worden gebeld voordat een fax kan worden gestuurd.,
+00533baa,84,PascalUnicode,&Ik beschik over een Internet-aansluiting,
+00533bfe,104,PascalUnicode,De gebruiker beschikt over een Internet-aansluiting,
+00533c66,24,PascalUnicode,&Mailserver,
+00533c7e,22,PascalUnicode,Mailserver,
+00533c94,52,PascalUnicode,Geen correct e-mailadres.,
+00533cc8,68,PascalUnicode,Er is geen mail-server ingesteld.,
+00533d0c,42,PascalUnicode,Bezig met afdrukken.,
+00533d36,90,PascalUnicode,Er is een fout opgetreden bij het afdrukken.,
+00533d90,68,PascalUnicode,Het veld %s moet ingevuld worden.,
+00533df4,60,PascalUnicode,Het bedrijf van de gebruiker.,
+00533e30,16,PascalUnicode,&Straat,
+00533e40,70,PascalUnicode,De straat waar de gebruiker woont.,
+00533e86,24,PascalUnicode,&Huisnummer,
+00533e9e,106,PascalUnicode,Het huisnummer in de straat waar de gebruiker woont.,
+00533f08,20,PascalUnicode,Post&code,
+00533f1c,60,PascalUnicode,De postcode van de gebruiker.,
+00533f58,16,PascalUnicode,&Plaats,
+00533f68,70,PascalUnicode,De plaats waar de gebruiker woont.,
+00533fae,12,PascalUnicode,&Land,
+00533fba,74,PascalUnicode,Het land waar de gebruiker in woont.,
+00534004,16,PascalUnicode,&E-mail,
+00534014,68,PascalUnicode,Het e-mailadres van de gebruiker.,
+00534058,20,PascalUnicode,&Telefoon,
+0053406c,74,PascalUnicode,Het telefoonnummer van de gebruiker.,
+005340b6,32,PascalUnicode,&Bereikbaar van,
+005340f8,78,PascalUnicode,Aantal technische onderdelen verzameld,
+00534146,28,PascalUnicode,Aangemaakt dd,
+00534162,16,PascalUnicode,Archief,
+00534172,20,PascalUnicode,Categorie,
+00534186,42,PascalUnicode,Probleemomschrijving,
+005341b0,24,PascalUnicode,Stappenplan,
+005341c8,24,PascalUnicode,Foutmelding,
+005341e0,20,PascalUnicode,Gebruiker,
+005341f4,26,PascalUnicode,Gebruiker(s),
+0053420e,24,PascalUnicode,Achter&naam,
+00534226,64,PascalUnicode,De achternaam van de gebruiker.,
+00534266,26,PascalUnicode,&Voorletters,
+00534280,66,PascalUnicode,De voorletters van de gebruiker.,
+005342c2,36,PascalUnicode,T&ussenvoegsel(s),
+005342e6,72,PascalUnicode,Het tussenvoegsel van de gebruiker.,
+0053432e,18,PascalUnicode,&Bedrijf,
+00534360,10,PascalUnicode,Kids,
+0053436a,12,PascalUnicode,Games,
+00534376,18,PascalUnicode,Training,
+00534388,16,PascalUnicode,Product,
+00534398,42,PascalUnicode,Fax: (030) 635 03 57,
+005343c2,6,PascalUnicode,CD,
+005343c8,10,PascalUnicode,Disk,
+005343d2,10,PascalUnicode,Taal,
+005343dc,6,PascalUnicode,NL,
+005343e2,6,PascalUnicode,EN,
+005343e8,6,PascalUnicode,DU,
+005343ee,26,PascalUnicode,Ontvangen dd,
+00534408,22,PascalUnicode,Medewerker,
+0053441e,24,PascalUnicode,Klantnummer,
+00534436,22,PascalUnicode,Casenummer,
+0053444c,22,PascalUnicode,Beantwoord,
+00534484,22,PascalUnicode,ReportText,
+0053449a,68,PascalUnicode,De tekst van het helpdeskrapport.,
+005344de,78,PascalUnicode,Bijlage %s kon niet worden verwijderd.,
+0053452c,130,PascalUnicode,Er is niet genoeg vrije schijfruimte om de bijlagen te kopieren.,
+005345ae,76,PascalUnicode,Het Helpdeskrapport is niet gevonden.,
+005345fa,114,PascalUnicode,Sluit de Probleemoplosser en maak een nieuw rapport aan.,
+0053466c,32,PascalUnicode,Helpdeskrapport,
+0053468c,66,PascalUnicode,Stuur of fax dit formulier naar:,
+005346ce,74,PascalUnicode,Onderstaande ruimte niet beschrijven,
+00534718,66,PascalUnicode,deze is bestemd voor de Helpdesk,
+0053475a,58,PascalUnicode,Helpdesk Davilex Software bv,
+00534794,24,PascalUnicode,Postbus 174,
+005347ac,30,PascalUnicode,3990 DD Houten,
+005347ca,18,PascalUnicode,Business,
+005347dc,18,PascalUnicode,Personal,
+005347ee,12,PascalUnicode,Hobby,
+0053481c,76,PascalUnicode,Het log-bestand van het het programma,
+00534868,42,PascalUnicode,HelpdeskEmailAddress,
+00534892,62,PascalUnicode,Het Emailadres van de helpdesk,
+005348d0,40,PascalUnicode,HelpdeskPostAddress,
+005348f8,60,PascalUnicode,Het Postadres van de helpdesk,
+00534934,36,PascalUnicode,HelpdeskFaxNumber,
+00534958,60,PascalUnicode,Het Faxnummer van de helpdesk,
+00534994,32,PascalUnicode,HelpdeskZipCode,
+005349b4,66,PascalUnicode,De adresgegevens van de helpdesk,
+005349f6,42,PascalUnicode,HelpdeskOmschrijving,
+00534a20,50,PascalUnicode,De helpdesk omschrijving,
+00534a52,22,PascalUnicode,(Algemeen),
+00534a68,32,PascalUnicode,Helpdeskrapport,
+00534a88,40,PascalUnicode,Helpdeskrapport(en),
+00534ab0,10,PascalUnicode,Naam,
+00534aba,66,PascalUnicode,De naam van het helpdeskrapport.,
+00534b1c,68,PascalUnicode,Het helpbestand van de applicatie,
+00534b60,22,PascalUnicode,ReadmeFile,
+00534b76,76,PascalUnicode,Het LeesMij-bestand van de applicatie,
+00534bc2,12,PascalUnicode,Build,
+00534bce,68,PascalUnicode,Het buildnummer van de applicatie,
+00534c12,22,PascalUnicode, Uninstall,
+00534c28,94,PascalUnicode,Het de-installatie programma van de applicatie,
+00534c86,24,PascalUnicode,HelpdeskURL,
+00534c9e,102,PascalUnicode,De URL van de helpdeskpagina voor het service item,
+00534d04,16,PascalUnicode,ShopURL,
+00534d14,52,PascalUnicode,De URL van de Online Shop,
+00534d48,28,PascalUnicode,Uitgiftedatum,
+00534d64,84,PascalUnicode,De datum waarop deze versie uitgegeven is,
+00534db8,22,PascalUnicode,InstallLog,
+00534dce,70,PascalUnicode,Het log-bestand van de installatie,
+00534e14,22,PascalUnicode,ProgramLog,
+00534e4c,72,PascalUnicode,Bereikbaar van %s tot en met %s uur,
+00534e94,44,PascalUnicode,Technische Informatie,
+00534ec0,16,PascalUnicode,Relatie,
+00534ed0,10,PascalUnicode,Case,
+00534eda,26,PascalUnicode,Aanmaakdatum,
+00534ef4,28,PascalUnicode,Produktversie,
+00534f10,18,PascalUnicode,Probleem,
+00534f22,24,PascalUnicode,Foutmelding,
+00534f3a,24,PascalUnicode,Handelingen,
+00534f52,20,PascalUnicode,Bedoeling,
+00534f66,20,PascalUnicode,Techinfos,
+00534f7a,24,PascalUnicode,ServiceItem,
+00534f92,30,PascalUnicode,ServiceItem(s),
+00534fb0,10,PascalUnicode,Naam,
+00534fba,116,PascalUnicode,De naam van het item waarvoor service gegeven kan worden.,
+0053502e,18,PascalUnicode,Helpfile,
+00535060,38,PascalUnicode,%s Processor:%s %s,
+00535086,28,PascalUnicode,%s Bios:%s %s,
+005350a2,34,PascalUnicode,%s Monitor:%s %s,
+005350c4,46,PascalUnicode,%s Video adapter:%s %s,
+005350f2,70,PascalUnicode,%s Seriële/Parallele poorten:%s %s,
+00535138,42,PascalUnicode,%s Toetsenbord:%s %s,
+00535162,28,PascalUnicode,%s Muis:%s %s,
+0053517e,62,PascalUnicode,%s Netwerk geinstalleerd:%s %s,
+005351bc,52,PascalUnicode,%s Langzame Machine:%s %s,
+005351f0,74,PascalUnicode,%s Standaard Internet browser: %s %s,
+0053523a,68,PascalUnicode,%s Geïnstalleerde Modem(s): %s %s,
+0053527e,18,PascalUnicode,%s %s %s,
+00535290,28,PascalUnicode,Log bestanden,
+005352ac,148,PascalUnicode,Bestand is groter dan 200 Kb en zal niet worden opgenomen in het rapport.,
+00535340,36,PascalUnicode,Systeem bestanden,
+00535364,82,PascalUnicode,Bellen alvorens naar dit nummer te faxen,
+005353d8,76,PascalUnicode,%s Huidige verticale verversing:%s %s,
+00535424,44,PascalUnicode,%s Video driver:%s %s,
+00535450,46,PascalUnicode,%s Driver versie:%s %s,
+0053547e,64,PascalUnicode,%s Screen saver is actief:%s %s,
+005354be,80,PascalUnicode,%s Screen saver timeout:%s %d Minute(s),
+0053550e,44,PascalUnicode,%s Adapter naam:%s %s,
+0053553a,56,PascalUnicode,%s Huidige video mode:%s %s,
+00535572,46,PascalUnicode,%s Ondersteunde modes:,
+005355a0,16,PascalUnicode,Systeem,
+005355b0,28,PascalUnicode,Niet aanwezig,
+005355cc,46,PascalUnicode,%s Computer type:%s %s,
+005355fa,46,PascalUnicode,%s Computer naam:%s %s,
+00535628,48,PascalUnicode,%s Gebruiker naam:%s %s,
+00535658,36,PascalUnicode,%s Geheugen:%s %s,
+0053567c,28,PascalUnicode,%s Taal:%s %s,
+00535698,48,PascalUnicode,%s Windows versie:%s %s,
+005356e8,30,PascalUnicode,%s Alias:%s %s,
+00535706,28,PascalUnicode,%s Type:%s %s,
+00535722,44,PascalUnicode,%s Kan afspelen:%s %s,
+0053574e,42,PascalUnicode,%s Kan opnemen:%s %s,
+00535778,60,PascalUnicode,%s Kan medium uitwerpen:%s %s,
+005357b4,42,PascalUnicode,%s Heeft audio:%s %s,
+005357de,42,PascalUnicode,%s Heeft video:%s %s,
+00535808,74,PascalUnicode,%s Expliciet openen en sluiten:%s %s,
+00535852,66,PascalUnicode,%s Heeft een bestand nodig:%s %s,
+00535894,58,PascalUnicode,%s Kan bestanden maken:%s %s,
+005358ce,24,PascalUnicode,Beeldscherm,
+005358e6,68,PascalUnicode,"Windows mode %d, %d x %d, %d bits",
+0053592a,34,PascalUnicode,"%d x %d, %d bits",
+0053594c,44,PascalUnicode,%s Monitor naam:%s %s,
+00535978,56,PascalUnicode,%s Maximale resolutie:%s %s,
+005359b0,48,PascalUnicode,%s Video geheugen:%s %s,
+00535a00,66,PascalUnicode,%s DirectX is niet geinstalleerd,
+00535a42,8,PascalUnicode,VCR,
+00535a4a,22,PascalUnicode,Video Disc,
+00535a60,16,PascalUnicode,Overlay,
+00535a70,18,PascalUnicode,CD Audio,
+00535a82,8,PascalUnicode,DAT,
+00535a8a,16,PascalUnicode,Scanner,
+00535a9a,18,PascalUnicode,Animatie,
+00535aac,30,PascalUnicode,Digitale Video,
+00535aca,18,PascalUnicode,Onbekend,
+00535adc,30,PascalUnicode,Waveform Audio,
+00535afa,20,PascalUnicode,Sequencer,
+00535b0e,20,PascalUnicode,Gebruiker,
+00535b22,28,PascalUnicode,MCI apparaten,
+00535b3e,60,PascalUnicode,%s Aantal MCI apparaten:%s %d,
+00535b7a,28,PascalUnicode,%s Naam:%s %s,
+00535bb8,52,PascalUnicode,%s Gedeelde printer:%s %s,
+00535bec,68,PascalUnicode,%s Print spooler prioriteit:%s %s,
+00535c30,46,PascalUnicode,%s Driver versie:%s %s,
+00535c5e,74,PascalUnicode,%s Ondersteunde windows versie:%s %s,
+00535ca8,44,PascalUnicode,%s Printer mode:%s %s,
+00535cd4,52,PascalUnicode,%s Afdruk kwaliteit:%s %s,
+00535d08,48,PascalUnicode,%s Papier formaat:%s %s,
+00535d38,54,PascalUnicode,%s Pagina orientatie:%s %s,
+00535d6e,48,PascalUnicode,%s Duplex printen:%s %s,
+00535d9e,86,PascalUnicode,%s TrueType lettertype ondersteuning:%s %s,
+00535df4,16,PascalUnicode,DirectX,
+00535e04,76,PascalUnicode,%s : %s  %s  Date: %s  Size: %d bytes,
+00535e50,40,PascalUnicode,%s : File not found,
+00535e78,68,PascalUnicode,%s DirectX Versie(registry):%s %s,
+00535ebc,46,PascalUnicode,%s DirectX Componenten,
+00535eea,38,PascalUnicode,%s DirectX Drivers,
+00535f30,92,PascalUnicode,Druk TrueType lettertypen als afbeeldingen af,
+00535f8c,90,PascalUnicode,Apparaat kan TrueType lettertypen downloaden,
+00535fe6,106,PascalUnicode,Apparaat kan outline TrueType lettertypen downloaden,
+00536050,134,PascalUnicode,Apparaat kan TrueType lettertypen vervangen door eigen lettertypen,
+005360d6,16,PascalUnicode,Liggend,
+005360e6,14,PascalUnicode,Staand,
+005360f4,36,PascalUnicode,%d x %d dpi Kleur,
+00536118,46,PascalUnicode,%d x %d dpi Monochroom,
+00536146,16,PascalUnicode,Printer,
+00536156,50,PascalUnicode,%s Aantal printers:%s %d,
+00536188,44,PascalUnicode,%s Printer naam:%s %s,
+005361b4,48,PascalUnicode,%s Printer status:%s %s,
+005361e4,46,PascalUnicode,%s Printer poort:%s %s,
+00536212,50,PascalUnicode,%s Print processor:%s %s,
+00536244,38,PascalUnicode,%s Data type:%s %s,
+0053626a,60,PascalUnicode,%s Is standaard printer:%s %s,
+005362c8,24,PascalUnicode,Geen papier,
+005362e0,32,PascalUnicode,Papier probleem,
+00536300,40,PascalUnicode,Bezig met afdrukken,
+00536328,40,PascalUnicode,Bezig met verwerken,
+00536350,26,PascalUnicode,Weinig toner,
+0053636a,46,PascalUnicode,Gebruiker onderbreking,
+00536398,32,PascalUnicode,Aan het wachten,
+005363b8,38,PascalUnicode,Bezig met opwarmen,
+005363de,56,PascalUnicode,Gedefinieerd door gebruiker,
+00536416,10,PascalUnicode,Hoog,
+00536420,14,PascalUnicode,Medium,
+0053642e,10,PascalUnicode,Laag,
+00536438,12,PascalUnicode,Draft,
+00536444,16,PascalUnicode,Simplex,
+00536454,24,PascalUnicode,Horizontaal,
+0053646c,20,PascalUnicode,Verticaal,
+005364a0,22,PascalUnicode,Gepauseerd,
+005364b6,50,PascalUnicode,Wachtend op verwijdering,
+005364e8,14,PascalUnicode,Gereed,
+005364f6,12,PascalUnicode,Bezig,
+00536502,20,PascalUnicode,Deur open,
+00536516,10,PascalUnicode,Fout,
+00536520,28,PascalUnicode,Initialiseren,
+0053653c,20,PascalUnicode,IO-aktief,
+00536550,36,PascalUnicode,Handmatige invoer,
+00536574,22,PascalUnicode,Geen toner,
+0053658a,34,PascalUnicode,Niet beschikbaar,
+005365ac,18,PascalUnicode,Off-line,
+005365be,28,PascalUnicode,Geen geheugen,
+005365da,36,PascalUnicode,Output bak is vol,
+005365fe,80,PascalUnicode,PAGE_PUNT (te complex om af te drukken),
+0053664e,38,PascalUnicode,Vastgelopen papier,
+00536694,14,PascalUnicode,CD-ROM,
+005366a2,8,PascalUnicode,RAM,
+005366aa,18,PascalUnicode,Schijven,
+005366bc,96,PascalUnicode,%s Schijfstation is niet toegankelijk/leesbaar.,
+0053671c,50,PascalUnicode,%s Aantal stations:%s %d,
+0053674e,48,PascalUnicode,%s Station-letter:%s %s,
+0053677e,44,PascalUnicode,%s Station-type:%s %s,
+005367aa,52,PascalUnicode,%s Bytes per sector:%s %d,
+005367de,58,PascalUnicode,%s Sectors per cluster:%s %d,
+00536818,56,PascalUnicode,%s Vrije schijfruimte:%s %s,
+00536850,58,PascalUnicode,%s Totale schijfruimte:%s %s,
+0053688a,42,PascalUnicode,%s Volume naam:%s %s,
+005368b4,44,PascalUnicode,%s Serie nummer:%s %s,
+005368e0,66,PascalUnicode,%s Ondersteund lange namen:%s %s,
+00536922,50,PascalUnicode,%s Bestand systeem:%s %s,
+00536954,60,PascalUnicode,%s CD-Rom merk / driver:%s %s,
+005369b0,60,PascalUnicode,%s Lijstscheidingsteken:%s %s,
+005369ec,48,PascalUnicode,%s Valuta symbool:%s %s,
+00536a1c,72,PascalUnicode,%s Positie van valuta symbool:%s %s,
+00536a64,74,PascalUnicode,%s Notatie van negatief valuta:%s %s,
+00536aae,66,PascalUnicode,%s Valuta decimaal symbool:%s %s,
+00536af0,66,PascalUnicode,%s Valuta aantal decimalen:%s %d,
+00536b32,82,PascalUnicode,%s Valuta cijfergroeperingssymbool:%s %s,
+00536b84,80,PascalUnicode,%s Valuta aantal cijfers in groep:%s %d,
+00536bd4,52,PascalUnicode,%s Notatie van tijd:%s %s,
+00536c08,64,PascalUnicode,%s Tijd scheidingssymbool:%s %s,
+00536c48,58,PascalUnicode,%s Datum korte notatie:%s %s,
+00536c82,66,PascalUnicode,%s Datum scheidingssymbool:%s %s,
+00536cc4,58,PascalUnicode,%s Datum lange notatie:%s %s,
+00536cfe,46,PascalUnicode,Verwisselbaar/Diskette,
+00536d2c,10,PascalUnicode,Vast,
+00536d36,16,PascalUnicode,Netwerk,
+00536d68,48,PascalUnicode,%s OEM codepagina:%s %d,
+00536d98,48,PascalUnicode,%s Opstart programma's:,
+00536dc8,50,PascalUnicode,%s Temp bestanden in %s:,
+00536dfa,114,PascalUnicode,%s %d tijdelijke bestanden met totale grootte: %d bytes.,
+00536e6c,26,PascalUnicode,Scandisk.log,
+00536e86,34,PascalUnicode,Landinstellingen,
+00536ea8,14,PascalUnicode,Metric,
+00536eb6,10,PascalUnicode,U.S.,
+00536ec0,50,PascalUnicode,%s Decimaalsymbool:%s %s,
+00536ef2,52,PascalUnicode,%s Aantal decimalen:%s %d,
+00536f26,68,PascalUnicode,%s Cijfergroeperingssymbool:%s %s,
+00536f6a,66,PascalUnicode,%s Aantal cijfers in groep:%s %d,
+00536fac,64,PascalUnicode,%s Symbool negatief getal:%s %s,
+00536fec,72,PascalUnicode,%s Notatie van negatief getal:%s %s,
+00537034,68,PascalUnicode,%s Voorloopnullen weergeven:%s %s,
+00537078,42,PascalUnicode,%s Maatstelsel:%s %s,
+005370c4,32,PascalUnicode,Windows systeem,
+005370e4,24,PascalUnicode,Normal boot,
+005370fc,30,PascalUnicode,Fail-safe boot,
+0053711a,56,PascalUnicode,Fail-safe with network boot,
+00537152,48,PascalUnicode,%s Windows versie:%s %s,
+00537182,44,PascalUnicode,%s Debug versie:%s %s,
+005371ae,54,PascalUnicode,%s Security aanwezig:%s %s,
+005371e4,74,PascalUnicode,%s Double-Byte compatibiliteit:%s %s,
+0053722e,78,PascalUnicode,%s Midden-Oosten compatibiliteit:%s %s,
+0053727c,38,PascalUnicode,%s Boot Type:%s %s,
+005372a2,42,PascalUnicode,%s Windows map:%s %s,
+005372cc,42,PascalUnicode,%s Systeem map:%s %s,
+005372f6,36,PascalUnicode,%s Temp map:%s %s,
+0053731a,46,PascalUnicode,%s Programma pad:%s %s,
+00537348,28,PascalUnicode,%s Land:%s %s,
+00537364,50,PascalUnicode,%s Ansi codepagina:%s %d,
+005373b8,34,PascalUnicode,%s Kanalen:%s %d,
+005373da,54,PascalUnicode,%s Max sampling rate:%s %s,
+00537410,54,PascalUnicode,%s Max sampling bits:%s %s,
+00537446,70,PascalUnicode,%s Aantal wave out apparaten:%s %d,
+0053748c,68,PascalUnicode,%s Aantal midi in apparaten:%s %d,
+005374d0,70,PascalUnicode,%s Aantal midi out apparaten:%s %d,
+00537516,46,PascalUnicode,%s Apparaat type:%s %s,
+00537544,44,PascalUnicode,%s Channel mask:%s %s,
+00537570,48,PascalUnicode,%s Aantal stemmen:%s %d,
+005375a0,44,PascalUnicode,%s Aantal noten:%s %d,
+005375cc,46,PascalUnicode,%s Patch caching:%s %s,
+005375fa,32,PascalUnicode,%s Balans:%s %s,
+0053761a,46,PascalUnicode,%s Direct stream:%s %s,
+00537648,50,PascalUnicode,%s Volume controle:%s %s,
+0053767a,64,PascalUnicode,%s Aantal mixer apparaten:%s %d,
+005376ba,60,PascalUnicode,%s Aantal aux apparaten:%s %d,
+00537718,26,PascalUnicode,Geluidskaart,
+00537732,12,PascalUnicode,8-bit,
+0053773e,14,PascalUnicode,16-bit,
+0053774c,22,PascalUnicode,11.025 kHz,
+00537762,20,PascalUnicode,22.05 kHz,
+00537776,18,PascalUnicode,44.1 kHz,
+00537788,30,PascalUnicode,FM synthesizer,
+005377a6,44,PascalUnicode,Microsoft MIDI mapper,
+005377d2,38,PascalUnicode,MIDI hardware port,
+005377f8,48,PascalUnicode,Square wave synthesizer,
+00537828,24,PascalUnicode,Synthesizer,
+00537840,16,PascalUnicode,Line-in,
+00537850,18,PascalUnicode,CD Audio,
+00537862,68,PascalUnicode,%s Aantal wave in apparaten:%s %d,
+005378a6,32,PascalUnicode,%s Driver:%s %s,
+005378c6,32,PascalUnicode,%s Versie:%s %s,
+00537908,18,PascalUnicode,Joystick,
+0053791a,28,PascalUnicode,Not Connected,
+00537936,20,PascalUnicode,Connected,
+0053794a,76,PascalUnicode,%s Aantal joysticks ondersteund:%s %d,
+00537996,76,PascalUnicode,%s Aantal joysticks aangesloten:%s %d,
+005379e2,50,PascalUnicode,%s Joystick driver:%s %s,
+00537a14,58,PascalUnicode,%s Joystick OEM driver:%s %s,
+00537a4e,48,PascalUnicode,%s Aantal knoppen:%s %d,
+00537a7e,56,PascalUnicode,%s Heeft Z-Coordinaat:%s %s,
+00537ab6,44,PascalUnicode,%s Heeft Rudder:%s %s,
+00537ae2,56,PascalUnicode,%s Heeft U-Coordinaat:%s %s,
+00537b1a,56,PascalUnicode,%s Heeft V-Coordinaat:%s %s,
+00537b52,58,PascalUnicode,%s Heeft Point-of-view:%s %s,
+00537b8c,78,PascalUnicode,%s Discrete Values Point-of-view:%s %s,
+00537bda,72,PascalUnicode,%s Continuous degree Bearings:%s %s,
+00537c22,48,PascalUnicode,%s Huidige status:%s %s,
+00537c74,38,PascalUnicode,%s  Size: %d bytes,
+00537c9a,74,PascalUnicode,CollectInfo is nog niet aangeroepen.,
+00537ce4,56,PascalUnicode,%s kon niet worden geladen!,
+00537d1c,86,PascalUnicode,Het adres van %s kon niet worden gevonden!,
+00537d72,34,PascalUnicode,Windows geheugen,
+00537d94,62,PascalUnicode,%s Geheugen in gebruik:%s %d%%,
+00537dd2,72,PascalUnicode,%s Totale fysieke geheugen:%s %f %s,
+00537e1a,80,PascalUnicode,%s Beschikbaar fysiek geheugen:%s %f %s,
+00537e6a,68,PascalUnicode,%s Totale wissel-bestand:%s %f %s,
+00537eae,78,PascalUnicode,%s Beschikbare wissel-bestand:%s %f %s,
+00537efc,74,PascalUnicode,%s Wissel-bestand in gebruik:%s %d%%,
+00537f46,74,PascalUnicode,%s Totale virtueel geheugen:%s %f %s,
+00537f90,84,PascalUnicode,%s Beschikbaar virtueel geheugen:%s %f %s,
+00537fe4,66,PascalUnicode,%s Vrije systeem resources:%s %s,
+00538026,58,PascalUnicode,%s Vrije GDI resources:%s %s,
+00538060,70,PascalUnicode,%s Vrije gebruiker resources:%s %s,
+005380c8,60,PascalUnicode,RichEdit line insertion error,
+00538104,44,PascalUnicode,Failed to Load Stream,
+00538130,44,PascalUnicode,Failed to Save Stream,
+0053815c,140,PascalUnicode,%d is an invalid PageIndex value.  PageIndex must be between 0 and %d,
+005381e8,28,PascalUnicode,Niet gevonden,
+00538204,6,PascalUnicode,Ja,
+0053820a,8,PascalUnicode,Nee,
+00538212,18,PascalUnicode,Onbekend,
+00538224,12,PascalUnicode, Mhz.,
+00538230,92,PascalUnicode,System\CurrentControlSet\Services\Class\Modem,
+0053828c,12,PascalUnicode,Model,
+00538298,22,PascalUnicode,AttachedTo,
+005382ae,22,PascalUnicode,Windows NT,
+005382c4,12,PascalUnicode,Bytes,
+005382d0,6,PascalUnicode,Kb,
+005382d6,6,PascalUnicode,Mb,
+005382fc,76,PascalUnicode,Het veld %s kan alleen tekst bevatten,
+00538348,168,PascalUnicode,"%d is geen geldig getal.
+De waarde van het veld %s moet groter/gelijk zijn aan %d.",
+005383f0,170,PascalUnicode,"%d is geen geldig getal.
+De waarde van het veld %s moet kleiner/gelijk zijn aan %d.",
+0053849a,152,PascalUnicode,"%s is geen geldig getal.
+Het veld %s kan alleen een geheel getal bevatten.",
+00538532,174,PascalUnicode,"%s is geen geldige datum.
+De waarde van het veld '%s' moet groter/gelijk zijn aan %s.",
+005385e0,176,PascalUnicode,"%s is geen geldige datum.
+De waarde van het veld '%s' moet kleiner/gelijk zijn aan %s.",
+00538690,138,PascalUnicode,"%s is geen geldige datum.
+Het veld '%s' kan alleen datums bevatten.",
+0053871a,178,PascalUnicode,"%s is geen geldige logische waarde.
+Het veld %s kan alleen een logische waarde bevatten",
+005387cc,56,PascalUnicode,Failed to clear tab control,
+00538804,66,PascalUnicode,Failed to delete tab at index %d,
+00538846,70,PascalUnicode,Failed to retrieve tab at index %d,
+0053888c,66,PascalUnicode,Failed to get object at index %d,
+005388ce,70,PascalUnicode,"Failed to set tab ""%s"" at index %d",
+00538914,66,PascalUnicode,Failed to set object at index %d,
+00538956,122,PascalUnicode,MultiLine must be True when TabPosition is tpLeft or tpRight,
+005389d0,28,PascalUnicode,Invalid owner,
+00538a0c,10,PascalUnicode,0009,
+00538a16,32,PascalUnicode,BDE error $%.4x,
+00538a36,60,PascalUnicode,Missing DataSetField property,
+00538a72,52,PascalUnicode,Not in cached update mode,
+00538aa6,74,PascalUnicode,Cannot access field '%s' in a filter,
+00538af0,42,PascalUnicode,Untitled Application,
+00538b1a,44,PascalUnicode,No provider available,
+00538b46,156,PascalUnicode,"Het veld '%s' mag uit maximaal %d tekens bestaan.
+Voer een kortere tekst in.",
+00538be2,82,PascalUnicode,Het veld '%s' kan alleen tekst bevatten.,
+00538c34,36,PascalUnicode,PropRef not found,
+00538c58,240,PascalUnicode,"Sortorder-orderby fields van ""%s"" mogen geen volatile props bevatten 
+tenzij deze sortorder de flag SO_NO_INDEX heeft.",
+00538d48,178,PascalUnicode,"The SortPropRefList and the SelectPropRefList of sortorder ""%s"" must contain PK-appProp.",
+00538dfa,72,PascalUnicode,het veld %s moet een waarde krijgen,
+00538e42,44,PascalUnicode,Onherkenbare exceptie,
+00538e6e,110,PascalUnicode,"Het veld '%s' is leeg.
+Geef het veld '%s' een waarde.",
+00538edc,92,PascalUnicode,Kan OnChangeHandler van '%s' niet verwijderen,
+00538f58,50,PascalUnicode,Model '%s' niet gevonden,
+00538f8a,182,PascalUnicode,Cannot enable AutoSessionName property with more than one session on a form or data-module,
+00539040,190,PascalUnicode,Cannot add a session to the form or data-module while session '%s' has AutoSessionName enabled,
+005390fe,118,PascalUnicode,Cannot modify SessionName while AutoSessionName is enabled,
+00539174,58,PascalUnicode,Duplicate database name '%s',
+005391ae,56,PascalUnicode,Duplicate session name '%s',
+005391e6,48,PascalUnicode,Invalid session name %s,
+00539216,44,PascalUnicode,Database name missing,
+00539242,42,PascalUnicode,Session name missing,
+0053926c,100,PascalUnicode,Cannot perform this operation on an open database,
+005392d0,90,PascalUnicode,Database handle owned by a different session,
+0053932a,102,PascalUnicode,Cannot perform this operation on an active session,
+00539390,58,PascalUnicode,Error creating cursor handle,
+005393ca,96,PascalUnicode,ReferenceTableName not specified for field '%s',
+0053942a,64,PascalUnicode,Cannot connect to database '%s',
+0053946a,182,PascalUnicode,An error occurred while attempting to initialize the Borland Database Engine (error $%.4x),
+00539540,34,PascalUnicode,Record not found,
+00539562,58,PascalUnicode, Parameter kan niet nil zijn,
+0053959c,28,PascalUnicode, Interne fout,
+005395b8,46,PascalUnicode, Niet ge-initialiseerd,
+005395e6,56,PascalUnicode, Niet afgehandeld case-part,
+0053961e,26,PascalUnicode, self is nil,
+00539638,82,PascalUnicode,Not enough memory to create message box.,
+0053968a,84,PascalUnicode,Niet genoeg geheugen om melding te tonen.,
+005396de,72,PascalUnicode,het veld %s moet een waarde krijgen,
+00539726,24,PascalUnicode,Fatal error,
+0053973e,56,PascalUnicode,Event handler was not found,
+00539776,30,PascalUnicode,OLE error %.8x,
+00539794,94,PascalUnicode,Method '%s' not supported by automation object,
+005397f2,96,PascalUnicode,Variant does not reference an automation object,
+00539852,98,PascalUnicode,Kon OnChangedHandler voor %s.%s niet verwijderen,
+005398b4,92,PascalUnicode,Kon OnChangedHandler voor %s niet verwijderen,
+00539930,66,PascalUnicode,Expression expected but %s found,
+00539972,98,PascalUnicode,Field '%s' cannot be used in a filter expression,
+005399d4,72,PascalUnicode,NULL only allowed with '=' and '<>',
+00539a1c,44,PascalUnicode,Constant out of range,
+00539a48,74,PascalUnicode,Incorrectly formed filter expression,
+00539a92,16,PascalUnicode,nothing,
+00539aa2,56,PascalUnicode,Type mismatch in expression,
+00539ada,126,PascalUnicode,Operation cannot mix aggregate value with record-varying value,
+00539b58,94,PascalUnicode,Arithmetic in filter expressions not supported,
+00539bb6,84,PascalUnicode,Expression is not an aggregate expression,
+00539c0a,64,PascalUnicode,Constant is not correct type %s,
+00539c4a,90,PascalUnicode,Aggregate expressions not allowed in filters,
+00539ca4,70,PascalUnicode,IN predicate list may not be empty,
+00539cea,46,PascalUnicode,Invalid use of keyword,
+00539d18,12,PascalUnicode,False,
+00539d24,10,PascalUnicode,True,
+00539d50,100,PascalUnicode,Field '%s' cannot be a calculated or lookup field,
+00539db4,60,PascalUnicode,Field '%s' cannot be modified,
+00539df0,98,PascalUnicode,Field '%s' is not indexed and cannot be modified,
+00539e52,70,PascalUnicode,Circular datalinks are not allowed,
+00539e98,96,PascalUnicode,Lookup information for field '%s' is incomplete,
+00539ef8,98,PascalUnicode,Cannot perform this operation on an open dataset,
+00539f5a,70,PascalUnicode,Dataset not in edit or insert mode,
+00539fa0,100,PascalUnicode,Cannot perform this operation on a closed dataset,
+0053a004,72,PascalUnicode,Nested dataset must inherit from %s,
+0053a04c,82,PascalUnicode,Filter expression incorrectly terminated,
+0053a09e,48,PascalUnicode,Unterminated field name,
+0053a0ce,58,PascalUnicode,Unterminated string constant,
+0053a108,84,PascalUnicode,Invalid filter expression character: '%s',
+0053a15c,52,PascalUnicode,'(' expected but %s found,
+0053a190,52,PascalUnicode,')' expected but %s found,
+0053a1c4,66,PascalUnicode,"')' or ',' expected but %s found",
+0053a228,38,PascalUnicode,Field name missing,
+0053a24e,52,PascalUnicode,Duplicate field name '%s',
+0053a282,42,PascalUnicode,Field '%s' not found,
+0053a2ac,72,PascalUnicode,Cannot access field '%s' as type %s,
+0053a2f4,58,PascalUnicode,Invalid value for field '%s',
+0053a32e,140,PascalUnicode,%g is not a valid value for field '%s'. The allowed range is %g to %g,
+0053a3ba,98,PascalUnicode,'%s' is not a valid integer value for field '%s',
+0053a41c,98,PascalUnicode,'%s' is not a valid boolean value for field '%s',
+0053a47e,112,PascalUnicode,'%s' is not a valid floating point value for field '%s',
+0053a4ee,110,PascalUnicode,"Type mismatch for field '%s', expecting: %s actual: %s",
+0053a55c,110,PascalUnicode,"Size mismatch for field '%s', expecting: %d actual: %d",
+0053a5ca,88,PascalUnicode,Invalid variant type or size for field '%s',
+0053a622,72,PascalUnicode,Value of field '%s' is out of range,
+0053a66a,22,PascalUnicode,(Overflow),
+0053a680,58,PascalUnicode,Field '%s' must have a value,
+0053a6ba,52,PascalUnicode,Field '%s' has no dataset,
+0053a710,94,PascalUnicode,There is no default printer currently selected,
+0053a76e,44,PascalUnicode,Unable to write to %s,
+0053a79a,48,PascalUnicode,Bits index out of range,
+0053a7ca,54,PascalUnicode,Invalid data type for '%s',
+0053a800,48,PascalUnicode,Failed to create key %s,
+0053a830,56,PascalUnicode,Failed to set data for '%s',
+0053a868,56,PascalUnicode,Failed to get data for '%s',
+0053a8a0,96,PascalUnicode,Menu '%s' is already being used by another form,
+0053a900,64,PascalUnicode,Docked control must have a name,
+0053a940,76,PascalUnicode,Error removing control from dock tree,
+0053a98c,46,PascalUnicode, - Dock zone not found,
+0053a9ba,56,PascalUnicode, - Dock zone has no control,
+0053a9f2,72,PascalUnicode,U heeft geen juiste tijd ingevoerd.,
+0053aa3a,38,PascalUnicode,Invalid field size,
+0053aa60,36,PascalUnicode,Invalid FieldKind,
+0053aa84,66,PascalUnicode,Field '%s' is of an unknown type,
+0053aae8,6,PascalUnicode,Up,
+0053aaee,12,PascalUnicode,Right,
+0053aafa,10,PascalUnicode,Down,
+0053ab04,8,PascalUnicode,Ins,
+0053ab0c,8,PascalUnicode,Del,
+0053ab14,14,PascalUnicode,Shift+,
+0053ab22,12,PascalUnicode,Ctrl+,
+0053ab2e,10,PascalUnicode,Alt+,
+0053ab38,64,PascalUnicode,Value must be between %d and %d,
+0053ab78,48,PascalUnicode,Unable to insert a line,
+0053aba8,54,PascalUnicode,Unable to create directory,
+0053abde,50,PascalUnicode,Invalid clipboard format,
+0053ac10,66,PascalUnicode,Clipboard does not support Icons,
+0053ac52,44,PascalUnicode,Cannot open clipboard,
+0053ac7e,54,PascalUnicode,Text exceeds memo capacity,
+0053acb4,88,PascalUnicode,Operation not supported on selected printer,
+0053ad2c,14,PascalUnicode,&Abort,
+0053ad3a,14,PascalUnicode,&Retry,
+0053ad48,16,PascalUnicode,&Ignore,
+0053ad58,10,PascalUnicode,&All,
+0053ad62,22,PascalUnicode,N&o to All,
+0053ad78,24,PascalUnicode,Yes to &All,
+0053ad90,10,PascalUnicode,BkSp,
+0053ad9a,8,PascalUnicode,Tab,
+0053ada2,8,PascalUnicode,Esc,
+0053adaa,12,PascalUnicode,Enter,
+0053adb6,12,PascalUnicode,Space,
+0053adc2,10,PascalUnicode,PgUp,
+0053adcc,10,PascalUnicode,PgDn,
+0053add6,8,PascalUnicode,End,
+0053adde,10,PascalUnicode,Home,
+0053ade8,10,PascalUnicode,Left,
+0053ae14,20,PascalUnicode,Metafiles,
+0053ae28,38,PascalUnicode,Enhanced Metafiles,
+0053ae4e,12,PascalUnicode,Icons,
+0053ae5a,16,PascalUnicode,Bitmaps,
+0053ae6a,46,PascalUnicode,Invalid property value,
+0053ae98,40,PascalUnicode,Invalid input value,
+0053aec0,112,PascalUnicode,Invalid input value.  Use escape key to abandon changes,
+0053af30,16,PascalUnicode,Warning,
+0053af40,12,PascalUnicode,Error,
+0053af4c,24,PascalUnicode,Information,
+0053af64,16,PascalUnicode,Confirm,
+0053af74,10,PascalUnicode,&Yes,
+0053af7e,8,PascalUnicode,&No,
+0053af86,6,PascalUnicode,OK,
+0053af8c,14,PascalUnicode,Cancel,
+0053af9a,12,PascalUnicode,&Help,
+0053afc8,18,PascalUnicode,%s on %s,
+0053afda,130,PascalUnicode,GroupIndex cannot be less than a previous menu item's GroupIndex,
+0053b05c,108,PascalUnicode,Cannot create form. No MDI forms are currently active,
+0053b0c8,98,PascalUnicode,Can only modify an image if it contains a bitmap,
+0053b12a,86,PascalUnicode,A control cannot have itself as its parent,
+0053b180,6,PascalUnicode,OK,
+0053b186,14,PascalUnicode,Cancel,
+0053b194,10,PascalUnicode,&Yes,
+0053b19e,8,PascalUnicode,&No,
+0053b1a6,12,PascalUnicode,&Help,
+0053b1b2,14,PascalUnicode,&Close,
+0053b1c0,16,PascalUnicode,&Ignore,
+0053b1d0,14,PascalUnicode,&Retry,
+0053b1de,12,PascalUnicode,Abort,
+0053b1ea,10,PascalUnicode,&All,
+0053b1f4,38,PascalUnicode,Cannot drag a form,
+0053b23c,84,PascalUnicode,Failed to read ImageList data from stream,
+0053b290,74,PascalUnicode,Error creating window device context,
+0053b2da,56,PascalUnicode,Error creating window class,
+0053b312,88,PascalUnicode,Cannot focus a disabled or invisible window,
+0053b36a,68,PascalUnicode,Control '%s' has no parent window,
+0053b3ae,60,PascalUnicode,Cannot hide an MDI Child Form,
+0053b3ea,84,PascalUnicode,Cannot change Visible in OnShow or OnHide,
+0053b43e,70,PascalUnicode,Cannot make a visible window modal,
+0053b484,50,PascalUnicode,%s property out of range,
+0053b4b6,48,PascalUnicode,Menu index out of range,
+0053b4e6,40,PascalUnicode,Menu inserted twice,
+0053b50e,48,PascalUnicode,Sub-menu is not in menu,
+0053b53e,56,PascalUnicode,Not enough timers available,
+0053b576,68,PascalUnicode,Printer is not currently printing,
+0053b5ba,42,PascalUnicode,Printing in progress,
+0053b5e4,60,PascalUnicode,Printer selected is not valid,
+0053b640,48,PascalUnicode,Property does not exist,
+0053b670,44,PascalUnicode,Property is read-only,
+0053b69c,50,PascalUnicode,Error reading %s%s%s: %s,
+0053b6ce,56,PascalUnicode,Ancestor for '%s' not found,
+0053b706,52,PascalUnicode,Bitmap image is not valid,
+0053b73a,48,PascalUnicode,Icon image is not valid,
+0053b76a,44,PascalUnicode,Metafile is not valid,
+0053b796,68,PascalUnicode,Cannot change the size of an icon,
+0053b7da,66,PascalUnicode,Invalid operation on TOleGraphic,
+0053b81c,58,PascalUnicode,Unsupported clipboard format,
+0053b856,48,PascalUnicode,Out of system resources,
+0053b886,60,PascalUnicode,Canvas does not allow drawing,
+0053b8c2,38,PascalUnicode,Invalid image size,
+0053b8e8,36,PascalUnicode,Invalid ImageList,
+0053b90c,48,PascalUnicode,Unable to Replace Image,
+0053b93c,48,PascalUnicode,Invalid ImageList Index,
+0053b98c,86,PascalUnicode,Can't write to a read-only resource stream,
+0053b9e2,38,PascalUnicode,Class %s not found,
+0053ba08,44,PascalUnicode,Invalid stream format,
+0053ba34,44,PascalUnicode,Resource %s not found,
+0053ba60,60,PascalUnicode,List index out of bounds (%d),
+0053ba9c,66,PascalUnicode,List capacity out of bounds (%d),
+0053bade,60,PascalUnicode,List count out of bounds (%d),
+0053bb1a,88,PascalUnicode,Operation not allowed on sorted string list,
+0053bb72,76,PascalUnicode,String list does not allow duplicates,
+0053bbbe,98,PascalUnicode,Tab position incompatible with current tab style,
+0053bc20,98,PascalUnicode,Tab style incompatible with current tab position,
+0053bc82,72,PascalUnicode,A component named %s already exists,
+0053bcca,74,PascalUnicode,''%s'' is not a valid component name,
+0053bd14,64,PascalUnicode,A class named %s already exists,
+0053bd54,46,PascalUnicode,Invalid property value,
+0053bd82,44,PascalUnicode,Invalid property path,
+0053bdd0,8,PascalUnicode,Thu,
+0053bdd8,8,PascalUnicode,Fri,
+0053bde0,8,PascalUnicode,Sat,
+0053bde8,14,PascalUnicode,Sunday,
+0053bdf6,14,PascalUnicode,Monday,
+0053be04,16,PascalUnicode,Tuesday,
+0053be14,20,PascalUnicode,Wednesday,
+0053be28,18,PascalUnicode,Thursday,
+0053be3a,14,PascalUnicode,Friday,
+0053be48,18,PascalUnicode,Saturday,
+0053be5a,54,PascalUnicode,Cannot assign a %s to a %s,
+0053be90,44,PascalUnicode,Cannot create file %s,
+0053bebc,40,PascalUnicode,Cannot open file %s,
+0053bee4,36,PascalUnicode,Stream read error,
+0053bf08,38,PascalUnicode,Stream write error,
+0053bf2e,88,PascalUnicode,Out of memory while expanding memory stream,
+0053bfa8,16,PascalUnicode,January,
+0053bfb8,18,PascalUnicode,February,
+0053bfca,12,PascalUnicode,March,
+0053bfd6,12,PascalUnicode,April,
+0053bfe2,8,PascalUnicode,May,
+0053bfea,10,PascalUnicode,June,
+0053bff4,10,PascalUnicode,July,
+0053bffe,14,PascalUnicode,August,
+0053c00c,20,PascalUnicode,September,
+0053c020,16,PascalUnicode,October,
+0053c030,18,PascalUnicode,November,
+0053c042,18,PascalUnicode,December,
+0053c054,8,PascalUnicode,Sun,
+0053c05c,8,PascalUnicode,Mon,
+0053c064,8,PascalUnicode,Tue,
+0053c06c,8,PascalUnicode,Wed,
+0053c094,128,PascalUnicode,Access violation at address %p in module '%s'. %s of address %p,
+0053c114,54,PascalUnicode,"Win32 Error.  Code: %d.
+%s",
+0053c14a,56,PascalUnicode,A Win32 API function failed,
+0053c182,96,PascalUnicode,Application is not licensed to use this feature,
+0053c1e2,8,PascalUnicode,Jan,
+0053c1ea,8,PascalUnicode,Feb,
+0053c1f2,8,PascalUnicode,Mar,
+0053c1fa,8,PascalUnicode,Apr,
+0053c202,8,PascalUnicode,May,
+0053c20a,8,PascalUnicode,Jun,
+0053c212,8,PascalUnicode,Jul,
+0053c21a,8,PascalUnicode,Aug,
+0053c222,8,PascalUnicode,Sep,
+0053c22a,8,PascalUnicode,Oct,
+0053c232,8,PascalUnicode,Nov,
+0053c23a,8,PascalUnicode,Dec,
+0053c264,100,PascalUnicode,Format '%s' invalid or incompatible with argument,
+0053c2c8,56,PascalUnicode,No argument for format '%s',
+0053c300,64,PascalUnicode,Invalid variant type conversion,
+0053c340,52,PascalUnicode,Invalid variant operation,
+0053c374,70,PascalUnicode,Variant method calls not supported,
+0053c3ba,10,PascalUnicode,Read,
+0053c3c4,12,PascalUnicode,Write,
+0053c3d0,46,PascalUnicode,Format string too long,
+0053c3fe,58,PascalUnicode,Error creating variant array,
+0053c438,48,PascalUnicode,Variant is not an array,
+0053c468,68,PascalUnicode,Variant array index out of bounds,
+0053c4ac,44,PascalUnicode,External exception %x,
+0053c4d8,34,PascalUnicode,Assertion failed,
+0053c4fa,48,PascalUnicode,Interface not supported,
+0053c52a,34,PascalUnicode,"%s (%s, line %d)",
+0053c54c,30,PascalUnicode,Abstract Error,
+0053c58c,34,PascalUnicode,Division by zero,
+0053c5ae,36,PascalUnicode,Range check error,
+0053c5d2,34,PascalUnicode,Integer overflow,
+0053c5f4,66,PascalUnicode,Invalid floating point operation,
+0053c636,64,PascalUnicode,Floating point division by zero,
+0053c676,48,PascalUnicode,Floating point overflow,
+0053c6a6,50,PascalUnicode,Floating point underflow,
+0053c6d8,52,PascalUnicode,Invalid pointer operation,
+0053c70c,46,PascalUnicode,Invalid class typecast,
+0053c73a,98,PascalUnicode,Access violation at address %p. %s of address %p,
+0053c79c,30,PascalUnicode,Stack overflow,
+0053c7ba,28,PascalUnicode,Control-C hit,
+0053c7d6,46,PascalUnicode,Privileged instruction,
+0053c804,36,PascalUnicode,Operation aborted,
+0053c828,76,PascalUnicode,"Exception %s in module %s at %p.
+%s%s",
+0053c874,36,PascalUnicode,Application Error,
+0053c8b8,68,PascalUnicode,'%s' is not a valid integer value,
+0053c8fc,82,PascalUnicode,'%s' is not a valid floating point value,
+0053c94e,50,PascalUnicode,'%s' is not a valid date,
+0053c980,50,PascalUnicode,'%s' is not a valid time,
+0053c9b2,68,PascalUnicode,'%s' is not a valid date and time,
+0053c9f6,64,PascalUnicode,Invalid argument to time encode,
+0053ca36,64,PascalUnicode,Invalid argument to date encode,
+0053ca76,28,PascalUnicode,Out of memory,
+0053ca92,26,PascalUnicode,I/O error %d,
+0053caac,30,PascalUnicode,File not found,
+0053caca,34,PascalUnicode,Invalid filename,
+0053caec,40,PascalUnicode,Too many open files,
+0053cb14,38,PascalUnicode,File access denied,
+0053cb3a,48,PascalUnicode,Read beyond end of file,
+0053cb6a,20,PascalUnicode,Disk full,
+0053cb7e,44,PascalUnicode,Invalid numeric input,
+005aa706,30,TerminatedUnicode,StringFileInfo,
+005aa72a,18,TerminatedUnicode,041304E4,
+005aa742,24,TerminatedUnicode,CompanyName,
+005aa75c,40,TerminatedUnicode,Davilex Software bv,
+005aa78a,32,TerminatedUnicode,FileDescription,
+005aa7ac,2,TerminatedUnicode,,
+005aa7b6,24,TerminatedUnicode,FileVersion,
+005aa7d0,16,TerminatedUnicode,1.0.5.1,
+005aa7e6,26,TerminatedUnicode,InternalName,
+005aa800,2,TerminatedUnicode,,
+005aa80a,30,TerminatedUnicode,LegalCopyright,
+005aa828,2,TerminatedUnicode,,
+005aa832,32,TerminatedUnicode,LegalTrademarks,
+005aa854,2,TerminatedUnicode,,
+005aa85e,34,TerminatedUnicode,OriginalFilename,
+005aa880,2,TerminatedUnicode,,
+005aa88a,24,TerminatedUnicode,ProductName,
+005aa8a4,26,TerminatedUnicode,Davi-Service,
+005aa8c6,30,TerminatedUnicode,ProductVersion,
+005aa8e4,16,TerminatedUnicode,1.0.5.1,
+005aa8fa,18,TerminatedUnicode,Comments,
+005aa90c,2,TerminatedUnicode,,
+005aa916,24,TerminatedUnicode,VarFileInfo,
+005aa936,24,TerminatedUnicode,Translation,

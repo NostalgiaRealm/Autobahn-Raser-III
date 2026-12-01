@@ -1,0 +1,2 @@
+region_start,region_end,bytes,parent_function,call_site,noreturn_target
+00403e07,00403e07,1,00403dfc,00403e02,"FUN_00403ce4"

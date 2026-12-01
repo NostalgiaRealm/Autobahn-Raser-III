@@ -1,0 +1,37 @@
+node_modules/
+dist/
+release/
+work/
+tools/recomp/out/
+__pycache__/
+*.pyc
+evidence/forms/
+evidence/smoke/
+evidence/desktop/*/profile/
+*.map
+.env
+.env.*
+*.pem
+*.key
+.claude/
+
+# Over GitHub's 100 MB limit per file: large-files/ holds the pieces, tools/large-files.mjs restores these.
+public/assets/game/rcs.img
+original-game-decompiled/original/install/rcs.img
+original-game-decompiled/original/disc/Data/rcs.IMG
+
+# Kept out of the published decompile, see docs/releasing.md: the disc image, third-party packages on the
+# disc (not decompiled, by the owner's decision) and their extractions, what the installer put in this
+# machine's Wine prefix, and its registry snapshots.
+original-game-decompiled/original/disc-image/
+original-game-decompiled/original/wine-prefix-external/
+original-game-decompiled/original/updates/registry/
+original-game-decompiled/original/disc/Helpdesk/
+original-game-decompiled/original/disc/DXSetup/
+original-game-decompiled/original/disc/MSagent/
+original-game-decompiled/original/disc/dxmedia/
+original-game-decompiled/extracted/disc_*/
+original-game-decompiled/extracted/iso-unreferenced-sectors/
+original-game-decompiled/original/media-archives.sha256
+INSTALL.LOG
+INSTTRCK.LOG

@@ -1,0 +1,275 @@
+[
+ {
+  "etappe": 0,
+  "ownerFixes": "1.5.4",
+  "messages": [],
+  "hungResets": [
+   {
+    "second": 208.7,
+    "slot": "racer slot 3"
+   }
+  ],
+  "error": null,
+  "seconds": 400,
+  "tickShare": 0.4167,
+  "cameraK": [
+   0.07447,
+   0.04425,
+   0.2207
+  ],
+  "colourSteps": 561236002,
+  "flashSeen": false,
+  "result": {
+   "FINISHED": "0",
+   "Out_Of_Time": "0",
+   "Total_Loss": "0",
+   "TRACKTIME": "99430",
+   "LAP_1_TIME": "99430",
+   "LAP_2_TIME": "110746",
+   "DAMAGE": "0"
+  }
+ },
+ {
+  "etappe": 1,
+  "ownerFixes": "1.5.4",
+  "messages": [],
+  "hungResets": [
+   {
+    "second": 239.8,
+    "slot": "racer slot 10"
+   }
+  ],
+  "error": null,
+  "seconds": 244.7,
+  "tickShare": 0.4167,
+  "cameraK": [
+   0.07283,
+   0.04425,
+   0.21493
+  ],
+  "colourSteps": 1659352297,
+  "flashSeen": true,
+  "result": {
+   "FINISHED": "0",
+   "Out_Of_Time": "1",
+   "Total_Loss": "0",
+   "TRACKTIME": "99430",
+   "LAP_1_TIME": "99430",
+   "LAP_2_TIME": "110746",
+   "DAMAGE": "0"
+  }
+ },
+ {
+  "etappe": 2,
+  "ownerFixes": "1.5.4",
+  "messages": [],
+  "hungResets": [],
+  "error": null,
+  "seconds": 400,
+  "tickShare": 0.4167,
+  "cameraK": [
+   0.04621,
+   0.04425,
+   0.12794
+  ],
+  "colourSteps": 3704298652,
+  "flashSeen": true,
+  "result": {
+   "FINISHED": "0",
+   "Out_Of_Time": "0",
+   "Total_Loss": "0",
+   "TRACKTIME": "99430",
+   "LAP_1_TIME": "99430",
+   "LAP_2_TIME": "110746",
+   "DAMAGE": "0"
+  }
+ },
+ {
+  "etappe": 3,
+  "ownerFixes": "1.5.4",
+  "messages": [],
+  "hungResets": [],
+  "error": null,
+  "seconds": 400,
+  "tickShare": 0.4167,
+  "cameraK": [
+   0.07561,
+   0.04425,
+   0.22469
+  ],
+  "colourSteps": 710862971,
+  "flashSeen": true,
+  "result": {
+   "FINISHED": "0",
+   "Out_Of_Time": "0",
+   "Total_Loss": "0",
+   "TRACKTIME": "99430",
+   "LAP_1_TIME": "99430",
+   "LAP_2_TIME": "110746",
+   "DAMAGE": "0"
+  }
+ },
+ {
+  "etappe": 4,
+  "ownerFixes": "1.5.4",
+  "messages": [],
+  "hungResets": [],
+  "error": null,
+  "seconds": 326.7,
+  "tickShare": 0.4167,
+  "cameraK": [
+   0.04425,
+   0.04425,
+   0.12195
+  ],
+  "colourSteps": 721768326,
+  "flashSeen": false,
+  "result": {
+   "FINISHED": "0",
+   "Out_Of_Time": "0",
+   "Total_Loss": "1",
+   "TRACKTIME": "99430",
+   "LAP_1_TIME": "99430",
+   "LAP_2_TIME": "110746",
+   "DAMAGE": "0"
+  }
+ },
+ {
+  "etappe": 5,
+  "ownerFixes": "1.5.4",
+  "messages": [],
+  "hungResets": [],
+  "error": null,
+  "seconds": 400,
+  "tickShare": 0.4167,
+  "cameraK": [
+   0.06367,
+   0.04425,
+   0.18375
+  ],
+  "colourSteps": 1726543736,
+  "flashSeen": false,
+  "result": {
+   "FINISHED": "0",
+   "Out_Of_Time": "0",
+   "Total_Loss": "0",
+   "TRACKTIME": "99430",
+   "LAP_1_TIME": "99430",
+   "LAP_2_TIME": "110746",
+   "DAMAGE": "0"
+  }
+ },
+ {
+  "etappe": 6,
+  "ownerFixes": "1.5.4",
+  "messages": [],
+  "hungResets": [],
+  "error": null,
+  "seconds": 400,
+  "tickShare": 0.4167,
+  "cameraK": [
+   0.07845,
+   0.04425,
+   0.2348
+  ],
+  "colourSteps": 3815762503,
+  "flashSeen": false,
+  "result": {
+   "FINISHED": "0",
+   "Out_Of_Time": "0",
+   "Total_Loss": "0",
+   "TRACKTIME": "99430",
+   "LAP_1_TIME": "99430",
+   "LAP_2_TIME": "110746",
+   "DAMAGE": "0"
+  }
+ },
+ {
+  "etappe": 7,
+  "ownerFixes": "1.5.4",
+  "messages": [],
+  "hungResets": [],
+  "error": null,
+  "seconds": 400,
+  "tickShare": 0.4167,
+  "cameraK": [
+   0.06935,
+   0.04425,
+   0.20294
+  ],
+  "colourSteps": 2767148600,
+  "flashSeen": false,
+  "result": {
+   "FINISHED": "0",
+   "Out_Of_Time": "0",
+   "Total_Loss": "0",
+   "TRACKTIME": "99430",
+   "LAP_1_TIME": "99430",
+   "LAP_2_TIME": "110746",
+   "DAMAGE": "0"
+  }
+ },
+ {
+  "etappe": 8,
+  "ownerFixes": "1.5.4",
+  "messages": [],
+  "hungResets": [
+   {
+    "second": 76.9,
+    "slot": "racer slot 3"
+   },
+   {
+    "second": 83.6,
+    "slot": "racer slot 2"
+   },
+   {
+    "second": 222.6,
+    "slot": "racer slot 2"
+   }
+  ],
+  "error": null,
+  "seconds": 370.7,
+  "tickShare": 0.4167,
+  "cameraK": [
+   0.07297,
+   0.04425,
+   0.21543
+  ],
+  "colourSteps": 1083757710,
+  "flashSeen": true,
+  "result": {
+   "FINISHED": "1",
+   "Out_Of_Time": "1",
+   "Total_Loss": "0",
+   "TRACKTIME": "350467",
+   "LAP_1_TIME": "350467",
+   "LAP_2_TIME": "110746",
+   "DAMAGE": "156"
+  }
+ },
+ {
+  "etappe": 9,
+  "ownerFixes": "1.5.4",
+  "messages": [],
+  "hungResets": [],
+  "error": null,
+  "seconds": 273.9,
+  "tickShare": 0.4167,
+  "cameraK": [
+   0.05507,
+   0.04425,
+   0.15567
+  ],
+  "colourSteps": 891787218,
+  "flashSeen": true,
+  "result": {
+   "FINISHED": "0",
+   "Out_Of_Time": "1",
+   "Total_Loss": "1",
+   "TRACKTIME": "99430",
+   "LAP_1_TIME": "99430",
+   "LAP_2_TIME": "110746",
+   "DAMAGE": "0"
+  }
+ }
+]

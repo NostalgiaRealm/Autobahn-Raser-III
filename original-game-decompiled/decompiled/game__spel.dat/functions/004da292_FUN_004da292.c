@@ -1,0 +1,34 @@
+
+/* ==== FUN_004da292 @ 004da292 ==== 
+ * signature: undefined4 __stdcall FUN_004da292(int * param_1)
+ * body: 004da292-004da29f
+ */
+
+undefined4 FUN_004da292(int *param_1)
+
+{
+  int iVar1;
+  undefined4 unaff_ESI;
+  undefined4 *puVar2;
+  undefined4 auStack_6c [4];
+  undefined4 uStack_5c;
+  undefined4 *puStack_c;
+  
+  puVar2 = auStack_6c;
+  for (iVar1 = 0x1b; iVar1 != 0; iVar1 = iVar1 + -1) {
+    *puVar2 = 0;
+    puVar2 = puVar2 + 1;
+  }
+  auStack_6c[0] = 0x6c;
+  FUN_004da500(param_1);
+  iVar1 = (**(code **)(*param_1 + 100))(param_1,0,auStack_6c,1,0);
+  if (iVar1 != 0) {
+    FUN_004d9c50(iVar1);
+                    /* WARNING: Subroutine does not return */
+    FUN_004d95e0((byte *)s__s__d____could_not_lock_surface___0060a1ac);
+  }
+  *puStack_c = unaff_ESI;
+  return uStack_5c;
+}
+
+

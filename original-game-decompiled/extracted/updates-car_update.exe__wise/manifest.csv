@@ -1,0 +1,45 @@
+index,overlay_offset,compressed,size,crc32,script_destination,all_script_destinations,written_to,name_source
+0,0x3051,3391,8662,e2606469,,,WiseScript.bin,installer script (largest early stream containing %MAINDIR%)
+1,0x3d94,80955,155136,bc59814d,,,_unnamed/stream_001_00003d94.exe,no script record: installer-internal stream
+2,0x179d3,13094,26624,0b269048,,,_unnamed/stream_002_000179d3.exe,no script record: installer-internal stream
+3,0x1acfd,13208,27136,28a66c20,,,_unnamed/stream_003_0001acfd.exe,no script record: installer-internal stream
+4,0x1e099,3763,5607,2d0cba84,,,_unnamed/stream_004_0001e099.exe,no script record: installer-internal stream
+5,0x1ef50,600,2560,c53ca2f5,,,_unnamed/stream_005_0001ef50.exe,no script record: installer-internal stream
+6,0x1f1ac,307,505,17d60449,,,_unnamed/stream_006_0001f1ac.bin,no script record: installer-internal stream
+7,0x1f2e3,157605,308272,69a7680a,,,_unnamed/stream_007_0001f2e3.bin,no script record: installer-internal stream
+8,0x45a8c,157605,308272,69a7680a,,,_unnamed/stream_008_00045a8c.bin,no script record: installer-internal stream
+9,0x6c235,10342,36050,8fe849f3,,,_unnamed/stream_009_0006c235.bin,no script record: installer-internal stream
+10,0x6ea9f,10436,35906,7d3d88a3,,,_unnamed/stream_010_0006ea9f.bin,no script record: installer-internal stream
+11,0x71367,8111,36598,fee378a9,,,_unnamed/stream_011_00071367.bin,no script record: installer-internal stream
+12,0x7331a,8111,36598,fee378a9,,,_unnamed/stream_012_0007331a.bin,no script record: installer-internal stream
+13,0x752cd,10397,36254,6d919eef,,,_unnamed/stream_013_000752cd.bin,no script record: installer-internal stream
+14,0x77b6e,3276,9480,aadb8dde,%MAINDIR%\car_cfg.ini,%MAINDIR%\car_cfg.ini,MAINDIR/car_cfg.ini,WiseScript record matched by CRC-32
+15,0x7883e,1640,11121,b7dd2327,%MAINDIR%\car_snd.ini,%MAINDIR%\car_snd.ini,MAINDIR/car_snd.ini,WiseScript record matched by CRC-32
+16,0x78eaa,3853,12680,ec809fd3,%MAINDIR%\damage.ini,%MAINDIR%\damage.ini,MAINDIR/damage.ini,WiseScript record matched by CRC-32
+17,0x79dbb,3923,17198,f0df1c89,%MAINDIR%\game.ini,%MAINDIR%\game.ini,MAINDIR/game.ini,WiseScript record matched by CRC-32
+18,0x7ad12,3779,21173,9f437dba,%MAINDIR%\gen_anim.ini,%MAINDIR%\gen_anim.ini,MAINDIR/gen_anim.ini,WiseScript record matched by CRC-32
+19,0x7bbd9,563,2686,8f733f6d,%MAINDIR%\l0_anim.ini,%MAINDIR%\l0_anim.ini | %MAINDIR%\l1_anim.ini | %MAINDIR%\l2_anim.ini | %MAINDIR%\l0_anim.ini | %MAINDIR%\l1_anim.ini | %MAINDIR%\l2_anim.ini | %MAINDIR%\l0_anim.ini | %MAINDIR%\l1_anim.ini | %MAINDIR%\l2_anim.ini,MAINDIR/l0_anim.ini,WiseScript record matched by CRC-32
+20,0x7be10,563,2686,8f733f6d,%MAINDIR%\l0_anim.ini,%MAINDIR%\l0_anim.ini | %MAINDIR%\l1_anim.ini | %MAINDIR%\l2_anim.ini | %MAINDIR%\l0_anim.ini | %MAINDIR%\l1_anim.ini | %MAINDIR%\l2_anim.ini | %MAINDIR%\l0_anim.ini | %MAINDIR%\l1_anim.ini | %MAINDIR%\l2_anim.ini,MAINDIR/l1_anim.ini,WiseScript record matched by CRC-32
+21,0x7c047,563,2686,8f733f6d,%MAINDIR%\l0_anim.ini,%MAINDIR%\l0_anim.ini | %MAINDIR%\l1_anim.ini | %MAINDIR%\l2_anim.ini | %MAINDIR%\l0_anim.ini | %MAINDIR%\l1_anim.ini | %MAINDIR%\l2_anim.ini | %MAINDIR%\l0_anim.ini | %MAINDIR%\l1_anim.ini | %MAINDIR%\l2_anim.ini,MAINDIR/l2_anim.ini,WiseScript record matched by CRC-32
+22,0x7c27e,4054,20854,7586bab4,%MAINDIR%\overlay7.ini,%MAINDIR%\overlay7.ini,MAINDIR/overlay7.ini,WiseScript record matched by CRC-32
+23,0x7d258,3485,7554,04c8e1a6,%MAINDIR%\tru.d3d,%MAINDIR%\tru.d3d,MAINDIR/tru.d3d,WiseScript record matched by CRC-32
+24,0x7dff9,410,717,a6cd142b,%MAINDIR%\tru_A00.d3d,%MAINDIR%\tru_A00.d3d,MAINDIR/tru_A00.d3d,WiseScript record matched by CRC-32
+25,0x7e197,646,1316,418f3722,%MAINDIR%\tru_A01.d3d,%MAINDIR%\tru_A01.d3d,MAINDIR/tru_A01.d3d,WiseScript record matched by CRC-32
+26,0x7e421,229,360,758624b1,%MAINDIR%\tru_A02.d3d,%MAINDIR%\tru_A02.d3d,MAINDIR/tru_A02.d3d,WiseScript record matched by CRC-32
+27,0x7e50a,235,369,ac6a1da0,%MAINDIR%\tru_A03.d3d,%MAINDIR%\tru_A03.d3d,MAINDIR/tru_A03.d3d,WiseScript record matched by CRC-32
+28,0x7e5f9,580,1074,1d604f05,%MAINDIR%\tru_A04.d3d,%MAINDIR%\tru_A04.d3d,MAINDIR/tru_A04.d3d,WiseScript record matched by CRC-32
+29,0x7e841,512,909,bbece7f6,%MAINDIR%\tru_A05.d3d,%MAINDIR%\tru_A05.d3d,MAINDIR/tru_A05.d3d,WiseScript record matched by CRC-32
+30,0x7ea45,237,378,e16fa057,%MAINDIR%\tru_A06.d3d,%MAINDIR%\tru_A06.d3d,MAINDIR/tru_A06.d3d,WiseScript record matched by CRC-32
+31,0x7eb36,390,852,93dab3f3,%MAINDIR%\tru_A07.d3d,%MAINDIR%\tru_A07.d3d,MAINDIR/tru_A07.d3d,WiseScript record matched by CRC-32
+32,0x7ecc0,642,1316,3948146f,%MAINDIR%\tru_A08.d3d,%MAINDIR%\tru_A08.d3d,MAINDIR/tru_A08.d3d,WiseScript record matched by CRC-32
+33,0x7ef46,391,852,1cce711b,%MAINDIR%\tru_A09.d3d,%MAINDIR%\tru_A09.d3d,MAINDIR/tru_A09.d3d,WiseScript record matched by CRC-32
+34,0x7f0d1,548,909,e202aced,%MAINDIR%\tru_A10.d3d,%MAINDIR%\tru_A10.d3d,MAINDIR/tru_A10.d3d,WiseScript record matched by CRC-32
+35,0x7f2f9,456,780,ff5d50af,%MAINDIR%\tru_A11.d3d,%MAINDIR%\tru_A11.d3d,MAINDIR/tru_A11.d3d,WiseScript record matched by CRC-32
+36,0x7f4c5,2278,4884,6e3a72d8,%MAINDIR%\tru_bot.d3d,%MAINDIR%\tru_bot.d3d,MAINDIR/tru_bot.d3d,WiseScript record matched by CRC-32
+37,0x7fdaf,2308,4026,cbc780bf,%MAINDIR%\tru_drv.d3d,%MAINDIR%\tru_drv.d3d,MAINDIR/tru_drv.d3d,WiseScript record matched by CRC-32
+38,0x806b7,433,868,e5384081,%MAINDIR%\tru_ram.d3d,%MAINDIR%\tru_ram.d3d,MAINDIR/tru_ram.d3d,WiseScript record matched by CRC-32
+39,0x8086c,646,1316,ac52f2e0,%MAINDIR%\tru_wie.d3d,%MAINDIR%\tru_wie.d3d,MAINDIR/tru_wie.d3d,WiseScript record matched by CRC-32
+40,0x80af6,1340,61600,46f12a73,%MAINDIR%\vdyns.dat,%MAINDIR%\vdyns.dat,MAINDIR/vdyns.dat,WiseScript record matched by CRC-32
+41,0x81036,244,465,1bca0d33,%MAINDIR%\carupd.txt,%MAINDIR%\carupd.txt,MAINDIR/carupd.txt,WiseScript record matched by CRC-32
+42,0x8112e,10474,35279,f425dde7,,,_unnamed/stream_042_0008112e.bin,no script record: installer-internal stream
+43,0x83a1c,7755,35014,d864fa91,,,_unnamed/stream_043_00083a1c.bin,no script record: installer-internal stream

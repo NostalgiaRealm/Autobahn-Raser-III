@@ -1,0 +1,9 @@
+name,start,end,size,read,write,execute,initialized
+Headers,00400000,004003ff,1024,true,false,false,true
+CODE,00401000,0040c1ff,45568,true,false,true,true
+DATA,0040d000,0040d5ff,1536,true,true,false,true
+BSS,0040e000,0040e658,1625,true,true,false,false
+.idata,0040f000,0040f9ff,2560,true,true,false,true
+.edata,00410000,004101ff,512,true,false,false,true
+.reloc,00411000,004121ff,4608,true,false,false,true
+.rsrc,00413000,004147ff,6144,true,false,false,true
