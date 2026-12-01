@@ -15,7 +15,7 @@ latest=true
 root="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 dir="$root/release/$version"
 notes="$root/docs/releases/$version.md"
-project=88353354
+project=89693467
 api="https://gitlab.com/api/v4/projects/$project"
 [ -d "$dir" ] && [ -f "$notes" ] || { echo "Missing $dir or $notes" >&2; exit 1; }
 work="$(mktemp -d)"
