@@ -2,7 +2,7 @@
 // Launch check of a desktop build on Linux: the menu's first screen opens from the game:// files,
 // then a race on Amsterdam runs under the bot with its files read by byte ranges. This is a
 // launch check: it does not play a race through, and it says nothing about Windows or macOS.
-//   DISPLAY=:174 node tools/check-desktop.mjs --exe release/linux-unpacked/autobahnraser3 [--out evidence/desktop/linux]
+//   DISPLAY=:174 node tools/check-desktop.mjs --exe release/linux-unpacked/autobahnraser3 [--out evidence/desktop/linux] [--headless]
 import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join, resolve } from 'node:path';
@@ -17,7 +17,8 @@ const out = opt('out', 'evidence/desktop/linux');
 const seconds = Number(opt('seconds', 30));
 mkdirSync(out, { recursive: true });
 const report = { exe, errors: [], http: [], checks: {} };
-const graphics = ['--no-sandbox', '--ozone-platform=x11', '--disable-dev-shm-usage', '--use-angle=swiftshader',
+// --headless: Chromium's headless Ozone platform instead of X11, for machines where no Xvfb can run.
+const graphics = ['--no-sandbox', process.argv.includes('--headless') ? '--ozone-platform=headless' : '--ozone-platform=x11', '--disable-dev-shm-usage', '--use-angle=swiftshader',
   '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist', '--autoplay-policy=no-user-gesture-required'];
 
 async function start(query) {

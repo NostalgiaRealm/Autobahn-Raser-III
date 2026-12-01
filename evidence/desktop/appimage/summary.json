@@ -1,0 +1,29 @@
+{
+  "exe": "work/squashfs-root/autobahnraser3",
+  "errors": [],
+  "http": [],
+  "checks": {
+    "menuForm": "TfrmIntro",
+    "race": {
+      "stats": {
+        "verts": 5894,
+        "indices": 22911,
+        "batches": 19,
+        "matrices": 287,
+        "ticksCaptured": 1815,
+        "calls": 1
+      },
+      "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "bot": {
+        "chunk": 151,
+        "speed": 16.29498291015625
+      }
+    }
+  },
+  "packaged": true,
+  "version": "1.0.0",
+  "name": "Autobahn Raser III",
+  "electron": "44.9.2",
+  "chrome": "152.0.7977.167",
+  "pass": true
+}
