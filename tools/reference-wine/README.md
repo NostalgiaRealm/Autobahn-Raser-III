@@ -1,12 +1,12 @@
 # Reference runs of the original race program under Wine
 
-Runs the original `spel.dat` in a throwaway Wine prefix on etappe 0, reads its memory while it runs, and runs the same scripted scenarios on the port for a side-by-side table. Results: `evidence/reference-wine/results.md`.
+Runs Autobahn Raser III's original `spel.dat` in a throwaway Wine prefix on etappe 0, reads its memory while it runs, and runs the same scripted scenarios on the port for a side-by-side table. Results: `evidence/reference-wine/results.md`. The harness is A2 Racer 4's, with every memory address translated to this build (`tools/match/`) and the additions listed under "Autobahn additions" below.
 
 ## What the scripts keep to
 
-- `~/.wine`, the original installation, the ISO and `original-game-decompiled/` are only read. The game runs from a copy in `$REFWINE/prefix/drive_c/A2R4`, with `spel.dat` copied byte for byte to `spel.exe`.
-- That copy is `original-game-decompiled/original/install`: disc 1.01, without the two updates. For etappe 0, car 0 the data is the same (`docs/provenance.md`, Installed updates). The port's half reads `public/assets/game`, which has the updates, and pins the race with `pinRace`. To run the original on etappe 9 or car 7, lay `original/updates/installed/` over the copy first; that has not been done.
-- `REFWINE` is the working folder, default `~/.cache/a2r4-refwine`. The measurement used a folder on tmpfs. It must not be `$HOME` or `~/.wine`, and it has to be the same path on the host. Delete it when done.
+- The project's Wine prefix (`work/wine`), the ISO and `original-game-decompiled/` are only read. The game runs from a copy in `$REFWINE/prefix/drive_c/AR3`, with `spel.dat` copied byte for byte to `spel.exe`.
+- That copy is `original-game-decompiled/original/install` with `original/updates/installed/` laid over it, the updates winning: the effective game with both updates (`prepare.sh`). Each start begins from `game.ini` and `raser.ini` pinned as the port's `pinRace` does (etappe 0, car 0, two laps, no money or tune-ups, `RESOLUTION=3`), kept in `$REFWINE/pinned/`. The port's half reads `public/assets/game` and pins the same keys.
+- `REFWINE` is the working folder, default `~/.cache/ar3-refwine`. The runs of 2026-12-01 used this default. It must not be `$HOME` or `~/.wine`, and it has to be the same path on the host. Delete it when done.
 - Display: a private Xvfb on `:173` (`REFWINE_DISPLAY`), with `WAYLAND_DISPLAY` unset. `refwine.py` refuses to start if that display is in use.
 - Sound: `ALSA_CONFIG_PATH` points at a file with only a null device, Wine's audio driver is set to `alsa`, and `PULSE_SERVER`, `PIPEWIRE_REMOTE` and `XDG_RUNTIME_DIR` point nowhere real. `HOME` and the XDG folders point into `$REFWINE`, so nothing is written to the real home.
 - Every start runs in its own systemd scope with `MemoryMax=4G`, under `timeout`. At the end of a start `refwine.py` runs `wineserver -k` with `WINEPREFIX` set to the throwaway prefix and stops its own Xvfb. It never looks up a process by name alone: the game's process is the one with our `spel.exe` mapped at `0x400000`.
@@ -57,6 +57,27 @@ rm -rf "$REFWINE"
 ```
 
 Anchors for `--gas-at`, `--down-at` and `--shot`: `go+X` counts from the first sample with overlay state 11 (GO), `ov8+X` from overlay state 8, `start+X` from the start flag `0x75684c`.
+
+## Autobahn additions
+
+| File | Purpose |
+|---|---|
+| `--seq-at`, `--seq` in `refwine.py` and `port-launch.mjs` | A key sequence from an anchor, e.g. `--seq-at go+0.5 --seq 'Up:5,Up+Left:2,:1,Down:6,:1,Up:4'` |
+| `sequence.sh [N]` | N starts of the original with that sequence, then N on the port with the gas moment swept by a third of a tick. This is what `results.md` is based on; `campaign.sh` is A2's set of runs and was not run for this build |
+| `compare_sequence.py` | The table per movement-state regime |
+| `port-frames.mjs` | The port's frames at the moments the original was shot, in a 640x480 browser view (needs `npm start`) |
+
+```bash
+distrobox-host-exec systemd-run --user --scope -q -p MemoryMax=4G -p MemorySwapMax=0 "$PWD/tools/reference-wine/prepare.sh"
+```
+
+```bash
+distrobox-host-exec "$PWD/tools/reference-wine/sequence.sh" 8
+```
+
+```bash
+python3 tools/reference-wine/compare_sequence.py evidence/reference-wine/raw/seq60-*.json -- evidence/reference-wine/raw/port-seq60-*.json
+```
 
 ## The files
 

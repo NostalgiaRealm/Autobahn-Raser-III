@@ -1,5 +1,21 @@
 # The owner's fixes in the port
 
+## In Autobahn Raser III
+
+`A2-Racer-4-Fixes` was written for A2 Racer 4's `spel.dat`. At the owner's request (2026-12-01) this port runs the same parts as the A2 port (9 as `traffic_mass`, 11, 12, 13, and no-CD), carried over to Autobahn's build by `port_autobahn.py`:
+
+| File | What it is |
+|---|---|
+| `spel_patch.asm`, `spel_patch.bin`, `sites.json` | The owner's files for A2, unchanged: the source the port works from |
+| `spel_patch_autobahn.asm` | `spel_patch.asm` with every A2 address translated (88 of them: game code and data by `tools/match/translate.py`, imports by name, the owner's variables from `0x751F00` to `0x7ACF00`), `org 0x400400` |
+| `spel_patch_autobahn.bin` | That source assembled with NASM: 2764 bytes, written at `0x400400` in the zero tail of the header page, because Autobahn's `.text` has too little slack |
+| `sites_autobahn.json` | The 60 sites of the applied labels at Autobahn's addresses, each found by its instruction and checked against Autobahn's own original bytes after translation |
+| `autobahn.json` | The rest the recompiler needs: code range, FPU arguments, splices, return-address stores, the two traffic-mass operands, and the translation of every asm address with its evidence |
+
+`tools/recomp/replacements.py` reads only the Autobahn files. Checks: `tools/check-owner-fixes.mjs` (variables at `0x7ACF00`), `docs/validation.md`. What each part does, and what the port leaves out and why, is the A2 description below; its addresses are A2's.
+
+## In A2 Racer 4 (the description this port follows)
+
 `A2-Racer-4-Fixes` is the owner's patch for the Windows game, played on Windows and under Wine. Version 1.5.4, commit `6c46de2`, 2026-11-03. Its technical notes are `README_technical_spel.dat.md` in that project. The port runs some of its code as it is: the recompiler lifts it from the patched bytes like the rest of `spel.dat`.
 
 | File | What it is |

@@ -49,6 +49,7 @@ URL parameters, globals for scripts and the check tools behave as in A2 (A2's `d
 
 ## Pitfalls
 
+- **Comments cite A2's documents.** References in `source/` and `tools/` to `docs/research/*.md`, `docs/behavior/*.md`, `docs/parity/*.md`, `original-behavior.md`, `reuse.md` and finding numbers such as `sim-vehicle.md C4` point into the A2 Racer 4 project (`/home/rick/Documents/Rebuilds/A2 Racer 4/docs/`); this project has no copies. The addresses in those comments were translated to Autobahn, the documents' own addresses were not: translate them with `tools/match/translate.py`.
 - **Never translate an address by eye.** Use `tools/match/translate.py`: code by function and instruction index, data only where all uses agree. Comments in `source/` use `M:` for `menu.exe` and `S:` (or nothing) for `spel.dat`; files under `source/menu/` cite `menu.exe` by default. Hook names carry addresses as text (`hook!guard_0045e210`).
 - **The config is bound to the input.** `build.py` stops if `spel.dat` or `functions.csv` changed hash. Rebuild the config with `derive_config.py` and the fixes with `port_autobahn.py` if you ever re-export Ghidra.
 - **The owner's fixes live at `0x400400`**, in the zero tail of the header page, with the code range extended down to it; their variables at `0x7ACF00`. A2 had them at `0x575500` and `0x751F00`.

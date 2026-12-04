@@ -1,4 +1,4 @@
-// What A2Racer4.exe did: alternates the menu and the race, on one page instead of two
+// What ARaser3.exe did: alternates the menu and the race, on one page instead of two
 // processes. Each race gets a fresh recompiled instance, as the original started spel.dat
 // anew. Flow: docs/research/startup-flow.md section 1.
 import { Vfs } from './host/vfs.js';

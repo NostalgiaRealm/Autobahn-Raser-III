@@ -2,7 +2,7 @@
 
 `menu.exe` is rewritten by hand. Each original form is one class in `source/menu/forms/`. Original coordinates stay as they are: everything is in the 800x600 form space, and `framework.js` handles scaling and portrait layout.
 
-Specification: `docs/research/menu-forms.md`, `startup-flow.md`, `game-progression.md`, plus the decoded forms in `original-game-decompiled/decompiled/game__menu.exe/delphi/forms/` and the decompiled handlers (addresses in the research file; Ghidra's C drops code after `try..finally`, so read `disassembly.asm` where the C stops short).
+Specification (A2 Racer 4's documents, in `/home/rick/Documents/Rebuilds/A2 Racer 4/docs/research/`; the menu code they describe is the same in Autobahn's `Menu.exe` except the functions listed in `docs/reuse-map.md`, and addresses here are Autobahn's): `menu-forms.md`, `startup-flow.md`, `game-progression.md`, plus the decoded forms in `original-game-decompiled/decompiled/game__menu.exe/delphi/forms/` and the decompiled handlers (addresses in the research file; Ghidra's C drops code after `try..finally`, so read `disassembly.asm` where the C stops short).
 
 ## Rules
 
